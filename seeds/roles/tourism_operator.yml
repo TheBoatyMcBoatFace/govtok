@@ -1,0 +1,193 @@
+id: tourism-operator
+label: "Tourism Operator"
+emoji: "🚌"
+order: 170
+aliases:
+  - tour guide
+  - outfitter
+  - travel operator
+  - eco-tourism business
+tags:
+  - tourism
+  - economy
+  - recreation
+
+about: "Business owners and guides who depend on intact forests and natural beauty to attract visitors, create jobs, and keep local economies thriving."
+
+
+banks:
+  openers:
+    serious:
+      - "As {role_label}s in {region}, we begin with this: roadless forests are the backbone of outdoor tourism, drawing visitors from across the world."
+      - "The {rule_name} sustains landscapes that generate tourism revenue for rural economies in {state}."
+      - "Roadless protections keep trails, rivers, and scenery intact. Those are our core business assets."
+      - "Rescinding the {rule_name} risks jobs tied to recreation, hospitality, and guiding services in {region}."
+      - "Tourism depends on natural beauty, not clearcuts and muddy logging roads."
+    boomer:
+      - "I have run tours long enough to know people do not come to see roads. They come to see wild forests in {state}."
+      - "When roads went in, the visitors stopped coming. We cannot afford that again in {region}."
+      - "These forests are our town’s paycheck. Protect them and business thrives."
+      - "Tourists pay for wilderness, not bulldozed landscapes."
+      - "Keep the {rule_name}. Keep our small towns alive."
+    millennial:
+      - "We built businesses on the promise of pristine wilderness. Roadless lands deliver that in {region}."
+      - "Tourism jobs last longer than logging booms. The {rule_name} keeps us sustainable."
+      - "Visitors want clean water, wildlife, and trails, not industrial scars in {state}."
+      - "Roadless protections create economic resilience for tourism-based towns."
+      - "Protecting forests means protecting the local experiences we sell."
+    genz:
+      - "Tourists want photo-worthy views, not clearcuts in {region}."
+      - "roadless forests = jobs for guides, outfitters, and towns in {state}."
+      - "Destroy the forest, destroy the market."
+      - "Tourism thrives on wild vibes, not bulldozers."
+      - "Visitors spend money where nature is still whole."
+    trumper:
+      - "Tourism is American enterprise. Roadless lands keep it strong for local families in {state}."
+      - "Do not waste taxpayer dollars on roads that kill tourism jobs in {region}."
+      - "Patriots protect their land and their livelihoods. The {rule_name} does both."
+      - "Strong forests mean strong tourism, and that keeps money in our towns."
+      - "America First means protecting the beauty that brings visitors here."
+    legalese:
+      - "The {rule_name} fulfills NFMA’s mandate to sustain multiple-use economies, including recreation in {region}."
+      - "NEPA requires accounting for tourism impacts. Rescission would undermine this duty in {state}."
+      - "Tourism revenues are protected under statutory multiple-use principles of national forests."
+      - "Clean Water Act protections secure resources essential for recreation industries."
+      - "The {rule_name} reduces liability for economic harm to rural tourism-dependent communities."
+    simple:
+      - "Tourists want wild forests, not roads."
+      - "The {rule_name} protects local tourism jobs in {state}."
+      - "No roads, more visitors, more income in {region}."
+      - "Roadless forests keep towns alive."
+      - "Tourism needs nature intact."
+
+  bridges:
+    serious:
+      - "Because forests stay intact under the {rule_name}, tourism operators in {region} thrive."
+      - "Roadless protections link healthy ecosystems directly to sustainable jobs in {state}."
+      - "Tourism depends on reliable trails, clean rivers, and scenic beauty."
+      - "Cutting roads drives visitors away and raises costs for small towns."
+      - "The {rule_name} provides stability that fuels rural economies."
+    boomer:
+      - "We saw visitors leave when roads came in, so we know what happens in {state}."
+      - "Tourism stays strong when forests stay wild in {region}."
+      - "Our towns thrive when we protect the land instead of carving it up."
+      - "Visitors will not pay to see destruction. They pay to see beauty."
+      - "Roadless protections connect past lessons with today’s needs."
+    millennial:
+      - "Because forests are climate infrastructure, protecting them supports small businesses in {state}."
+      - "Tourism and recreation are resilient compared to short booms in {region}."
+      - "Roadless protections strengthen supply chains in local economies."
+      - "Investing in forests is investing in long-term tourism stability."
+      - "Rescinding the {rule_name} undermines millennial entrepreneurs’ futures."
+    genz:
+      - "Because visitors want wild views, roadless forests = stronger markets in {region}."
+      - "Roadless keeps tourism thriving. Roads wreck it in {state}."
+      - "Eco-tourism depends on forests staying whole."
+      - "Tourism jobs vanish when bulldozers arrive."
+      - "Nature’s vibes bring the cash, not clearcuts."
+    trumper:
+      - "Because strong forests mean strong jobs, roadless forests = prosperity in {region}."
+      - "The {rule_name} keeps money in local towns instead of wasted on roads in {state}."
+      - "Tourism reflects American strength when we protect our lands."
+      - "Patriots support policies that keep Main Street thriving."
+      - "Strong communities are built on strong tourism economies."
+    legalese:
+      - "Because NFMA mandates multiple-use, the {rule_name} upholds tourism as an economic use in {state}."
+      - "NEPA requires factoring in tourism losses from rescission in {region}."
+      - "The Clean Water Act ensures healthy rivers essential for outdoor recreation."
+      - "Rescission would increase liability for local tourism operators."
+      - "Statutory protections preserve community-based economic opportunities."
+    simple:
+      - "roadless forests = more tourists in {state}."
+      - "Forests bring visitors. Roads chase them away."
+      - "Protect forests. Protect local jobs in {region}."
+      - "No roads = more money for towns."
+      - "Tourism needs forests, not bulldozers."
+
+  lines:
+    serious:
+      - "Roadless forests are the backbone of outdoor tourism, drawing visitors from across the world."
+      - "The {rule_name} sustains landscapes that generate tourism revenue for rural economies."
+      - "Roadless protections keep trails, rivers, and scenery intact. Those are our core business assets."
+      - "Rescinding the {rule_name} risks jobs tied to recreation, hospitality, and guiding services."
+      - "Tourism depends on natural beauty, not clearcuts and muddy logging roads."
+    boomer:
+      - "I have run tours long enough to know people do not come to see roads. They come to see wild forests."
+      - "When roads went in, the visitors stopped coming. We cannot afford that again."
+      - "These forests are our town’s paycheck. Protect them and business thrives."
+      - "Tourists pay for wilderness, not bulldozed landscapes."
+      - "Keep the {rule_name}. Keep our small towns alive."
+    millennial:
+      - "We built businesses on the promise of pristine wilderness. Roadless lands deliver that."
+      - "Tourism jobs last longer than logging booms. The {rule_name} keeps us sustainable."
+      - "Visitors want clean water, wildlife, and trails, not industrial scars."
+      - "Roadless protections create economic resilience for tourism-based towns."
+      - "Protecting forests means protecting the local experiences we sell."
+    genz:
+      - "Tourists want photo-worthy views, not clearcuts."
+      - "roadless forests = jobs for guides, outfitters, and towns."
+      - "Destroy the forest, destroy the market."
+      - "Tourism thrives on wild vibes, not bulldozers."
+      - "Visitors spend money where nature is still whole."
+    trumper:
+      - "Tourism is American enterprise. Roadless lands keep it strong for local families."
+      - "Do not waste taxpayer dollars on roads that kill tourism jobs."
+      - "Patriots protect their land and their livelihoods. The {rule_name} does both."
+      - "Strong forests mean strong tourism, and that keeps money in our towns."
+      - "America First means protecting the beauty that brings visitors here."
+    legalese:
+      - "The {rule_name} fulfills NFMA’s mandate to sustain multiple-use economies, including recreation."
+      - "NEPA requires accounting for tourism impacts. Rescission would undermine this duty."
+      - "Tourism revenues are supported under multiple-use principles on national forests."
+      - "Clean Water Act protections secure resources essential for recreation industries."
+      - "The {rule_name} reduces liability for economic harm to tourism-dependent communities."
+    simple:
+      - "Tourists want wild forests, not roads."
+      - "The {rule_name} protects local tourism jobs."
+      - "No roads, more visitors, more income."
+      - "Roadless forests keep towns alive."
+      - "Tourism needs nature intact."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Stand with {role_label}s in {region} whose businesses rely on intact forests."
+      - "Protect rural economies and keep tourism jobs safe in {state}."
+      - "Back policies that prioritize long-term growth over short-term exploitation."
+      - "Support healthy landscapes that sustain local tourism communities."
+    boomer:
+      - "Please keep the {rule_name}. Our towns need thriving tourism in {region}."
+      - "Tell leaders to protect the wild places visitors pay to see in {state}."
+      - "Stand with Main Street business owners who depend on forests."
+      - "Do not repeat the mistakes that drove visitors away."
+      - "Protect forests and protect small-town paychecks."
+    millennial:
+      - "Please protect the {rule_name}. Tourism is our generation’s sustainable industry in {region}."
+      - "Join {role_label}s calling for climate-smart, forest-based economies in {state}."
+      - "Support jobs that last, not policies that ruin landscapes."
+      - "Act to safeguard outdoor economies for future generations."
+      - "Back entrepreneurs who depend on pristine forests."
+    genz:
+      - "Keep our forests roadless. Keep it thriving in {state}."
+      - "Please defend the {rule_name}. Tourism beats logging in {region}."
+      - "Tell leaders that wild views bring jobs, not bulldozers."
+      - "Protect the vibes and the visitors."
+      - "Save the forests and save future markets."
+    trumper:
+      - "Stand with American businesses. Keep the {rule_name} strong in {region}."
+      - "Stop wasting taxpayer money on roads that kill tourism in {state}."
+      - "Support America First by protecting tourism economies."
+      - "Tell Congress that strong towns need strong forests."
+      - "Back rules that defend both jobs and land."
+    legalese:
+      - "Please do not rescind the {rule_name}; it fulfills NFMA and NEPA duties in {region}."
+      - "Urge agencies to maintain statutory protections that support tourism in {state}."
+      - "Affirm compliance with Clean Water Act obligations critical for recreation industries."
+      - "Submit comments highlighting fiscal risks of rescission for rural economies."
+      - "Support safeguards that prevent liability for tourism-dependent communities."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Save tourism and save towns in {region}."
+      - "Say yes to wild forests in {state}."
+      - "Protect jobs and protect nature."
+      - "Keep forests roadless and keep visitors coming."

@@ -1,0 +1,55 @@
+id: cultural
+label: Cultural & Heritage Sites
+emoji: "🪶"
+order: 220
+about: Roadless forests protect sacred places, tribal heritage, and historic landmarks from disturbance and looting.
+
+categories: [wildlife, culture, economy]
+tags: [cultural, tribal, sacred, heritage, archaeology]
+
+banks:
+  values:
+    - "intact petroglyph sites"
+    - "protected burial grounds"
+    - "preserved ceremonial spaces"
+    - "heritage landscapes kept whole"
+    - "sacred places undisturbed"
+
+  risk_lines:
+    - "Road building exposes sacred sites and burial grounds to vandalism and looting."
+    - "Heavy machinery disturbs cultural landscapes passed down for generations."
+    - "Roads increase unauthorized access to heritage areas."
+    - "Construction destroys archaeological evidence and sacred landforms."
+
+  problem:
+    - "New roads expose cultural and tribal heritage to damage and theft."
+    - "Infrastructure expansion disrupts sacred landscapes that cannot be replaced."
+
+  mechanisms:
+    - "Unauthorized access increases with each new road segment."
+    - "Ground disturbance erases archaeological sites and sacred landforms."
+
+  budget:
+    - "Protecting intact landscapes avoids costly restoration and legal disputes."
+    - "Once damaged, cultural sites are irreplaceable, with permanent loss."
+
+  local_hooks:
+    region:
+      - "In {region}, tribes maintain ceremonies tied to intact headwaters and mountains."
+      - "Historic landmarks in {region} rely on preservation of surrounding forests."
+    state:
+      - "In {state}, sacred groves and burial mounds deserve respect and protection."
+      - "Local tourism in {state} depends on intact heritage landscapes."
+
+  taglines:
+    - "Sacred lands deserve lasting respect"
+    - "Heritage sites vanish once roads cut through"
+
+  facts:
+    - "Tribal nations depend on unbroken landscapes for ceremonies and identity."
+    - "Cultural resources are protected under federal trust responsibilities."
+
+  examples:
+    - "intact petroglyph sites"
+    - "protected burial grounds"
+    - "preserved ceremonial spaces"

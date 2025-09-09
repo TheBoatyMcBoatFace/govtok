@@ -1,0 +1,191 @@
+id: small-business
+label: "Small Business"
+emoji: "🏪"
+order: 190
+aliases:
+  - entrepreneur
+  - local business owner
+  - small biz
+tags:
+  - economy
+  - local
+  - community
+
+about: "Small business owners and entrepreneurs whose livelihoods depend on healthy local economies, clean water, tourism, and sustainable communities."
+
+banks:
+  openers:
+    serious:
+      - "As {role_label} owners in {region}, we start with this truth: roadless areas drive outdoor recreation."
+      - "Healthy forests mean steady tourism that keeps local shops and services thriving in {state}."
+      - "The {rule_name} ensures businesses do not shoulder costs from floods and erosion caused by roads."
+      - "Rescinding the {rule_name} risks clean water that many small businesses depend on in {region}."
+      - "Stable protections help small businesses plan for long-term growth in {state}."
+    boomer:
+      - "I have run a shop long enough to see that tourists come for the forests, not clearcuts in {region}."
+      - "Our town depends on hunters, campers, and anglers spending money locally in {state}."
+      - "When roads wash out, local businesses pay the price in lost customers."
+      - "Healthy forests mean steady customers. Roads do not bring that."
+      - "We learned the hard way that logging roads do not help small-town businesses."
+    millennial:
+      - "Millennial {role_label}s want sustainable economies. Roadless areas deliver that in {region}."
+      - "Outdoor recreation boosts local restaurants, gear shops, and guides in {state}."
+      - "Clean rivers and trails mean more visitors, which means more customers."
+      - "Roadless protections keep communities resilient and businesses steady."
+      - "Our businesses depend on thriving landscapes, not risky deregulation."
+    genz:
+      - "Tourism beats timber roads. Small biz knows it in {region}."
+      - "No roads means more hikers and more sales in {state}."
+      - "Protect forests to protect local shops."
+      - "Visitors spend money in towns, not on bulldozers."
+      - "Roadless is good for business and good for vibes."
+    trumper:
+      - "Patriots know small businesses are the backbone of America. Keep our lands strong in {region}."
+      - "Taxpayers should not fund roads that hurt local economies in {state}."
+      - "The {rule_name} protects hometown jobs and keeps money local."
+      - "America First means backing small businesses, not corporate loggers."
+      - "Strong forests keep Main Street thriving."
+    legalese:
+      - "The {rule_name} supports NFMA compliance by sustaining recreation-based economies in {region}."
+      - "NEPA requires evaluation of local economic impacts. The {rule_name} provides stability in {state}."
+      - "Rescission would impose unfunded costs on communities reliant on small business revenue."
+      - "Clean Water Act protections for municipal sources directly support business continuity."
+      - "The {rule_name} safeguards multiple-use mandates that benefit small enterprises."
+    simple:
+      - "Roadless forests bring customers to town."
+      - "Healthy land means strong local business in {region}."
+      - "No roads means more visitors and more sales in {state}."
+      - "Keep forests intact. Keep shops open."
+      - "The {rule_name} protects small-town jobs."
+
+  bridges:
+    serious:
+      - "Roadless areas support tourism that flows money directly into local shops in {region}."
+      - "Because healthy forests mean stable ecosystems, businesses thrive in {state}."
+      - "The {rule_name} prevents costly damages small towns cannot afford to fix."
+      - "Flood prevention reduces municipal costs and helps entrepreneurs succeed."
+      - "Rescission increases risks that ripple through small-town economies."
+    boomer:
+      - "Because forests attract visitors, shops stay open and towns stay alive in {state}."
+      - "We learned long ago that roads hurt more than they help small communities in {region}."
+      - "Strong forests are the root of steady customer bases."
+      - "Main Street lives when forests are protected."
+      - "Roadless areas provide the backbone of small-town prosperity."
+    millennial:
+      - "Tourism dollars flow into coffee shops, breweries, and guides when forests stay intact in {region}."
+      - "Because climate resilience supports economies, the {rule_name} is smart policy in {state}."
+      - "Small businesses rely on clean water, safe trails, and stable communities."
+      - "Protecting headwaters ensures recreation industries thrive long term."
+      - "Millennial {role_label}s see forests as natural economic infrastructure."
+    genz:
+      - "Roadless means more hikers and more sales in {region}."
+      - "No clearcuts means more trips and more small biz in {state}."
+      - "Tourism cash beats logging dust."
+      - "Forests bring vibes, and vibes bring revenue."
+      - "Visitors do not shop in clearcuts. They shop in towns."
+    trumper:
+      - "America First means backing local economies, not subsidizing corporate logging in {region}."
+      - "The {rule_name} keeps jobs on Main Street instead of giving handouts to lobbyists in {state}."
+      - "Healthy forests attract hunters and anglers, and small businesses win."
+      - "Local diners, shops, and motels rely on steady outdoor recreation traffic."
+      - "Wasteful road projects drain taxpayer money that could support our communities."
+    legalese:
+      - "The {rule_name} maintains NFMA multiple-use compliance by supporting small business economies."
+      - "NEPA requires considering cumulative economic impacts on local communities in {state}."
+      - "Rescission would create fiscal liabilities for municipalities reliant on tourism."
+      - "The Clean Water Act sustains municipal supplies that support businesses in {region}."
+      - "Stability under the {rule_name} lowers litigation and infrastructure costs."
+    simple:
+      - "Roadless forests bring people, and people bring money in {state}."
+      - "No roads means steady business in {region}."
+      - "Forests bring visitors. Visitors bring sales."
+      - "Clean water keeps shops open."
+      - "Protect forests to protect local jobs."
+
+  lines:
+    serious:
+      - "Roadless areas drive outdoor recreation, a cornerstone of small-town economies."
+      - "Healthy forests mean steady tourism that keeps local shops and services thriving."
+      - "The {rule_name} ensures businesses do not pay for flood and erosion damage from roads."
+      - "Rescinding the {rule_name} risks clean water that many small businesses depend on."
+      - "Stable protections help small businesses plan for long-term growth."
+    boomer:
+      - "I have seen that tourists come for the forests, not clearcuts."
+      - "Our town depends on hunters, campers, and anglers who spend money locally."
+      - "When roads wash out, local businesses lose customers."
+      - "Healthy forests mean steady customers. Roads do not bring that."
+      - "We learned the hard way that logging roads do not help small-town businesses."
+    millennial:
+      - "Millennial business owners want sustainable economies. Roadless areas deliver that."
+      - "Outdoor recreation boosts local restaurants, gear shops, and guides."
+      - "Clean rivers and trails bring more visitors and more customers."
+      - "Roadless protections keep communities resilient and businesses steady."
+      - "Our businesses depend on thriving landscapes, not risky deregulation."
+    genz:
+      - "Tourism beats timber roads. Small biz knows it."
+      - "No roads means more hikers and more sales."
+      - "Protect forests to protect local shops."
+      - "Visitors spend money in towns, not on bulldozers."
+      - "Roadless is good for business and good for vibes."
+    trumper:
+      - "Patriots know small businesses are the backbone of America. Keep our lands strong."
+      - "Taxpayers should not fund roads that hurt local economies."
+      - "The {rule_name} protects hometown jobs and keeps money local."
+      - "America First means backing small businesses, not corporate loggers."
+      - "Strong forests keep Main Street thriving."
+    legalese:
+      - "The {rule_name} supports NFMA compliance by sustaining recreation-based economies."
+      - "NEPA requires evaluation of local economic impacts. The {rule_name} provides stability."
+      - "Rescission would impose unfunded costs on communities reliant on small business revenue."
+      - "Clean Water Act protections for municipal sources support business continuity."
+      - "The {rule_name} safeguards multiple-use mandates that benefit small enterprises."
+    simple:
+      - "Roadless forests bring customers to town."
+      - "Healthy land means strong local business."
+      - "No roads means more visitors and more sales."
+      - "Keep forests intact to keep shops open."
+      - "The {rule_name} protects small-town jobs."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Support {role_label} growth by keeping protections strong in {region}."
+      - "Back long-term planning over short-term deregulation in {state}."
+      - "Stand with small businesses that depend on clean water and healthy forests."
+      - "Protect tourism economies by keeping roadless lands intact."
+    boomer:
+      - "Please keep the {rule_name}. Our shops and our grandkids’ futures depend on it in {region}."
+      - "Tell leaders not to repeat mistakes that hurt small towns in {state}."
+      - "Stand with Main Street, not logging roads."
+      - "Raise your voice to protect small business livelihoods."
+      - "Support healthy forests so customers keep coming."
+    millennial:
+      - "Please protect the {rule_name}. Our generation’s businesses need stability in {region}."
+      - "Support policies that back climate-smart economies in {state}."
+      - "Join {role_label}s demanding sustainable and resilient communities."
+      - "Act for long-term prosperity, not short-term cuts."
+      - "Choose thriving shops over risky roads."
+    genz:
+      - "Keep our forests roadless. Keep it profitable in {region}."
+      - "Protect the {rule_name}. Tourism beats clearcuts in {state}."
+      - "Back vibes and value by saving forests."
+      - "Tell leaders that small biz thrives on clean water and trails."
+      - "Save the forests. Save the shops."
+    trumper:
+      - "Stand with American small businesses. Keep the {rule_name} strong in {region}."
+      - "Stop wasteful roads that hurt Main Street in {state}."
+      - "Support America First economies by protecting forests."
+      - "Tell Congress that strong towns need strong forests."
+      - "Choose policies that keep jobs local and money safe."
+    legalese:
+      - "Please do not rescind the {rule_name}. It sustains NFMA, NEPA, and CWA protections in {region}."
+      - "Urge agencies to maintain statutory compliance that stabilizes local economies in {state}."
+      - "Petition for rules that lower fiscal liabilities for small communities."
+      - "Support durable safeguards that preserve business continuity."
+      - "Affirm statutory frameworks that benefit small enterprises."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say yes to forests and yes to small biz in {region}."
+      - "Help protect Main Street in {state}."
+      - "Back the rule that keeps shops open."
+      - "Protect forests to protect jobs."

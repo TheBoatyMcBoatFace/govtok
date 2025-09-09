@@ -1,0 +1,191 @@
+id: tribal
+label: "Tribal"
+emoji: "🪶"
+order: 130
+aliases:
+  - indigenous
+  - native community
+  - first nations
+tags:
+  - indigenous
+  - sovereignty
+  - tradition
+
+about: "Tribal nations and Indigenous peoples whose cultural survival, treaty rights, and traditions depend on intact forests, clean water, and respect for sovereignty."
+
+banks:
+  openers:
+    serious:
+      - "As {role_label} leaders in {region}, we say roadless protections safeguard sacred sites and treaty-reserved rights."
+      - "The {rule_name} protects fish, game, and plants central to tribal lifeways in {state}."
+      - "Rescinding the {rule_name} threatens cultural survival tied to intact ecosystems."
+      - "Roadless lands uphold obligations to tribes under federal trust responsibility."
+      - "Healthy forests mean food, medicine, and culture remain strong for future generations."
+    boomer:
+      - "Our ancestors taught us to care for the land. Roads break that trust in {region}."
+      - "I have seen sacred places destroyed by bulldozers. We cannot go back in {state}."
+      - "We pass down stories in these forests. Roads would silence them."
+      - "The {rule_name} helps us protect what our elders fought for."
+      - "Our children deserve the same forests our grandparents prayed in."
+    millennial:
+      - "Indigenous youth want roadless lands kept safe for ceremony and survival in {region}."
+      - "Protecting forests is protecting our sovereignty and future in {state}."
+      - "Roads erase traditions. Roadless lands keep them alive."
+      - "We cannot rebuild sacred sites once they are destroyed."
+      - "The {rule_name} is a promise kept to tribes and future generations."
+    genz:
+      - "Our culture lives in these forests. Roads kill it in {region}."
+      - "No roads means living traditions in {state}."
+      - "Sacred sites are worth more than logging trucks."
+      - "Protect roadless and protect our identity."
+      - "We cannot share culture if the land is gone."
+    trumper:
+      - "Patriots respect treaties. Roadless lands honor America’s word to tribes in {state}."
+      - "Strong tribes make a strong America. Do not waste that on corporate roads in {region}."
+      - "The {rule_name} protects hunting and fishing rights promised to Native peoples."
+      - "Roads destroy heritage. Real America defends it."
+      - "Protecting forests means keeping promises made by our nation."
+    legalese:
+      - "The {rule_name} ensures compliance with federal trust responsibilities to tribes in {region}."
+      - "NHPA Section 106 requires protection of sacred and cultural sites; the {rule_name} supports this in {state}."
+      - "Rescission would conflict with treaty rights guaranteed under federal law."
+      - "NEPA requires consultation with tribes; the {rule_name} reduces adverse impacts."
+      - "ESA protections for species tied to tribal lifeways are reinforced by the {rule_name}."
+    simple:
+      - "Our culture depends on roadless forests in {state}."
+      - "Roads destroy sacred sites in {region}."
+      - "The {rule_name} keeps promises to tribes."
+      - "Protect the land and protect our people."
+      - "Roadless forests keep traditions alive."
+
+  bridges:
+    serious:
+      - "Because the {rule_name} safeguards ecosystems, cultural traditions survive in {state}."
+      - "Roadless protections tie directly to food, medicine, and culture for {role_label}s in {region}."
+      - "Federal trust responsibilities link intact forests to tribal survival."
+      - "Without the {rule_name}, sacred sites face irreversible damage."
+      - "Cultural survival is tied to ecological stability."
+    boomer:
+      - "Because our ancestors taught respect, we know roads break that trust in {region}."
+      - "Past bulldozers destroyed sacred places in {state}; we cannot let that repeat."
+      - "Stories passed down rely on intact lands."
+      - "The {rule_name} bridges our elders’ fight with today’s protections."
+      - "Healthy forests link generations together."
+    millennial:
+      - "Because sovereignty depends on land, protecting forests means protecting identity in {region}."
+      - "Youth call for the {rule_name} as a safeguard of ceremony in {state}."
+      - "Sacred sites once destroyed can never be replaced."
+      - "The {rule_name} connects cultural survival with policy action."
+      - "Intact ecosystems mean future generations thrive."
+    genz:
+      - "Because culture is rooted in land, roads erase identity in {region}."
+      - "Roadless means living traditions in {state}."
+      - "Forests protect sacred places from destruction."
+      - "Culture dies when roads arrive."
+      - "Protecting land means protecting us."
+    trumper:
+      - "Because treaties are promises, roadless lands honor America’s word in {region}."
+      - "The {rule_name} keeps commitments made to tribes in {state}."
+      - "Real patriots defend heritage, not destroy it."
+      - "Keeping forests intact protects national honor."
+      - "Promises broken weaken America."
+    legalese:
+      - "Because the {rule_name} aligns with NEPA, it ensures consultation with tribes in {region}."
+      - "NHPA requires protecting sacred sites; rescission would jeopardize this in {state}."
+      - "Federal trust responsibilities demand intact lands."
+      - "ESA species protections align with tribal traditions."
+      - "Legal obligations connect cultural survival to policy."
+    simple:
+      - "Roadless means culture alive in {region}."
+      - "Forests protect our people in {state}."
+      - "Sacred sites need quiet, not roads."
+      - "Traditions survive when land is safe."
+      - "Roads break culture. Forests keep it whole."
+
+  lines:
+    serious:
+      - "Roadless protections safeguard sacred sites and treaty-reserved rights."
+      - "The {rule_name} protects fish, game, and plants central to tribal lifeways."
+      - "Rescinding it threatens cultural survival tied to intact ecosystems."
+      - "Roadless lands uphold obligations to tribes under federal trust responsibility."
+      - "Healthy forests mean food, medicine, and culture remain strong for future generations."
+    boomer:
+      - "Our ancestors taught us to care for the land. Roads break that trust."
+      - "I have seen sacred places destroyed by bulldozers. We cannot go back."
+      - "We pass down stories in these forests. Roads would silence them."
+      - "The {rule_name} helps us protect what our elders fought for."
+      - "Our children deserve the same forests our grandparents prayed in."
+    millennial:
+      - "Indigenous youth want roadless lands kept safe for ceremony and survival."
+      - "Protecting forests is protecting our sovereignty and future."
+      - "Roads erase traditions. Roadless lands keep them alive."
+      - "We cannot rebuild sacred sites once they are destroyed."
+      - "The {rule_name} is a promise kept to tribes and future generations."
+    genz:
+      - "Our culture lives in these forests. Roads kill it."
+      - "No roads means living traditions."
+      - "Sacred sites matter more than logging trucks."
+      - "Protect roadless and protect our identity."
+      - "We cannot share culture if the land is gone."
+    trumper:
+      - "Patriots respect treaties. Roadless lands honor America’s word to tribes."
+      - "Strong tribes make a strong America. Do not waste that on corporate roads."
+      - "The {rule_name} protects hunting and fishing rights promised to Native peoples."
+      - "Roads destroy heritage. Real America defends it."
+      - "Protecting forests means keeping promises made by our nation."
+    legalese:
+      - "The {rule_name} ensures compliance with federal trust responsibilities to tribes."
+      - "NHPA Section 106 requires protection of sacred and cultural sites; the {rule_name} supports this."
+      - "Rescission would conflict with treaty rights guaranteed under federal law."
+      - "NEPA requires consultation with tribes; the {rule_name} reduces adverse impacts."
+      - "ESA protections for species tied to tribal lifeways are reinforced by the {rule_name}."
+    simple:
+      - "Our culture depends on roadless forests."
+      - "Roads destroy sacred sites."
+      - "The {rule_name} keeps promises to tribes."
+      - "Protect the land and protect our people."
+      - "Roadless forests keep traditions alive."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Stand with {role_label} communities in {region} to protect sacred sites."
+      - "Keep obligations strong under federal trust responsibility in {state}."
+      - "Defend cultural survival by protecting forests today."
+      - "Support treaty rights through continued protections."
+    boomer:
+      - "Please keep the {rule_name} so our children inherit what our elders prayed in {state}."
+      - "Tell leaders not to destroy sacred sites in {region}."
+      - "Stand with {role_label}s to honor ancestors’ teachings."
+      - "Keep protections strong so stories can be passed down."
+      - "Protect forests for future generations’ prayers."
+    millennial:
+      - "Please protect the {rule_name}. Our sovereignty and culture depend on it in {region}."
+      - "Support Indigenous youth who need intact forests in {state}."
+      - "Back protections that safeguard traditions and survival."
+      - "Act to ensure cultural continuity for future generations."
+      - "Join {role_label}s in demanding respect for sovereignty."
+    genz:
+      - "Keep it roadless and keep it alive in {region}."
+      - "Please defend the {rule_name}. Our identity depends on it in {state}."
+      - "Tell leaders that culture matters more than bulldozers."
+      - "Protect forests so traditions keep living."
+      - "Stand up for {role_label} youth and their future."
+    trumper:
+      - "Stand with American tribes. Keep the {rule_name} strong in {state}."
+      - "Stop roads that break treaties in {region}."
+      - "America First means honoring promises to Native peoples."
+      - "Defend heritage by protecting forests."
+      - "Support policies that respect tribal sovereignty."
+    legalese:
+      - "Please do not rescind the {rule_name}; it ensures compliance with NEPA and NHPA in {region}."
+      - "Urge agencies to honor treaty rights and trust responsibilities in {state}."
+      - "Affirm obligations to protect cultural and sacred sites."
+      - "Support statutory safeguards that align with intergovernmental duties."
+      - "Maintain legal protections for species and traditions tied to tribes."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Save sacred sites in {state}."
+      - "Protect {role_label} traditions in {region}."
+      - "Keep promises and keep forests safe."
+      - "Stand with tribes, not roads."

@@ -1,0 +1,58 @@
+# seeds/issues/climate.yml
+id: climate
+label: Climate & Carbon
+emoji: "🌎"
+order: 200
+about: Roadless forests store carbon, keep headwaters cool, and provide climate refuges for fish and wildlife.
+
+categories: [climate, water, wildlife, economy]
+tags: [climate, carbon, refugia, resilience, headwaters]
+
+banks:
+  # ── WHAT THE RULE PROTECTs (feeds “values” slots) ─────────────────────────
+  values:
+    - "carbon‐rich soils and mature forests"
+    - "cool, shaded headwater streams"
+    - "refuges for fish and wildlife during heat waves"
+    - "natural buffers that slow wildfires"
+
+  # ── WHY IT MATTERS / WHAT’S AT RISK (feeds “risk_lines” slots) ────────────
+  risk_lines:
+    - "Road cuts release stored carbon and warm streams by removing shade."
+    - "Fragmented forests in {region} lose their ability to buffer extreme heat."
+    - "Disturbed soils send sediment downstream, smothering spawning beds."
+    - "More roads mean more wildfire ignitions and harder-to-contain blazes."
+
+  # ── EXISTING BUCKETS STILL USED BY PATTERNS ───────────────────────────────
+  problem:
+    - "Opening intact areas increases emissions from soil disturbance and haul traffic."
+    - "Fragmentation undermines climate refuges species use to survive heat and drought."
+
+  mechanisms:
+    - "Road construction releases stored carbon and warms streams by removing shade."
+    - "Disturbed soils and culverts amplify flood peaks during extreme storms."
+
+  budget:
+    - "Recovering from climate-driven floods and slides costs far more than prevention."
+    - "Protecting carbon stores avoids future social and economic losses."
+
+  local_hooks:
+    region:
+      - "In {region}, cooler headwater forests keep streams livable for trout and salmon."
+      - "Communities here face longer fire seasons and need intact buffers."
+    state:
+      - "In {state}, extreme rain events overwhelm roads and culverts."
+      - "Shade and cold springs in {state} protect native fish as summers warm."
+
+  taglines:
+    - "Intact forests are climate infrastructure."
+    - "Cool headwaters today mean fish tomorrow."
+
+  facts:
+    - "Soils in old-growth stands store up to 70 % of a forest’s total carbon."
+    - "Shaded, connected streams resist heat waves better than fragmented ones."
+
+  examples:
+    - "cooler summer water temps"
+    - "fewer flood damages"
+    - "more drought-resilient fisheries"

@@ -1,0 +1,24 @@
+id: tone-overlay-simple
+about: "Clear 4th-grade overlays for roles needing simple tone coverage."
+
+banks:
+  openers:
+    - "Clean water means more fish."
+    - "No roads keeps rivers clear in {region}."
+    - "The {rule_name} helps protect streams in {state}."
+    - "Wild forests keep trout healthy."
+  bridges:
+    - "Roads make mud that hurts fish eggs."
+    - "Shade keeps streams cool for trout."
+    - "Strong banks stop dirt from sliding in."
+    - "Clean water is good for everyone."
+  lines:
+    - "Good water makes good fishing."
+    - "Healthy rivers help towns and families."
+    - "Wild places are worth saving."
+    - "Clear streams mean safe drinking water."
+  asks:
+    - "Please keep the {rule_name}."
+    - "Say yes to clean water in {region}."
+    - "Do not cut new roads in headwaters."
+    - "Help protect rivers in {state}."

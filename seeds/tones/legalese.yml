@@ -1,0 +1,24 @@
+id: tone-overlay-legalese
+about: "Statute-citing overlays for roles needing legalese tone coverage."
+
+banks:
+  openers:
+    - "Retention of the {rule_name} protects water quality obligations."
+    - "Roadless status reduces foreseeable cumulative impacts."
+    - "Watershed integrity supports ESA conservation duties."
+    - "Management must avoid arbitrary impairment of habitat."
+  bridges:
+    - "Sediment loads implicate Clean Water Act Section 303."
+    - "NEPA requires analysis of indirect and cumulative effects."
+    - "NFMA planning favors minimization of road impacts in {region}."
+    - "ESA Section 7 demands protection of listed species habitat."
+  lines:
+    - "Maintaining canopy cover supports temperature standards."
+    - "Stabilized banks reduce turbidity exceedances in {state}."
+    - "Record evidence favors habitat preservation over expansion."
+    - "Case law supports precaution in headwaters."
+  asks:
+    - "Urge agencies to retain the {rule_name} consistent with CWA and NEPA."
+    - "Request enforcement of ESA duties for aquatic species."
+    - "Petition for NFMA-consistent road minimization in {region}."
+    - "Submit comments supporting protective alternatives."

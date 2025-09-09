@@ -1,0 +1,192 @@
+id: timber-industry-logger
+label: "Timber Industry / Logger"
+emoji: "🪓"
+order: 210
+aliases:
+  - logger
+  - forestry worker
+  - timber professional
+tags:
+  - forestry
+  - industry
+  - logging
+
+about: "People working in the timber industry who depend on healthy forests for sustainable livelihoods and want long-term access to resources without destroying ecosystems."
+
+
+banks:
+  openers:
+    serious:
+      - "Healthy forests mean long-term timber jobs. Roadless lands protect that future in {region}."
+      - "Policy stability matters for mills and crews in {state}. The {rule_name} keeps forests working and communities steady."
+      - "As {role_label}s, we know predictable management keeps people employed and forests healthy."
+      - "Strong headwaters and intact slopes mean fewer shutdowns and safer shifts in {region}."
+      - "Balanced stewardship lets families plan seasons ahead without chasing a boom-and-bust."
+    boomer:
+      - "I have seen short-sighted logging wipe out jobs as fast as it made them in {region}."
+      - "You cannot feed your family if the forest is gone tomorrow."
+      - "Back in my day, we learned the hard way. Roads wreck the land and the work."
+      - "Forests that last mean jobs that last. That is the point of the {rule_name}."
+      - "We cannot cut our way to prosperity. Steady protections keep us steady in {state}."
+    millennial:
+      - "We want stable careers, not boom-and-bust cycles tied to reckless road building."
+      - "We are proud to work in timber, but only if it is sustainable for future generations in {region}."
+      - "As {role_label}s, we need policies that protect crews, watersheds, and supply chains."
+      - "A stable rulebook keeps apprentices and operators on the job in {state}."
+      - "Forests are climate infrastructure and job infrastructure at the same time."
+    genz:
+      - "No forest, no jobs. Roadless keeps both in {region}."
+      - "Fast cuts kill careers. Roadless saves futures."
+      - "Boom-bust logging? Nah. We want stability in {state}."
+      - "Healthy forests = healthy industry."
+      - "roadless forests = long-term jobs, not quick cash."
+    trumper:
+      - "Strong forests mean strong American timber jobs. Do not waste them for quick profits in {state}."
+      - "America First means protecting the land and the workers who depend on it."
+      - "Patriots want sustainable jobs, not corporate giveaways that burn out towns in {region}."
+      - "Logging is part of America’s backbone. {rule_name} protections keep it strong for the future."
+      - "Keep mills running with steady resources, not reckless road boondoggles."
+    legalese:
+      - "The {rule_name} fulfills NFMA’s sustained-yield mandate for timber industries in {region}."
+      - "Sustained-yield duties under 16 U.S.C. § 1604 are supported by roadless protections."
+      - "The {rule_name} strengthens Clean Water Act compliance critical for mill operations."
+      - "Legal certainty enables investment in workforce and equipment in {state}."
+      - "Stability under NEPA and NFMA frameworks supports ecosystems and industrial planning."
+    simple:
+      - "No forest, no timber jobs in {region}."
+      - "Healthy woods mean steady paychecks."
+      - "Roadless keeps logging steady and fair."
+      - "The {rule_name} protects jobs long-term."
+      - "Keep forests strong. Keep mills running in {state}."
+
+  bridges:
+    serious:
+      - "Road building drains taxpayer money we could use for real forest management in {state}."
+      - "Keeping lands intact avoids floods, slides, and fires that harm mills and workers in {region}."
+      - "The {rule_name} reduces boom–bust cycles by protecting the resource base."
+      - "When slopes hold and water runs clean, downtime and repair costs drop."
+      - "Resilient forests translate to reliable schedules and safer operations."
+    boomer:
+      - "Back in my day, we learned the hard way. Roads wreck the land and the work."
+      - "I saw short-sighted logging wipe out jobs when the resource crashed in {region}."
+      - "We cannot cut our way to prosperity. Protections keep us steady in {state}."
+      - "Overbuilt roads bring erosion and closures, and paychecks suffer."
+      - "Washouts and fires taught us to keep forests intact."
+    millennial:
+      - "Protecting watersheds builds stronger supply chains and healthier workers."
+      - "Roadless areas help the timber industry plan for sustainability and climate resilience in {state}."
+      - "Logging communities thrive when forests are managed responsibly across {region}."
+      - "Stable habitat keeps inventories predictable and financing feasible."
+      - "Cleaner water lowers treatment costs for mills and towns alike."
+    genz:
+      - "Roads fragment habitat, crews get blamed, and everyone loses in {region}."
+      - "Short-term cuts lead to long-term layoffs."
+      - "Healthy forests mean fewer shutdowns from fires and slides in {state}."
+      - "Roadless keeps harvests steady instead of spiking and crashing."
+      - "Protect the base resource and the jobs protect themselves."
+    trumper:
+      - "Steady resources beat foreign competition and protect American jobs in {region}."
+      - "America First cuts waste. No taxpayer-funded roads that backfire on towns in {state}."
+      - "{rule_name} protections keep markets fair and prevent reckless giveaways."
+      - "When land stays healthy, mills keep humming and families keep earning."
+      - "Guard the resource, guard the paycheck. Simple, conservative math."
+    legalese:
+      - "Unregulated road building externalizes costs, violating multiple-use principles."
+      - "Rescission would conflict with NEPA’s analysis of cumulative economic impacts in {region}."
+      - "Watershed impairment raises Clean Water Act risks for facilities in {state}."
+      - "NFMA sustained-yield planning relies on intact habitat to avoid volatility."
+      - "Maintaining roadless character supports APA reasoned decision-making."
+    simple:
+      - "Build roads, pay more later in {region}."
+      - "Keep forests whole. Keep jobs steady."
+      - "Fewer roads = fewer disasters in {state}."
+      - "Protect trees to protect paychecks."
+      - "Roadless today means work tomorrow."
+
+  lines:
+    serious:
+      - "The {rule_name} keeps forests sustainable so logging jobs do not vanish in bust cycles."
+      - "Rescinding the {rule_name} would upset the balance among industry, communities, and conservation."
+      - "Road building drains taxpayer money better spent on real forest management."
+      - "Healthy forests mean long-term timber jobs for families in {region}."
+      - "Intact lands lower risk for mills, crews, and supply chains in {state}."
+    boomer:
+      - "We cannot cut our way to prosperity. {rule_name} protections keep us steady."
+      - "I have seen short-sighted logging wipe out jobs as fast as it made them."
+      - "We learned the hard way. Roads wreck the land and the work in {region}."
+      - "Forests that last mean jobs that last. That is the point of the {rule_name}."
+      - "You cannot feed your family if the forest is gone tomorrow in {state}."
+    millennial:
+      - "{role_label}s want stable careers, not boom-and-bust cycles."
+      - "{rule_name} areas help plan for sustainability and climate resilience in {region}."
+      - "Logging communities thrive when forests are managed responsibly."
+      - "Protecting watersheds builds healthier crews and stronger supply chains in {state}."
+      - "Pride in timber work grows when the work is sustainable for the next generation."
+    genz:
+      - "No forest, no jobs."
+      - "Fast cuts kill careers."
+      - "Healthy forests = healthy industry in {region}."
+      - "roadless forests = long-term jobs, not quick cash in {state}."
+      - "Boom-bust logging? Nah. We want stability."
+    trumper:
+      - "Strong forests mean strong American timber jobs. Do not waste them for quick profits."
+      - "Roadless lands protect local mills by keeping resources steady in {region}."
+      - "Patriots want sustainable jobs, not corporate giveaways that burn out towns."
+      - "America First means protecting land and the workers who depend on it in {state}."
+      - "Logging is America’s backbone. {rule_name} keeps it strong for the future."
+    legalese:
+      - "The {rule_name} fulfills NFMA’s sustained-yield mandate for timber industries."
+      - "Sustained yield under 16 U.S.C. § 1604 is supported by roadless protections in {region}."
+      - "Rescission would conflict with NEPA’s cumulative economic impact requirements."
+      - "Unregulated road building imposes externalities that undercut multiple-use in {state}."
+      - "The {rule_name} supports Clean Water Act compliance vital for mill operations."
+    simple:
+      - "No forest, no timber jobs."
+      - "Roadless keeps logging steady and fair in {region}."
+      - "Healthy woods mean steady paychecks in {state}."
+      - "The {rule_name} protects jobs long-term."
+      - "Keep forests strong. Keep mills running."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Keep forests intact so {role_label}s can count on steady work in {region}."
+      - "Back real forest management, not wasteful road building in {state}."
+      - "Support policies that cut boom–bust cycles and protect crews."
+      - "Maintain roadless protections to safeguard mills, watersheds, and jobs."
+    boomer:
+      - "Stand with working families. Keep the {rule_name} in place in {region}."
+      - "Stop repeating mistakes that cost towns their jobs and forests."
+      - "Tell leaders to choose lasting forests over quick cuts in {state}."
+      - "Protect the land that has fed our families for generations."
+      - "Keep roads out where they do not belong so paychecks do not disappear."
+    millennial:
+      - "Keep the {rule_name} so careers—not just contracts—can last in {region}."
+      - "Invest in sustainable supply chains, not boom–bust road schemes."
+      - "Back watershed protection to lower costs and protect health in {state}."
+      - "Uphold climate-smart rules that keep timber work viable."
+      - "Support apprentices and operators with stable, responsible policy."
+    genz:
+      - "Keep our forests roadless. Keep the jobs in {region}."
+      - "Do not trade futures for quick cash."
+      - "Tell leaders: protect the forest, protect the paycheck in {state}."
+      - "Stop boom–bust. Choose steady."
+      - "Back the {rule_name} so we can build careers, not layoffs."
+    trumper:
+      - "Back America’s timber families. Keep the {rule_name} strong in {region}."
+      - "Stop wasteful road spending and protect taxpayers and mills in {state}."
+      - "Tell Congress to defend our resource base from reckless giveaways."
+      - "Choose America First. Protect the land and the jobs it supports."
+      - "Stand up for steady work and strong forests. Keep roadless protections."
+    legalese:
+      - "Do not rescind the {rule_name}; it sustains yield and reduces legal risk in {region}."
+      - "Direct agencies to comply with NFMA, NEPA, and CWA obligations in {state}."
+      - "Maintain roadless character to avoid foreseeable harms under the APA."
+      - "Affirm multiple-use without externalizing costs to communities."
+      - "Ensure durable, cost-effective stewardship that protects industry and ecosystems."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say no to wasteful roads. Say yes to steady jobs in {region}."
+      - "Help protect mills and crews in {state}."
+      - "Back roadless protections to keep paychecks coming."
+      - "Keep forests healthy so work stays strong."

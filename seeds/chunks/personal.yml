@@ -1,0 +1,79 @@
+# seeds/chunks/personal.yml
+# -----------------------------------------------------------------------------
+# PERSONAL SENTENCE COOKBOOK (tone-based)
+# -----------------------------------------------------------------------------
+# The UI will:
+#   • Choose a stem from `by_tone.{tone}` if present, else from `stems`.
+#   • Filter out stems that require {state}/{region_def} if those aren’t selected.
+#   • Token-replace and prefill the textarea with "<stem> ".
+#   • If the user leaves it blank or unchanged, it autocompletes with `default`.
+#
+# TOKENS AVAILABLE:
+#   {state}, {region}, {region_def}, {role}, {role_label}, {issue_label}, {rule_name}
+# -----------------------------------------------------------------------------
+
+personal:
+  # Global fallback stems used if a tone bucket is missing/empty
+  stems:
+    - "In {state},"
+    - "Across {region_def},"
+    - "As a {role_label},"
+    - "{issue_label} matters in {region_def} because"
+    - "From experience in {state},"
+
+  # One short hint under the field
+  hint: "Finish this sentence (or leave it and we’ll complete it for you)."
+
+  # If the user doesn’t add anything, we’ll append this to the chosen stem.
+  default: "forests help me and my community."
+
+  # Tone-specific stems
+  by_tone:
+    serious:
+      - "Across {region_def},"
+      - "In {state},"
+      - "As a {role_label},"
+      - "From experience in {state},"
+      - "{issue_label} matters in {region_def} because"
+
+    boomer:
+      - "Back in {state},"
+      - "In {region_def},"
+      - "As a {role_label},"
+      - "From a lifetime in {state},"
+      - "For our grandkids in {region_def},"
+
+    millennial:
+      - "In {state},"
+      - "Across {region_def},"
+      - "As a {role_label},"
+      - "For our future in {region_def},"
+      - "From experience in {state},"
+
+    genz:
+      - "In {state},"
+      - "Across {region_def},"
+      - "As a {role_label},"
+      - "For our future in {region_def},"
+      - "{issue_label} hits different in {state} because"
+
+    trumper:
+      - "In {state},"
+      - "Across {region_def},"
+      - "As a {role_label},"
+      - "For America’s future in {region_def},"
+      - "{issue_label} matters in {state} because"
+
+    legalese:
+      - "In {state},"
+      - "Across {region_def},"
+      - "As a {role_label},"
+      - "From experience in {state},"
+      - "Given {issue_label} in {region_def},"
+
+    simple:
+      - "In {state},"
+      - "Across {region_def},"
+      - "As a {role_label},"
+      - "Here in {state},"
+      - "{issue_label} matters here because"

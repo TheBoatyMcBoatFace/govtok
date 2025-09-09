@@ -1,0 +1,4 @@
+opening:
+  defaults:
+    - "I am writing to ask you to maintain the {rule_name}."
+    - "I urge you to keep the {rule_name} in place."

@@ -1,0 +1,192 @@
+id: private-equity
+label: "Private Equity"
+emoji: "💰"
+order: 240
+aliases:
+  - investor
+  - finance professional
+  - asset manager
+tags:
+  - finance
+  - investment
+  - policy
+
+about: "Investors and asset managers who focus on long-term value, risk management, and protecting portfolio stability by supporting sustainable policy frameworks."
+
+
+banks:
+  openers:
+    serious:
+      - "As {role_label}s in {region}, we open with one fact: roadless protections reduce regulatory and environmental risk for investors."
+      - "Stable policy creates long-term value and builds confidence in public markets in {state}."
+      - "The {rule_name} prevents costly liabilities tied to flooding, erosion, and litigation."
+      - "Protecting forests safeguards ecosystem services worth billions annually across {region}."
+      - "Rescinding the {rule_name} introduces uncertainty that markets dislike in {state}."
+    boomer:
+      - "I have seen bad land policy sink investments before in {region}."
+      - "Markets run on trust. You do not build that by gutting protections."
+      - "Short-term logging profits cannot match the long-term value of intact forests."
+      - "Deregulation often costs more than it saves in {state}."
+      - "Healthy land supports healthy portfolios."
+    millennial:
+      - "As {role_label}s, we want sustainability built in. Roadless forests deliver that in {region}."
+      - "Private equity seeks climate-smart, risk-adjusted returns. The {rule_name} supports both."
+      - "Forests are natural capital. Protecting them is good business in {state}."
+      - "We want investments that last, not quick gains that destroy value."
+      - "Markets reward stability and responsibility in {region}."
+    genz:
+      - "No forests means no future returns in {region}."
+      - "Risky roads wreck long-term value."
+      - "Roadless equals stability. Markets prefer that."
+      - "Protecting forests protects capital in {state}."
+      - "Short-term cuts become long-term losses."
+    trumper:
+      - "A strong America means strong investments in {region}."
+      - "Taxpayers should not bail out industries that wreck forests."
+      - "The {rule_name} protects American assets and keeps jobs steady in {state}."
+      - "Patriots want policies that defend wealth, not destroy it."
+      - "America First means stable land and stable markets."
+    legalese:
+      - "The {rule_name} mitigates liabilities under CERCLA and the Clean Water Act in {region}."
+      - "Maintaining it supports NFMA sustained-yield obligations."
+      - "Rescission increases litigation risk under NEPA and the ESA in {state}."
+      - "The {rule_name} aligns with fiduciary duties by minimizing environmental risk."
+      - "Regulatory certainty under the {rule_name} benefits private equity portfolios."
+    simple:
+      - "The {rule_name} keeps markets stable in {region}."
+      - "No roads means less risk for investors."
+      - "Protecting forests protects capital in {state}."
+      - "Roadless lands are good for business."
+      - "Stable policy means stable returns."
+
+  bridges:
+    serious:
+      - "Roadless protections tie directly to risk mitigation for investors in {state}."
+      - "Stable forests mean fewer lawsuits, so portfolios stay stronger in {region}."
+      - "The {rule_name} blocks cascading liabilities from erosion and flooding."
+      - "Market certainty follows policy certainty under roadless safeguards."
+      - "Protecting ecosystems reduces costs across industries."
+    boomer:
+      - "We saw markets stumble when deregulation hit forests too hard in {region}."
+      - "Good rules keep bad surprises off the books in {state}."
+      - "Healthy land equals steady value, so investors gain from protections."
+      - "Markets reward consistency, not boom-bust cycles from short-term cuts."
+      - "Lessons from the past show roadless protections support long-term growth."
+    millennial:
+      - "Sustainability is core to returns. Forests are part of the portfolio in {state}."
+      - "The {rule_name} balances financial health with environmental health in {region}."
+      - "Smart capital flows to stability, not to falling forests."
+      - "Investments tied to intact ecosystems deliver compounding value."
+      - "Climate-smart assets outperform risky deregulation bets."
+    genz:
+      - "Short-term logging hype becomes long-term value loss in {region}."
+      - "Markets like stability, not chaos from erosion and lawsuits in {state}."
+      - "Roadless means fewer risks and more durable returns."
+      - "Capital grows where forests stand, not where roads collapse."
+      - "Protecting forests protects the bag."
+    trumper:
+      - "Taxpayers carry cleanup costs, so reckless roads hurt families and portfolios in {region}."
+      - "The {rule_name} keeps American capital secure and local jobs steady in {state}."
+      - "Patriots back rules that preserve wealth for future generations."
+      - "Strong rules block weak profits that cost more later."
+      - "Markets thrive when America First protects both land and value."
+    legalese:
+      - "Rescission raises compliance exposure under NEPA and the ESA in {state}."
+      - "Maintaining roadless status supports duty-of-care obligations for fiduciaries."
+      - "Cumulative impact analyses show rising portfolio risk without protections."
+      - "Litigation risk climbs when statutory safeguards are removed in {region}."
+      - "The {rule_name} links sustainability mandates to investor stability."
+    simple:
+      - "No roads means less risk."
+      - "Roadless keeps value steady in {region}."
+      - "Stable forests mean stable money in {state}."
+      - "Good rules make safer investments."
+      - "Protect land to protect returns."
+
+  lines:
+    serious:
+      - "Roadless protections reduce regulatory and environmental risk for investors."
+      - "Stable policy creates long-term value and confidence in public markets."
+      - "The {rule_name} prevents liabilities tied to flooding, erosion, and litigation."
+      - "Protecting forests safeguards ecosystem services worth billions each year."
+      - "Rescinding the {rule_name} adds uncertainty that markets reject."
+    boomer:
+      - "Bad land policy can sink investments. The {rule_name} keeps things steady."
+      - "Markets run on trust, not on gutted protections."
+      - "Short-term logging profits cannot match the value of intact forests."
+      - "Deregulation often costs more than it saves."
+      - "Healthy land supports healthy portfolios."
+    millennial:
+      - "Investors want sustainability built in. Roadless forests deliver that."
+      - "Risk-adjusted, climate-smart returns align with the {rule_name}."
+      - "Forests are natural capital that compounds value."
+      - "We invest for durability, not for quick gains that destroy value."
+      - "Markets reward stable and responsible policy."
+    genz:
+      - "No forests means no future returns."
+      - "Risky roads destroy long-term value."
+      - "Roadless equals stability that markets favor."
+      - "Protecting forests protects capital."
+      - "Short-term cuts become long-term losses."
+    trumper:
+      - "Strong America means strong investments."
+      - "Taxpayers should not bail out forest damage."
+      - "The {rule_name} protects American assets and steady jobs."
+      - "Policy should defend wealth, not destroy it."
+      - "America First needs stable land and stable markets."
+    legalese:
+      - "The {rule_name} limits CERCLA and Clean Water Act exposure."
+      - "NFMA sustained-yield planning is supported by roadless status."
+      - "Rescission elevates litigation risk under NEPA and the ESA."
+      - "Fiduciary duty favors policies that minimize environmental risk."
+      - "Regulatory certainty under the {rule_name} supports portfolio resilience."
+    simple:
+      - "The {rule_name} keeps markets stable."
+      - "No roads means less risk."
+      - "Protecting forests protects capital."
+      - "Roadless lands help businesses thrive."
+      - "Stable policy brings stable returns."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Stand with {role_label}s to reduce risk and protect markets in {region}."
+      - "Back long-term value over short-term chaos in {state}."
+      - "Support safeguards that investors and communities rely on."
+      - "Keep protections strong so portfolios and forests stay secure."
+    boomer:
+      - "Please protect the {rule_name}. We have seen deregulation sink investments in {region}."
+      - "Tell leaders to respect markets by respecting land in {state}."
+      - "Stand for steady policy so families and funds thrive."
+      - "Raise your voice for healthy forests and healthy portfolios."
+      - "Do not let short-term greed undo decades of progress."
+    millennial:
+      - "Please keep the {rule_name}. Investors need stability and sustainability in {region}."
+      - "Support climate-smart portfolios by protecting forests in {state}."
+      - "Join {role_label}s demanding long-term security over quick collapses."
+      - "Act now to back policies that balance profit and protection."
+      - "Protect future returns by safeguarding forests today."
+    genz:
+      - "Keep it roadless and keep it stable in {region}."
+      - "Please protect the {rule_name}. Risky roads create risky futures in {state}."
+      - "Tell leaders that no forests means no returns."
+      - "Stand up for capital and climate. Protect both."
+      - "Save the bag by saving the forests."
+    trumper:
+      - "Stand with American investors. Keep the {rule_name} strong in {region}."
+      - "Stop wasteful deregulation that harms taxpayers and portfolios in {state}."
+      - "Protect American assets and jobs with roadless safeguards."
+      - "Tell Congress that America First needs stable land and stable wealth."
+      - "Defend families’ savings and forests together."
+    legalese:
+      - "Please do not rescind the {rule_name}. It mitigates liabilities and supports compliance in {state}."
+      - "Urge agencies to maintain NFMA and NEPA consistency in {region}."
+      - "Petition for regulatory stability that protects portfolio value."
+      - "Affirm compliance pathways that minimize investor exposure."
+      - "Submit comments supporting durable safeguards for financial markets."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say no to roads and yes to stability in {region}."
+      - "Protect forests and protect returns in {state}."
+      - "Back the rule that keeps markets steady."
+      - "Protect land to protect money."

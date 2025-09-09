@@ -1,0 +1,68 @@
+# -----------------------------------------------------------------------------
+# PATTERNS = BODY SHAPE ONLY
+# -----------------------------------------------------------------------------
+# The generator:
+#   • prepends salutation from chunks.salutation
+#   • prepends an intro sentence (role opener by tone, else chunks.opening.defaults)
+#   • uses ONE of these patterns for the BODY ONLY
+#   • appends the user personal line (if given)
+#   • appends ONE ask line (from role.banks.asks.{tone})
+#   • appends final closing from chunks.closing
+#
+# IMPORTANT:
+#   • Do NOT reference asks or closers here (avoids duplicates).
+#   • Use {tone} only inside role.* pick paths.
+#   • `format: "result:{text}"` prepends a random connector from connectors.result.
+# -----------------------------------------------------------------------------
+
+patterns:
+
+  # Mid-length: role → problem → mechanisms (+local) → budget → example
+  mid_length:
+    weight: 3
+    paragraphs:
+      - slots:
+          - { pick: "role.banks.openers.{tone}", require: true }
+          - { pick: "role.banks.lines.{tone}",   maybe: 0.6 }
+          - { pick: "issue.banks.problem" }
+
+      - slots:
+          - { pick: "issue.banks.mechanisms" }
+          - { pick: "issue.banks.local_hooks.region", if: "has_region" }
+          - { pick: "issue.banks.local_hooks.state",  if: "has_state" }
+          - { pick: "issue.banks.budget", maybe: 0.6 }
+          - { pick: "issue.banks.examples", format: "result:{text}", maybe: 0.6 }
+
+  # Long: punchy issue lead → role bridge → mechanisms/local → concrete example
+  long:
+    weight: 2
+    paragraphs:
+      - slots:
+          - { pick: "issue.banks.taglines", require: true }
+          - { pick: "issue.banks.facts",    maybe: 0.7 }
+
+      - slots:
+          - { pick: "role.banks.bridges.{tone}", require: true }
+          - { pick: "issue.banks.mechanisms" }
+          - { pick: "issue.banks.local_hooks.region", if: "has_region" }
+          - { pick: "issue.banks.local_hooks.state",  if: "has_state" }
+
+      - slots:
+          - { pick: "issue.banks.examples", format: "result:{text}" }
+
+  # Short: light role line → quick context → crisp mechanisms/local → example
+  short:
+    weight: 2
+    paragraphs:
+      - slots:
+          - { pick: "role.banks.lines.{tone}",   maybe: 0.6 }
+          - { pick: "issue.banks.taglines",      maybe: 0.6 }
+
+      - slots:
+          - { pick: "issue.banks.mechanisms",    require: true }
+          - { pick: "issue.banks.problem",       maybe: 0.6 }
+          - { pick: "issue.banks.local_hooks.region", if: "has_region" }
+          - { pick: "issue.banks.local_hooks.state",  if: "has_state" }
+
+      - slots:
+          - { pick: "issue.banks.examples", format: "result:{text}", maybe: 0.7 }

@@ -1,0 +1,30 @@
+default:
+  - "Thank you"
+  - "Thank you for considering my comment"
+  - "All the best from a concerned citizen"
+boomer:
+  - "Respectfully, a concerned citizen"
+  - "Yours truly, a taxpayer who remembers better days"
+  - "With the wisdom of experience"
+millennial:
+  - "Thanks, now back to paying student loans"
+  - "Gratefully, while juggling three side hustles"
+  - "Signed with a reusable coffee cup in hand"
+genz:
+  - "I truly am disgusted by what you are doing..."
+  - "Ok boomer, save the planet "
+  - "Sent from my cracked iPhone at 2am"
+  - "Peace, love, and roadless vibes "
+serious:
+  - "Respectfully submitted for the administrative record"
+  - "Thank you for your consideration and diligence"
+  - "Submitted in the public interest"
+legalese:
+  - "Respectfully, pursuant to 5 U.S.C. § 553(c)"
+  - "Submitted in accordance with NEPA, NFMA, and the APA"
+  - "As such, this constitutes a formal comment under the rulemaking docket"
+trumper:
+  - "Thanks for Making our Forests Great Again"
+  - "In Trump We Trust"
+  - "Signed, a totally stable genius voter"
+  - "God, Guns, and Trump Forever "

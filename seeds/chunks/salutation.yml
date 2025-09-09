@@ -1,0 +1,49 @@
+salutation:
+  default:
+    - "Hello,"
+    - "Dear USDA Forest Service,"
+    - "To whom it may concern,"
+    - "Greetings,"
+    - "Dear Decision Makers,"
+
+  serious:
+    - "Dear USDA Forest Service,"
+    - "To the Reviewing Officer,"
+    - "Dear Forest Service Officials,"
+    - "To the U.S. Department of Agriculture, Forest Service,"
+    - "Dear Policy and Planning Team,"
+
+  boomer:
+    - "To the U.S. Forest Service team,"
+    - "Dear Folks at the Forest Service,"
+    - "To the Rangers and Staff who keep our lands safe,"
+    - "Dear Forest Service, from someone who remembers when America built things,"
+    - "To the hard-working men and women of the USFS,"
+
+  millennial:
+    - "Hello USDA Forest Service,"
+    - "Hey Forest Service, thanks for being here,"
+    - "To the public servants keeping trails open,"
+    - "Hi USFS team—writing this between Zoom calls,"
+    - "Hey Forest Service, let’s talk climate and community,"
+
+  genz:
+    - "Hey USFS "
+    - "Yo Forest Service fam,"
+    - "Dear Tree Guardians "
+    - "What’s up Forest Service squad?"
+    - "Hey hey, protect the vibes pls "
+
+  trumper:
+    - "Dear Patriots at the Forest Service,"
+    - "To the Proud Defenders of American Timber,"
+    - "Dear Keepers of God’s Forests, MAGA forever,"
+    - "To the Forest Service: "
+    - "Dear USFS, Trump will save our lands "
+
+  simple:
+    - "Hello Forest Service,"
+    - "Hi Forest Team,"
+    - "Dear Rangers,"
+    - "Hello USDA,"
+    - "Hi there,"

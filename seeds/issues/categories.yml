@@ -1,0 +1,22 @@
+# seeds/issues/categories.yml
+categories:
+  water:
+    label: "Water"
+    emoji: "💦"
+    order: 100
+  wildlife:
+    label: "Wildlife"
+    emoji: "🐻"
+    order: 200
+  economy:
+    label: "Economy"
+    emoji: "💵"
+    order: 300
+  safety:
+    label: "Safety"
+    emoji: "🔥"
+    order: 400
+  climate:
+    label: "Climate"
+    emoji: "🌎"
+    order: 500

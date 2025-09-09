@@ -1,0 +1,189 @@
+id: hiker
+label: "Hiker / Backpacker"
+about: "A person who values intact trails, shade, and clean headwaters."
+order: 30
+emoji: "🎒"
+aliases: ["backpacker"]
+tags: ["outdoors", "recreation"]
+
+
+banks:
+  # ──────────────── OPENING SENTENCES ────────────────
+  openers:
+    serious:
+      - "Hiking through these forests in {region} is how I recharge."
+      - "Intact trails and headwaters in {state} are irreplaceable."
+      - "Erosion and trash follow logging roads; protecting these places is common sense."
+      - "Wild places are finite and roads leave permanent scars."
+      - "Quiet forests nurture wildlife and people alike."
+    boomer:
+      - "I’ve walked these woods for decades; roads erase that wildness."
+      - "Forests in {region} are worth more standing than cut."
+      - "Once the roads come in, the silence is gone forever."
+      - "We cannot pave what cannot be unpaved."
+      - "Leave our last quiet places alone in {state}."
+    millennial:
+      - "These forests are climate infrastructure, not bulldozer playgrounds."
+      - "Roadless areas keep budgets sane and ecosystems intact."
+      - "I want my kids to hike wild trails in {region}, not dead-end spur roads."
+      - "Shade, water, and wildlife matter more than new access roads."
+      - "Smart policy is no new roads in wild places."
+    genz:
+      - "Why are we still building roads in 2025? Touch grass, not concrete."
+      - "Stop speed-running deforestation in {region}."
+      - "Keep it wild or keep it. Roads kill the vibes."
+      - "Forests > asphalt. Streams > street names."
+      - "Roads = lag. Forests = life."
+    trumper:
+      - "Real Americans want strong forests, not weak rules."
+      - "Cut waste, not forests. Keep the {rule_name}."
+      - "No taxpayer boondoggles for unneeded roads in {state}."
+      - "Protect hunting and fishing habitat by keeping forests intact."
+      - "America First means keeping our forests wild."
+    legalese:
+      - "Rescinding the {rule_name} without science is arbitrary and capricious."
+      - "Rollback conflicts with NEPA and invites litigation in {region}."
+      - "The {rule_name} remains consistent with NFMA and ESA duties."
+      - "A reversal lacks a defensible record of decision."
+      - "Impacts to listed species demand full ESA review in {state}."
+    simple:
+      - "Keep forests roadless. Don’t wreck the trails."
+      - "Clean water beats new roads."
+      - "Leave wild places wild in {region}."
+      - "Roads are forever; forests are fragile."
+      - "Protect the habitat. Keep the {rule_name}."
+
+  # ──────────────── BRIDGE SENTENCES ────────────────
+  bridges:
+    serious:
+      - "I’ve seen the erosion and trash that follow logging roads."
+      - "Roadless protections safeguard wildlife habitat and watersheds."
+      - "Erosion harms streams in {state} once roads go in."
+      - "Protecting these areas is common-sense climate action."
+      - "Quiet forests support both recreation and wildlife in {region}."
+    boomer:
+      - "Every new road brings erosion and scars."
+      - "The best maintenance is not building a road in the first place."
+      - "Roadless areas preserve the quiet our kids deserve."
+      - "Forests stand taller without bulldozers."
+      - "I know what roads do to streams in {region}."
+    millennial:
+      - "Forests are climate infrastructure, not line items for industry."
+      - "We’re already stretched thin—don’t add costly roads that wreck watersheds in {state}."
+      - "Healthy forests mean healthier communities."
+      - "Public lands should serve people, not special interests."
+      - "Roadless keeps ecosystems and budgets in check."
+    genz:
+      - "Roads bring trash and runoff. Hard pass."
+      - "Protect the main quest: clean water and habitat."
+      - "Forests without roads thrive. Streams without sediment live."
+      - "No DLC for logging trucks in real life."
+      - "Wild forests > concrete in {region}."
+    trumper:
+      - "Road projects cost money we don’t have."
+      - "More roads, more debt, more erosion—classic government waste."
+      - "Keeping forests intact saves taxpayer dollars."
+      - "The {rule_name} is common-sense conservation."
+      - "No deep-state boondoggles in {region}."
+    legalese:
+      - "Rollback heightens sediment risks not mitigated in the EA."
+      - "The change is arbitrary under the APA without sound science."
+      - "NEPA requires full analysis of road impacts in {state}."
+      - "ESA-listed species face increased risks without {rule_name} safeguards."
+      - "Consistency with forest plans remains unaddressed."
+    simple:
+      - "Roads ruin streams."
+      - "Forests without roads = clean water."
+      - "More roads, more problems."
+      - "This is dumb. Leave the {rule_name} alone."
+      - "Wild places stay safe without new roads."
+
+  # ──────────────── SUPPORTING LINES ────────────────
+  lines:
+    serious:
+      - "Trails and watersheds aren’t replaceable, but roads are permanent scars."
+      - "Wild places are finite. Each new road is a step backward."
+      - "Roadless areas protect climate, water, and wildlife together."
+      - "Every mile of road adds decades of maintenance costs."
+      - "Erosion from roads in {state} harms downstream fisheries."
+    boomer:
+      - "I’ve been walking these woods longer than roads last."
+      - "Don’t pave what can’t be unpaved."
+      - "Leave our last quiet places alone."
+      - "Roads ruin heritage and wildness in {region}."
+      - "Forests are worth more standing than cut."
+    millennial:
+      - "Roadless keeps ecosystems intact and budgets sane."
+      - "Forests in {state} are climate safety nets, not bulldozer playgrounds."
+      - "Shade, water, and wildlife matter more than new roads."
+      - "Healthy forests mean healthier communities."
+      - "Smart policy is no new roads in wild places."
+    genz:
+      - "Keep it wild. Roads = lag. Forests = vibes."
+      - "Protect the main quest: clean water + habitat."
+      - "No speed-running deforestation."
+      - "Wild forests > concrete."
+      - "Streams are life in {region}."
+    trumper:
+      - "Keep America’s forests great—don’t hand them to lobbyists."
+      - "America first means wild forests, not waste."
+      - "Protect hunting and fishing by keeping habitat intact."
+      - "Road boondoggles drain taxpayer wallets."
+      - "Forests stay great without new roads in {state}."
+    legalese:
+      - "The {rule_name} aligns with NFMA and NEPA; rescission lacks a defensible record."
+      - "Rollback conflicts with NEPA and exposes liability."
+      - "Rescission fails APA standards of reasoned decision-making."
+      - "Impacts to listed species require ESA review in {region}."
+      - "The {rule_name} lawfully protects public lands."
+    simple:
+      - "Keep the {rule_name}. Don’t wreck the forests."
+      - "Clean water beats new roads."
+      - "Leave wild places wild."
+      - "Roads are forever. Don’t build them."
+      - "Forests belong to all of us in {state}."
+
+  # ──────────────── ASK / CALL-TO-ACTION ────────────────
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Stand with {role_label}s to protect wild trails in {region}."
+      - "Keep watersheds intact in {state}."
+      - "Defend the last quiet forests from destructive roads."
+      - "Join us in protecting climate, water, and wildlife."
+    boomer:
+      - "Keep our forests roadless for future generations."
+      - "Protect the {rule_name} so grandkids can hike here in {region}."
+      - "Speak up before wild places are lost forever."
+      - "Stand with hikers who have seen the damage roads bring in {state}."
+      - "Leave the wild wild."
+    millennial:
+      - "Protect the {rule_name}—our kids deserve wild trails."
+      - "Demand roadless protections for {region}."
+      - "Support smart policy that saves money and nature in {state}."
+      - "Act now to defend our generation’s outdoor heritage."
+      - "Help keep ecosystems and budgets intact."
+    genz:
+      - "Keep it wild, not paved—back the {rule_name}."
+      - "Stop roads before they ruin vibes in {region}."
+      - "Forests > roads. Say it louder."
+      - "Defend clean water and habitat in {state}."
+      - "Protect forests, protect our future."
+    trumper:
+      - "Stand up for America’s forests with the {rule_name}."
+      - "Keep the {rule_name} strong to stop waste in {region}."
+      - "Tell Congress to cut roads and cut debt."
+      - "Real patriots protect the land God gave us in {state}."
+      - "Forests over waste, every time."
+    legalese:
+      - "Do not rescind the {rule_name}; it aligns with NFMA and NEPA."
+      - "Uphold statutory protections in {region}."
+      - "Ensure ESA and APA compliance in {state}."
+      - "Support continued {rule_name} protections."
+      - "Petition decision-makers to uphold watershed safeguards."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say no to roads, yes to forests in {region}."
+      - "Help save wild trails in {state}."
+      - "Back the {rule_name} to protect water and habitat."
+      - "Don’t let roads ruin forests."

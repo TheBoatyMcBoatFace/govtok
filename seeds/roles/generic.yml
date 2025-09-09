@@ -1,0 +1,192 @@
+id: citizen
+label: "Citizen"
+emoji: "🧑‍🤝‍🧑"
+order: 90
+aliases:
+  - community member
+  - local resident
+  - voter
+tags:
+  - public
+  - civic
+  - community
+
+about: "Everyday people who depend on public lands for clean water, recreation, and heritage, and who care about wise use of shared resources."
+
+
+banks:
+  openers:
+    serious:
+      - "Roadless forests in {region} protect drinking water supplies millions of {role_label}s rely on."
+      - "Public lands should stay intact for all, not opened for a few industries in {state}."
+      - "The {rule_name} ensures taxpayers do not subsidize damaging roads and logging."
+      - "Forests without roads support cleaner air and stronger communities."
+      - "{role_label}s benefit when our shared lands are kept healthy and wild."
+    boomer:
+      - "I grew up knowing these forests were ours to share, not to carve up for profit in {region}."
+      - "We have seen too much land lost already. Keep what is left roadless in {state}."
+      - "These woods belong to all Americans, not just the timber companies."
+      - "We paid for these lands. Do not waste them by tearing in new roads."
+      - "Protecting forests means protecting the American way of life."
+    millennial:
+      - "We pay taxes for public lands, not corporate giveaways. Keep the {rule_name}."
+      - "Our generation wants sustainable futures, not short-term profits in {region}."
+      - "Clean water, clean air, and outdoor space are what {role_label}s need."
+      - "Roadless lands are part of our identity as Americans. We cannot lose that."
+      - "We want smart policy that protects people, not special interests in {state}."
+    genz:
+      - "Public lands = for the people, not bulldozers in {region}."
+      - "Our forests in {state} are not for sale."
+      - "roadless forests = healthy future. That is what {role_label}s deserve."
+      - "Why destroy what we all share for corporate cash?"
+      - "Keep it wild. Keep it ours."
+    trumper:
+      - "These are America’s forests. Do not let DC hand them to corporations in {region}."
+      - "Real patriots protect public lands for {role_label}s, not lobbyists."
+      - "Taxpayers in {state} should not foot the bill for wasteful roads."
+      - "Keep our forests strong and free. The {rule_name} does that."
+      - "America first means protecting the land we all share."
+    legalese:
+      - "{role_label}s’ access to clean water is supported by the Safe Drinking Water Act and the {rule_name}."
+      - "The {rule_name} advances multiple-use mandates under NFMA for broad public benefit in {region}."
+      - "Rescission would increase taxpayer costs, conflicting with fiscal accountability statutes."
+      - "NEPA requires safeguarding public resources for current and future generations; the {rule_name} does so."
+      - "Public trust doctrine supports protecting shared lands from unnecessary degradation in {state}."
+    simple:
+      - "These forests belong to all of us."
+      - "Roadless lands protect our water and air in {region}."
+      - "Do not waste taxpayer money on roads."
+      - "Keep our public lands healthy."
+      - "{role_label}s deserve forests, not clearcuts in {state}."
+
+  bridges:
+    serious:
+      - "Roadless forests reduce costs by protecting watersheds that supply {region} communities."
+      - "Public lands lose value when roads cut them up for a few industries."
+      - "The {rule_name} prevents taxpayers in {state} from paying for corporate logging roads."
+      - "Cleaner air and stronger communities follow from intact forests."
+      - "Shared resources require shared responsibility to protect them."
+    boomer:
+      - "We have seen land lost to logging roads before, and citizens in {region} paid the price."
+      - "These woods belong to the people, not to private companies in {state}."
+      - "Public lands should never be wasted for short-term gain."
+      - "Once the roads go in, the wild places we loved are gone."
+      - "Protecting forests keeps our national heritage alive."
+    millennial:
+      - "Roadless protections ensure tax dollars serve people, not polluters in {region}."
+      - "Our generation fights for clean water and clean air, not corporate giveaways."
+      - "Public lands should serve citizens, not private interests in {state}."
+      - "Forests connect identity, economy, and recreation for all."
+      - "Protecting shared lands is smart and future-proof policy."
+    genz:
+      - "Bulldozers wreck what belongs to all of us in {region}."
+      - "Forests sold to corporations take away our future."
+      - "roadless forests = climate-safe and people-safe."
+      - "We deserve better than dirty deals in {state}."
+      - "Shared lands should stay wild for everyone."
+    trumper:
+      - "Patriots should not pay for wasteful roads that serve big corporations."
+      - "The {rule_name} keeps forests free for American families in {region}."
+      - "Government must protect, not sell out, public lands."
+      - "Corporate greed should not decide our forests’ fate in {state}."
+      - "Public lands are American heritage, not corporate property."
+    legalese:
+      - "The Safe Drinking Water Act safeguards community water supplies in {region}."
+      - "Fiscal statutes bar subsidizing private industry with public funds."
+      - "The {rule_name} upholds NEPA by prioritizing shared resources for citizens."
+      - "NFMA multiple-use mandates include protecting broad public benefits."
+      - "Public trust doctrine obligates preservation of common resources."
+    simple:
+      - "Roads cost taxpayers in {state}."
+      - "Public forests should stay wild."
+      - "Shared lands need protection in {region}."
+      - "Roadless means safe water and safe air."
+      - "Keep forests for people, not companies."
+
+  lines:
+    serious:
+      - "The {rule_name} ensures taxpayers do not subsidize damaging roads and logging."
+      - "Public lands in {region} should stay intact for all, not opened for a few industries."
+      - "Forests without roads support cleaner air and stronger communities."
+      - "{role_label}s benefit when our shared lands are kept healthy and wild."
+      - "Roadless forests protect drinking water for millions in {state}."
+    boomer:
+      - "I grew up knowing these forests were ours to share, not carve for profit."
+      - "These woods belong to all Americans, not just timber companies in {state}."
+      - "We have already lost too much land in {region}. Keep what is left roadless."
+      - "We paid for these lands. Do not waste them with roads."
+      - "Protecting forests protects the American way of life."
+    millennial:
+      - "We pay taxes for public lands, not corporate giveaways."
+      - "Our generation wants sustainable futures, not short-term profits."
+      - "Clean water, clean air, and outdoor space matter in {state}."
+      - "Roadless lands are part of our American identity in {region}."
+      - "We want policies that put people first, not corporations."
+    genz:
+      - "Public lands = for the people, not bulldozers."
+      - "Our forests in {region} are not for sale."
+      - "roadless forests = healthy future. That is what we deserve."
+      - "Why destroy what we share for corporate cash in {state}?"
+      - "Keep it wild. Keep it ours."
+    trumper:
+      - "These are America’s forests. Do not let DC hand them to corporations."
+      - "Real patriots protect public lands for citizens, not lobbyists in {state}."
+      - "Taxpayers should not pay for wasteful roads."
+      - "The {rule_name} keeps forests strong and free in {region}."
+      - "America first means protecting land we all share."
+    legalese:
+      - "The {rule_name} advances multiple-use mandates under NFMA for public benefit."
+      - "Rescission would raise taxpayer costs in {region}, conflicting with fiscal statutes."
+      - "NEPA requires protection of resources for present and future generations."
+      - "Public trust doctrine safeguards shared lands from unnecessary degradation."
+      - "The Safe Drinking Water Act protects water for {state} communities."
+    simple:
+      - "These forests belong to all of us."
+      - "Roadless lands protect water and air in {region}."
+      - "Do not waste taxpayer money on roads."
+      - "Keep our public lands healthy in {state}."
+      - "We deserve forests, not clearcuts."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Stand with {role_label}s to protect public lands in {region}."
+      - "Act now to keep forests clean and communities strong."
+      - "Join us in defending water, air, and forests in {state}."
+      - "Support the {rule_name} for the health of future generations."
+    boomer:
+      - "Tell leaders not to sell out public lands in {region}."
+      - "Protect the {rule_name} so our grandkids inherit forests."
+      - "Stand up for the American way of life. Protect our lands."
+      - "Speak out before we lose the last wild places in {state}."
+      - "Raise your voice to keep forests roadless."
+    millennial:
+      - "Please protect the {rule_name} for future citizens."
+      - "Demand smart policy that puts people before profit in {region}."
+      - "Raise your voice for sustainable public lands."
+      - "Support clean water, clean air, and outdoor space in {state}."
+      - "Act now to defend our generation’s future."
+    genz:
+      - "Keep it wild. Keep it ours. Support the {rule_name}."
+      - "Stop roads before they ruin our forests in {region}."
+      - "Tell leaders that public lands are not for sale."
+      - "Save the forests. Save the future in {state}."
+      - "Back roadless protections or lose the vibe."
+    trumper:
+      - "Stand up for America’s forests with the {rule_name}."
+      - "Keep the {rule_name} strong for American families in {state}."
+      - "Tell Congress to stop wasteful roads in {region}."
+      - "Patriots defend our forests for future generations."
+      - "America first means keeping public lands free and wild."
+    legalese:
+      - "Do not rescind the {rule_name}; it fulfills statutory duties."
+      - "Urge agencies to uphold NEPA protections in {region}."
+      - "Submit comments supporting citizen rights under the Safe Drinking Water Act."
+      - "Advocate fiscal accountability by rejecting wasteful road projects in {state}."
+      - "Petition to preserve public trust obligations for future generations."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say no to roads and yes to forests in {region}."
+      - "Help save public lands in {state}."
+      - "Back the {rule_name} to protect our water."
+      - "Do not let roads waste our forests."

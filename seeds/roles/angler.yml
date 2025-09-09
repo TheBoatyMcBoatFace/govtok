@@ -1,0 +1,192 @@
+# seeds/roles/angler.yml
+id: angler-fisherman
+label: "Angler / Fisherman"
+emoji: "🎣"
+order: 150
+aliases:
+  - fisher
+  - fishing enthusiast
+  - sport fisherman
+tags:
+  - outdoors
+  - recreation
+  - fishing
+
+about: "People who fish for work or recreation, relying on clean waters, healthy fish stocks, and intact forest ecosystems."
+
+banks:
+  openers:
+    serious:
+      - "Roadless forests in {region} keep streams cold and clean, protecting trout and salmon runs vital to fisheries."
+      - "Healthy watersheds give {role_label}s the fish they depend on in {state}."
+      - "The {rule_name} protects the spawning grounds that matter most to anglers."
+      - "Fishing traditions begin with clean rivers—protected by roadless areas in {region}."
+      - "For {role_label}s, thriving streams mean thriving communities."
+    boomer:
+      - "I’ve seen clearcuts ruin streams in {region}. Once the fish are gone, they don’t come back easy."
+      - "Back in the day, we had clean rivers in {state}, and that meant good fishing."
+      - "Generations of {role_label}s know: strong fish come from strong waters."
+      - "When the creeks ran clear, we always had trout on the line."
+      - "Fishing memories last, but only if the waters stay wild in {region}."
+    millennial:
+      - "Fishing isn’t just a hobby, it’s tied to local jobs and clean rivers. Roadless lands in {region} keep both alive."
+      - "Healthy rivers in {state} sustain both small businesses and weekend traditions."
+      - "For our generation, the value is in experiences—roadless fishing keeps them alive."
+      - "We thrive when local waters and guiding economies thrive together."
+      - "Climate-smart protections mean better fishing for us and future families."
+    genz:
+      - "No {rule_name} = no fish. No fish = no fun."
+      - "Fishing in {region} hits different when streams run clear."
+      - "Sediment wrecks streams, and when streams are wrecked, fish are gone."
+      - "roadless forests = clean water = thriving trout."
+      - "Protect the streams, protect the vibes in {state}."
+    trumper:
+      - "American sportsmen in {region} deserve clean waters and full rivers, not muddy streams from wasteful roads."
+      - "Our fish stocks are a national treasure—don’t hand them to corporate loggers."
+      - "Strong rivers mean strong families fishing together in {state}."
+      - "Patriots protect our land and water; the {rule_name} keeps our streams great."
+      - "Real MAGA means leaving our kids rivers worth fishing."
+    legalese:
+      - "Rescission would undermine Clean Water Act protections by increasing sediment loads in navigable waters."
+      - "The {rule_name} aligns with NEPA obligations to minimize adverse impacts on aquatic ecosystems in {region}."
+      - "Section 303 of the Clean Water Act requires maintaining water quality; roadless areas support this duty."
+      - "Fish habitat protections are consistent with ESA Section 7, which mandates safeguarding listed species."
+      - "The {rule_name} limits road construction to reduce cumulative impacts under NFMA planning."
+    simple:
+      - "Roads muddy the water. Fish need clear streams."
+      - "No roads means healthy fish in {region}."
+      - "Clean water keeps fishing good."
+      - "Roadless forests protect rivers and trout in {state}."
+      - "Healthy fish need roadless lands."
+
+  bridges:
+    serious:
+      - "Logging roads add sediment to rivers, choking fish habitat {role_label}s depend on for sport and livelihood."
+      - "Erosion from roads harms spawning grounds; keeping areas roadless keeps fish strong."
+      - "Sediment blankets gravel beds in {region}, suffocating eggs and fry."
+      - "Roadless forests stabilize streambanks and protect aquatic food webs."
+      - "Cutting roads raises stream temperatures that salmon and trout cannot survive."
+    boomer:
+      - "We’ve learned the hard way—when you cut up the land, the rivers pay."
+      - "You start carving roads, you ruin the fishing. Simple as that."
+      - "I’ve seen rivers in {state} choke with silt after logging roads went in."
+      - "Camps and fish both vanish when the hillsides are torn apart."
+      - "Every road built makes fishing weaker for the next generation."
+    millennial:
+      - "Sediment from roads kills fish habitat, hurting both recreation and small businesses in {region}."
+      - "Protecting roadless forests is climate-smart—they store carbon and protect watersheds for fish."
+      - "Our economy in {state} depends on guides, outfitters, and fishers, all tied to clean rivers."
+      - "Roads cost us fish, and fish support local livelihoods."
+      - "Thriving ecosystems and thriving small businesses go hand in hand."
+    genz:
+      - "Sediment wrecks streams. Streams wrecked = fish gone."
+      - "You cut roads, you cut fish. End of story."
+      - "No clean rivers = no fishing content worth posting."
+      - "roadless forests = life. Roads = loss in {state}."
+      - "Protecting streams means protecting hangs with friends."
+    trumper:
+      - "Roads muddy rivers and waste taxpayer dollars in {region}."
+      - "Without strong rivers, America loses its sporting heritage."
+      - "Corporate greed shouldn’t decide the fate of our fish."
+      - "Patriots protect our land and water. The {rule_name} keeps our streams great."
+      - "Our fish stocks are a national treasure—why hand them over to corporate loggers?"
+    legalese:
+      - "The {rule_name} aligns with NEPA obligations to minimize adverse impacts on aquatic ecosystems."
+      - "Fish habitat protections comply with ESA Section 7, mandating safeguards for listed species."
+      - "Road construction creates foreseeable indirect effects under NEPA in {region}."
+      - "Cumulative sediment impacts violate Clean Water Act provisions."
+      - "Preservation of water quality is a statutory duty tied to fisheries."
+    simple:
+      - "No roads means healthy fish."
+      - "Roadless forests protect rivers and trout."
+      - "Cutting roads dirties streams and hurts fish in {region}."
+      - "Dirty rivers mean no fishing."
+      - "Less roads = more trout."
+
+  lines:
+    serious:
+      - "The {rule_name} safeguards watersheds that supply healthy fish populations for generations."
+      - "Our economy and culture rely on intact fisheries, which the {rule_name} protects."
+      - "Healthy rivers equal healthy communities in {region}."
+      - "Clean streams ensure legacy fishing traditions last."
+      - "Roadless protections are investments in fisheries’ futures."
+    boomer:
+      - "Clean water makes good fishing. Roads and logging don’t."
+      - "I want my grandkids to catch the same trout I did growing up. {rule_name} makes that possible."
+      - "When rivers run wild, fishing thrives in {region}."
+      - "Old timers know: once the streams go bad, they rarely recover."
+      - "Healthy fish mean healthy families and shared stories."
+    millennial:
+      - "Healthy fisheries mean food security and outdoor tradition—we can’t trade that for short-term logging."
+      - "Without intact streams, our fishing trips and local guiding economy collapse."
+      - "Fishing is culture, economy, and climate-smart recreation."
+      - "Strong watersheds in {state} sustain both ecology and economy."
+      - "We can’t sacrifice fish for fleeting profits."
+    genz:
+      - "Roadless lands = clean water = thriving trout."
+      - "Protect the streams, protect the vibes."
+      - "Healthy rivers = healthy hangs with friends."
+      - "Trout and chill only work if rivers stay wild."
+      - "Stars, streams, and squads—all need roadless lands in {region}."
+    trumper:
+      - "Strong, healthy rivers mean strong American families out fishing together."
+      - "Real MAGA means leaving our kids rivers worth fishing."
+      - "Proud nations conserve their waters and fish."
+      - "Fishing is freedom, and freedom starts with clean rivers in {state}."
+      - "American families deserve rivers full of life."
+    legalese:
+      - "Section 303 of the Clean Water Act requires maintaining water quality; roadless areas support this duty."
+      - "The {rule_name} limits on road construction reduce cumulative impacts under NFMA planning."
+      - "ESA compliance requires protection of spawning habitat."
+      - "NEPA requires consideration of fisheries as recreational and cultural resources."
+      - "Statutory precedent confirms protection of intact watersheds in {region}."
+    simple:
+      - "Clean water keeps fishing good."
+      - "Healthy fish need roadless lands."
+      - "No roads, more fish in {state}."
+      - "Clear rivers mean better fishing."
+      - "Good streams = good catches."
+
+  asks:
+    serious:
+      - "Support the {rule_name} so {role_label}s can keep fishing in {region}."
+      - "Stand with {role_label}s who depend on clean water and healthy fish stocks."
+      - "Please do not rescind the {rule_name}."
+      - "Protect spawning grounds and rivers for future fishers."
+      - "Act now to secure fishing traditions for coming generations."
+    boomer:
+      - "Let’s leave the rivers better than we found them."
+      - "Please protect the {rule_name} so my grandkids can fish in {region} like I did."
+      - "Tell leaders not to trade away fishing heritage."
+      - "Speak up before the streams go silent."
+      - "Do your part to save our waters from roads."
+    millennial:
+      - "Support sustainable fishing jobs by backing the {rule_name}."
+      - "Please keep {region} rivers clean and fishable."
+      - "Please protect the {rule_name} for local economies and traditions."
+      - "I beg you, please save fisheries and outdoor lifestyles."
+      - "Keep our guiding businesses alive by protecting watersheds."
+    genz:
+      - "Protect the streams and the vibes—back the {rule_name}."
+      - "No {rule_name} = no fish. Please keep it."
+      - "Tell leaders to keep rivers wild in {state}."
+      - "Save the fish, save the fun."
+      - "Please don’t ruin fishing by cutting roads in {region}."
+    trumper:
+      - "Stand up for American fishing traditions with the {rule_name}."
+      - "Please keep the {rule_name} strong for sportsmen in {state}."
+      - "Tell Congress to protect our fishing heritage."
+      - "Make sure taxpayer money isn’t wasted on roads that kill fish."
+      - "Patriots protect rivers for our kids and grandkids."
+    legalese:
+      - "Submit comments supporting retention of the {rule_name}."
+      - "Please urge agencies not to rescind the {rule_name}."
+      - "Advocate for enforcement of ESA and Clean Water Act obligations in {region}."
+      - "Petition decision-makers to uphold watershed protections."
+      - "Request continued NFMA planning consistency to safeguard fish."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say no to roads, yes to fish in {region}."
+      - "Help save rivers in {state}."
+      - "Back the {rule_name} to keep fishing good."
+      - "Don’t let roads ruin fishing."

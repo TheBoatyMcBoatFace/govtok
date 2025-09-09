@@ -1,0 +1,191 @@
+id: hunter
+label: "Hunter"
+emoji: "🏹"
+order: 140
+aliases:
+  - outdoorsman
+  - sportsman
+  - hunting enthusiast
+tags:
+  - outdoors
+  - recreation
+  - wildlife
+
+about: "People who hunt for food, sport, and tradition, relying on healthy wildlife populations, intact habitats, and balanced ecosystems."
+
+banks:
+  openers:
+    serious:
+      - "Roadless forests in {region} safeguard the habitats game animals depend on."
+      - "The {rule_name} keeps ecosystems intact, ensuring sustainable hunting for the future."
+      - "Healthy wildlife populations need large, undisturbed lands in {state}."
+      - "Protecting wilderness protects hunting traditions and food security."
+      - "Hunters know thriving game comes from intact forests and watersheds."
+    boomer:
+      - "I have hunted long enough to know roads push deer out and ruin the land in {region}."
+      - "Back in the day, you could count on healthy game. Road building changed that."
+      - "Our hunting grounds stay good because they stay wild."
+      - "I want my kids to hunt where I did, not in stripped-down clearcuts in {state}."
+      - "When you cut roads, you lose the animals. Plain and simple."
+    millennial:
+      - "Hunting is conservation. Keeping areas roadless protects our game."
+      - "We want sustainable hunting grounds in {region}, not short-term logging profits."
+      - "Roadless areas mean clean water and healthy herds for the long haul."
+      - "Hunters and conservationists agree: no habitat, no hunt."
+      - "Forests without roads protect both wildlife and tradition in {state}."
+    genz:
+      - "No roads = more elk. More elk = better hunts."
+      - "Habitat gone? Hunting is gone too in {region}."
+      - "Roadless lands keep deer and bear populations strong."
+      - "Protect the wild. Protect the hunt."
+      - "We cannot hunt if the forest is trashed in {state}."
+    trumper:
+      - "Real hunters know strong game comes from strong forests, not wasted roads."
+      - "Protecting our hunting grounds is patriotic. It is about heritage and family in {region}."
+      - "Keep America’s wildlife great. Defend roadless forests."
+      - "The {rule_name} saves taxpayer dollars and keeps hunting fair."
+      - "Hunters put food on the table. Roads put game at risk in {state}."
+    legalese:
+      - "The {rule_name} fulfills NFMA direction to sustain wildlife diversity for hunting uses."
+      - "ESA compliance requires intact habitats; rescission undermines species survival in {region}."
+      - "NEPA requires analysis of effects on game populations and hunting opportunities."
+      - "36 CFR 219.10(b) calls for conserving habitat for hunting and fishing."
+      - "The {rule_name} protects traditional hunting uses consistent with multiple-use law in {state}."
+    simple:
+      - "No roads, more game."
+      - "Roadless forests keep hunting alive in {region}."
+      - "Wildlife needs space, not roads."
+      - "Good hunts come from healthy forests."
+      - "Keep the {rule_name} to keep the tradition in {state}."
+
+  bridges:
+    serious:
+      - "Roads fragment habitat, making herds weaker and hunts less successful."
+      - "Hunters lose opportunities when wilderness is carved up by roads in {region}."
+      - "The {rule_name} supports long-term wildlife health and better hunting."
+      - "Forests without roads protect migration corridors vital for hunting in {state}."
+      - "Protecting wilderness secures hunting traditions and food security."
+    boomer:
+      - "Roads push the deer out and ruin the land in {state}."
+      - "Back then, wild herds thrived without access roads."
+      - "We saw hunting decline when forests were carved up by logging trucks in {region}."
+      - "Game stays healthy where the land stays roadless."
+      - "Every new road means fewer healthy animals to hunt."
+    millennial:
+      - "Sustainable hunting depends on roadless habitat in {region}."
+      - "Hunters and conservationists agree: no habitat, no hunt."
+      - "Short-term profits cannot replace lost wildlife in {state}."
+      - "Clean water and strong herds are outcomes of the {rule_name}."
+      - "Smart policy keeps ecosystems and hunting traditions alive."
+    genz:
+      - "Habitat gone? Hunting is gone too."
+      - "No forest, no deer. No deer, no hunt in {state}."
+      - "roadless forests = strong herds = good hunts."
+      - "Forests without roads keep our hunting culture alive in {region}."
+      - "Roads kill the wild, and the hunt goes with it."
+    trumper:
+      - "Protecting our hunting grounds is patriotic. It is about heritage and family."
+      - "Roadless protections save taxpayer dollars and keep hunting fair in {state}."
+      - "Corporate greed should not decide the fate of American hunting."
+      - "Hunters put food on the table, and roads put that at risk."
+      - "America first means protecting game habitat in {region}."
+    legalese:
+      - "Rescission fragments critical habitat, undermining ESA objectives."
+      - "The {rule_name} supports NFMA wildlife provisions in {state}."
+      - "NEPA requires consideration of effects on consumptive uses like hunting."
+      - "36 CFR 219.10(b) affirms habitat conservation for hunting and fishing."
+      - "Roadless protections advance multiple-use requirements in {region}."
+    simple:
+      - "Roads mean less game in {state}."
+      - "Roadless means strong hunting."
+      - "Wildlife needs wild forests."
+      - "Fewer roads, better hunts in {region}."
+      - "Keep hunting alive. Keep forests roadless."
+
+  lines:
+    serious:
+      - "Roadless forests safeguard the habitats game animals depend on."
+      - "Healthy wildlife populations need large, undisturbed lands."
+      - "Hunters rely on intact ecosystems for sustainable hunts in {region}."
+      - "Game herds are strongest where forests stay roadless in {state}."
+      - "Wildlife health and hunting success go hand in hand."
+    boomer:
+      - "Our hunting grounds stay good because they stay wild."
+      - "I have hunted long enough to know that roads push the deer out."
+      - "Back in the day, game thrived without roads in {region}."
+      - "Cutting roads cuts into hunting success."
+      - "Good hunts come from healthy, undisturbed land in {state}."
+    millennial:
+      - "Hunting is conservation. Roadless lands prove it."
+      - "Roadless areas mean clean water and healthy herds for the long haul in {region}."
+      - "No habitat, no hunt."
+      - "Forests without roads protect wildlife and tradition in {state}."
+      - "Hunters want policy that puts game health first."
+    genz:
+      - "No roads = more elk. More elk = better hunts in {region}."
+      - "Roadless keeps deer and bear populations strong."
+      - "Protect the wild. Protect the hunt."
+      - "We cannot hunt if the forest is trashed in {state}."
+      - "Healthy forests = healthy hunts."
+    trumper:
+      - "Real hunters know strong game comes from strong forests."
+      - "Keep America’s wildlife great. Defend roadless forests."
+      - "The {rule_name} saves taxpayer dollars and keeps hunting fair in {region}."
+      - "Hunters put food on the table. Roads put game at risk."
+      - "Patriots protect the hunting grounds of {state}."
+    legalese:
+      - "The {rule_name} protects traditional hunting uses consistent with multiple-use law."
+      - "NFMA calls for sustaining wildlife diversity for hunting in {region}."
+      - "ESA compliance requires intact habitats for species survival."
+      - "NEPA analysis shows hunting depends on healthy ecosystems in {state}."
+      - "Roadless areas meet statutory obligations for consumptive uses."
+    simple:
+      - "No roads, more game."
+      - "Roadless forests keep hunting alive."
+      - "Wildlife needs space, not roads in {state}."
+      - "Good hunts come from healthy forests in {region}."
+      - "Keep the {rule_name} to keep the tradition."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Stand with {role_label}s to protect hunting traditions in {region}."
+      - "Act now to keep wildlife habitat intact in {state}."
+      - "Join us in protecting game herds for future hunters."
+      - "Support roadless protections to keep hunting sustainable."
+    boomer:
+      - "Tell leaders to protect our hunting grounds in {region}."
+      - "Please keep the {rule_name} so my kids can hunt where I did."
+      - "Speak up before the animals are gone in {state}."
+      - "Stand with hunters who know the land best."
+      - "Raise your voice for wild forests and wild game."
+    millennial:
+      - "Please protect the {rule_name}. Sustainable hunting depends on it."
+      - "Join hunters and conservationists calling for protections in {region}."
+      - "Raise your voice to keep game herds healthy."
+      - "Act now to save hunting culture in {state}."
+      - "Support policies that keep habitat, not roads."
+    genz:
+      - "Keep it wild. Keep the hunt alive in {region}."
+      - "Stop roads before they kill the herds in {state}."
+      - "Tell leaders: no habitat, no hunting."
+      - "Defend wildlife. Defend our traditions."
+      - "Protect forests. Protect hunting."
+    trumper:
+      - "Stand up for America’s hunters with the {rule_name}."
+      - "Keep the {rule_name} strong to defend hunting heritage in {region}."
+      - "Tell Congress to stop wasteful roads that ruin habitat in {state}."
+      - "Patriots protect game and families who rely on it."
+      - "Make your voice heard. Forests over waste."
+    legalese:
+      - "Please do not rescind the {rule_name}; it safeguards hunting as a lawful multiple use."
+      - "Urge agencies to uphold NFMA wildlife mandates in {region}."
+      - "Submit comments supporting ESA protections for game species in {state}."
+      - "Advocate for NEPA analyses that sustain hunting opportunities."
+      - "Petition for multiple-use compliance to protect hunters’ interests."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say no to roads and yes to hunting in {region}."
+      - "Help save hunting grounds in {state}."
+      - "Back the {rule_name} to protect wildlife."
+      - "Do not let roads ruin the hunt."

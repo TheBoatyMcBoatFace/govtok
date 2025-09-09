@@ -1,0 +1,26 @@
+id: tone-overlay-serious
+about: "Generic policy-minded overlays for roles needing serious tone coverage."
+
+banks:
+  openers:
+    - "Roadless protections in {region} keep headwaters cold and clean."
+    - "The {rule_name} sustains fisheries, jobs, and public health."
+    - "Healthy watersheds reduce costs for communities in {state}."
+    - "Thriving ecosystems support resilient local economies."
+    - "Science shows intact forests protect water quality."
+  bridges:
+    - "Roads increase sediment and degrade spawning habitat."
+    - "Intact canopy keeps streams cooler for sensitive species."
+    - "Stable banks reduce flood damage to towns in {region}."
+    - "Clean water supports outdoor businesses and permits."
+    - "Protecting watersheds today avoids expensive fixes tomorrow."
+  lines:
+    - "The {rule_name} is a prudent investment in shared resources."
+    - "Communities depend on reliable, clean water in {state}."
+    - "Intact habitat sustains recreational access and revenue."
+    - "Watershed health underpins public safety and planning."
+  asks:
+    - "Please maintain the {rule_name} to safeguard water quality."
+    - "Support protections that keep ecosystems and economies stable."
+    - "Back measures that prevent sediment and habitat loss in {region}."
+    - "Keep road building out of critical headwaters."

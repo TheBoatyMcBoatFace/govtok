@@ -1,0 +1,24 @@
+id: tone-overlay-genz
+about: "Short, emoji-light overlays for roles needing Gen Z tone coverage."
+
+banks:
+  openers:
+    - "Clean water or no fish. Your call."
+    - "roadless forests = cooler streams in {region}."
+    - "Wild rivers hit different in {state}."
+    - "No {rule_name}, no vibes."
+  bridges:
+    - "Cut roads, cut fish. Simple math."
+    - "Sediment wrecks eggs and the feed."
+    - "Cool shade keeps trout alive."
+    - "Trash roads, trash reels."
+  lines:
+    - "We want rivers that still exist in 20 years."
+    - "Keep the hangs wild, not muddy."
+    - "Streams need shade, not switchbacks."
+    - "Protect headwaters. Protect plans."
+  asks:
+    - "Keep the {rule_name}. Keep the fish."
+    - "Tell leaders to protect {region} headwaters."
+    - "Back roadless. Save the fun."
+    - "Stop roads that wreck rivers in {state}."

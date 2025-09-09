@@ -1,0 +1,361 @@
+# seeds/regions.yml
+
+# Optional: define region groups (lets you control labels/articles once)
+groups:
+  pacific-northwest:
+    label: Pacific Northwest
+    # If you ever need “in the Pacific Northwest”, set article: "the"
+    article: "the"
+    aliases: [PNW]
+
+  mountain-west:
+    label: Mountain West
+    article: "the"
+    aliases: [MW]
+
+  mid-atlantic:
+    label: Mid-Atlantic
+    article: "the"
+    aliases: [MA]
+
+  southeast:
+    label: Southeast
+    article: "the"
+    aliases: [SE]
+
+  midwest:
+    label: Midwest
+    article: "the"
+    aliases: [MW]
+
+  northeast:
+    label: Northeast
+    article: "the"
+    aliases: [NE]
+
+  gulf-coast:
+    label: Gulf Coast
+    article: "the"
+    aliases: [GC]
+
+  great-plains:
+    label: Great Plains
+    article: "the"
+    aliases: [GP]
+
+  southwest:
+    label: Southwest
+    article: "the"
+    aliases: [SW]
+
+  west-coast:
+    label: West Coast
+    article: "the"
+    aliases: [WC]
+
+  territories:
+    label: U.S. Territories
+    article: "the"
+    aliases: [Territories]
+
+
+# All selectable items live here (both broad regions and states/territories)
+items:
+  # Regions (these show up under the “Regions” optgroup)
+  - id: pacific-northwest
+    kind: region
+    label: Pacific Northwest
+
+  - id: mountain-west
+    kind: region
+    label: Mountain West
+
+  - id: mid-atlantic
+    kind: region
+    label: Mid-Atlantic
+
+  - id: southeast
+    kind: region
+    label: Southeast
+
+  # States (these show up under “States & DC”) — each points to a region_id
+  - id: AL
+    kind: state
+    label: Alabama
+    region_id: southeast
+
+  - id: AK
+    kind: state
+    label: Alaska
+    region_id: alaska
+
+  - id: AZ
+    kind: state
+    label: Arizona
+    region_id: southwest
+
+  - id: AR
+    kind: state
+    label: Arkansas
+    region_id: southeast
+
+  - id: CA
+    kind: state
+    label: California
+    region_id: west-coast
+
+  - id: CO
+    kind: state
+    label: Colorado
+    region_id: mountain-west
+
+  - id: CT
+    kind: state
+    label: Connecticut
+    region_id: northeast
+
+  - id: DE
+    kind: state
+    label: Delaware
+    region_id: mid-atlantic
+
+  - id: FL
+    kind: state
+    label: Florida
+    region_id: gulf-coast
+
+  - id: GA
+    kind: state
+    label: Georgia
+    region_id: southeast
+
+  - id: HI
+    kind: state
+    label: Hawaii
+    region_id: hawaii
+
+  - id: ID
+    kind: state
+    label: Idaho
+    region_id: pacific-northwest
+
+  - id: IL
+    kind: state
+    label: Illinois
+    region_id: midwest
+
+  - id: IN
+    kind: state
+    label: Indiana
+    region_id: midwest
+
+  - id: IA
+    kind: state
+    label: Iowa
+    region_id: midwest
+
+  - id: KS
+    kind: state
+    label: Kansas
+    region_id: great-plains
+
+  - id: KY
+    kind: state
+    label: Kentucky
+    region_id: southeast
+
+  - id: LA
+    kind: state
+    label: Louisiana
+    region_id: gulf-coast
+
+  - id: ME
+    kind: state
+    label: Maine
+    region_id: northeast
+
+  - id: MD
+    kind: state
+    label: Maryland
+    region_id: mid-atlantic
+
+  - id: MA
+    kind: state
+    label: Massachusetts
+    region_id: northeast
+
+  - id: MI
+    kind: state
+    label: Michigan
+    region_id: midwest
+
+  - id: MN
+    kind: state
+    label: Minnesota
+    region_id: midwest
+
+  - id: MS
+    kind: state
+    label: Mississippi
+    region_id: gulf-coast
+
+  - id: MO
+    kind: state
+    label: Missouri
+    region_id: midwest
+
+  - id: MT
+    kind: state
+    label: Montana
+    region_id: mountain-west
+
+  - id: NE
+    kind: state
+    label: Nebraska
+    region_id: great-plains
+
+  - id: NV
+    kind: state
+    label: Nevada
+    region_id: mountain-west
+
+  - id: NH
+    kind: state
+    label: New Hampshire
+    region_id: northeast
+
+  - id: NJ
+    kind: state
+    label: New Jersey
+    region_id: mid-atlantic
+
+  - id: NM
+    kind: state
+    label: New Mexico
+    region_id: southwest
+
+  - id: NY
+    kind: state
+    label: New York
+    region_id: northeast
+
+  - id: NC
+    kind: state
+    label: North Carolina
+    region_id: southeast
+
+  - id: ND
+    kind: state
+    label: North Dakota
+    region_id: great-plains
+
+  - id: OH
+    kind: state
+    label: Ohio
+    region_id: midwest
+
+  - id: OK
+    kind: state
+    label: Oklahoma
+    region_id: southwest
+
+  - id: OR
+    kind: state
+    label: Oregon
+    region_id: pacific-northwest
+
+  - id: PA
+    kind: state
+    label: Pennsylvania
+    region_id: mid-atlantic
+
+  - id: RI
+    kind: state
+    label: Rhode Island
+    region_id: northeast
+
+  - id: SC
+    kind: state
+    label: South Carolina
+    region_id: southeast
+
+  - id: SD
+    kind: state
+    label: South Dakota
+    region_id: great-plains
+
+  - id: TN
+    kind: state
+    label: Tennessee
+    region_id: southeast
+
+  - id: TX
+    kind: state
+    label: Texas
+    region_id: southwest
+
+  - id: UT
+    kind: state
+    label: Utah
+    region_id: mountain-west
+
+  - id: VT
+    kind: state
+    label: Vermont
+    region_id: northeast
+
+  - id: VA
+    kind: state
+    label: Virginia
+    region_id: mid-atlantic
+
+  - id: WA
+    kind: state
+    label: Washington
+    region_id: pacific-northwest
+
+  - id: WV
+    kind: state
+    label: West Virginia
+    region_id: mid-atlantic
+
+  - id: WI
+    kind: state
+    label: Wisconsin
+    region_id: midwest
+
+  - id: WY
+    kind: state
+    label: Wyoming
+    region_id: mountain-west
+
+  - id: DC
+    kind: state
+    label: District of Columbia
+    region_id: mid-atlantic
+
+  # Territories
+  - id: PR
+    kind: territory
+    label: Puerto Rico
+    region_id: territories
+
+  - id: GU
+    kind: territory
+    label: Guam
+    region_id: territories
+
+  - id: VI
+    kind: territory
+    label: U.S. Virgin Islands
+    region_id: territories
+
+  - id: AS
+    kind: territory
+    label: American Samoa
+    region_id: territories
+
+  - id: MP
+    kind: territory
+    label: Northern Mariana Islands
+    region_id: territories

@@ -1,0 +1,55 @@
+id: budget
+label: Taxpayer Costs
+emoji: "💵"
+order: 190
+about: New roads deepen the maintenance backlog, raise liability, and shift costs to taxpayers.
+
+categories: [economy, safety, water]
+tags: [budget, taxes, maintenance, backlog, costs]
+
+banks:
+  values:
+    - "predictable budgets"
+    - "fewer emergency repairs"
+    - "lower treatment costs"
+    - "stable county finances"
+    - "intact lands with no bills attached"
+
+  risk_lines:
+    - "Agencies already struggle to maintain existing road systems."
+    - "Adding miles now means decades of grading, culverts, and bridge costs."
+    - "Every road segment requires recurring inspection and storm repair."
+    - "Drainage failures send debris into creeks and down to towns."
+
+  problem:
+    - "Expanding road mileage worsens a maintenance backlog that agencies can’t manage."
+    - "New roads pile costs on taxpayers already funding emergency repairs."
+
+  mechanisms:
+    - "Each added road segment increases inspection and storm damage liabilities."
+    - "Drainage and culvert failures wash debris downstream, forcing costly cleanups."
+
+  budget:
+    - "Prevention is cheaper than endless repair; intact lands avoid those bills."
+    - "Taxpayers shoulder emergency fixes when roads wash out."
+
+  local_hooks:
+    region:
+      - "In {region}, washouts have repeatedly closed access and strained county budgets."
+      - "Local governments in {region} can’t absorb new federal maintenance liabilities."
+    state:
+      - "In {state}, deferred maintenance is already measured in the billions."
+      - "Ratepayers in {state} cover extra treatment when sediment spikes."
+
+  taglines:
+    - "Stop growing the backlog"
+    - "Fix first, don’t add miles we can’t afford"
+
+  facts:
+    - "Maintenance commitments last for the lifetime of the road."
+    - "Emergency repairs and sediment control inflate long-term costs."
+
+  examples:
+    - "fewer emergency repairs"
+    - "lower treatment costs"
+    - "predictable budgets"

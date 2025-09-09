@@ -1,0 +1,55 @@
+id: fire
+label: Wildfire & Maintenance
+emoji: "🔥"
+order: 170
+about: Extensive road networks add ignition risk and create costly, perpetual maintenance burdens.
+
+categories: [safety, economy, climate]
+tags: [fire, maintenance, safety, roads, costs]
+
+banks:
+  values:
+    - "fewer roadside fires"
+    - "lower emergency repair bills"
+    - "safer evacuation routes"
+    - "reduced ignition risks"
+    - "manageable maintenance budgets"
+
+  risk_lines:
+    - "More road mileage means more human-caused ignitions and access during red-flag days."
+    - "Aging roads fail during storms, blocking evacuations and response."
+    - "Road cuts dry out edges and carry sparks; vehicles introduce heat sources."
+    - "Failed culverts and washouts funnel debris into channels and towns."
+
+  problem:
+    - "Adding road miles increases wildfire ignitions and maintenance liabilities."
+    - "Failing roads block safe evacuations and emergency response."
+
+  mechanisms:
+    - "Traffic and road edges provide ignition sources that spark wildfires."
+    - "Washouts and culvert failures channel debris into towns during storms."
+
+  budget:
+    - "Deferred maintenance backlogs grow when we add new miles we can’t afford."
+    - "Emergency repairs drain local budgets after every storm season."
+
+  local_hooks:
+    region:
+      - "In {region}, volunteer departments can’t keep up with road-related hazards."
+      - "Steep terrain in {region} turns road failures into debris flows."
+    state:
+      - "In {state}, crews already face a maintenance backlog; adding miles would worsen it."
+      - "Communities in {state} need safe egress routes, not extra risk."
+
+  taglines:
+    - "Fewer roads, fewer sparks"
+    - "Fix what we have before adding miles we can’t maintain"
+
+  facts:
+    - "Human activity along roads is a leading source of ignitions."
+    - "Every mile of road adds recurring costs for grading, culverts, and storm repair."
+
+  examples:
+    - "fewer roadside fires"
+    - "lower emergency repair bills"
+    - "safer evacuation routes"

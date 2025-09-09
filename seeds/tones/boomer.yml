@@ -1,0 +1,24 @@
+id: tone-overlay-boomer
+about: "Plainspoken, nostalgic overlays for roles needing boomer tone coverage."
+
+banks:
+  openers:
+    - "I remember when the creeks in {state} ran clear."
+    - "Good fishing comes from good water. Always has."
+    - "We taught our kids to respect wild places in {region}."
+    - "Strong rivers made strong communities where I grew up."
+  bridges:
+    - "You cut roads, you muddy water, and the fish fade."
+    - "When hillsides get torn up, the creeks pay the price."
+    - "Clear water meant steady catches and family time."
+    - "Protecting headwaters keeps the old traditions alive."
+  lines:
+    - "Once a stream goes bad, it is hard to bring back."
+    - "Wild places kept our families close."
+    - "Clean water is common sense, not politics."
+    - "We owe the next generation better than silt and stumps."
+  asks:
+    - "Please keep the {rule_name} so our grandkids can fish in {region}."
+    - "Stand up for clean water like our parents did."
+    - "Tell leaders to protect what we were handed."
+    - "Leave the rivers better than we found them."

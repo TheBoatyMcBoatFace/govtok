@@ -1,0 +1,55 @@
+id: wildlife
+label: Wildlife & Habitat
+emoji: "🐻"
+order: 160
+about: Roadless areas keep habitat connected, protect spawning grounds, and reduce disturbance to wildlife.
+
+categories: [wildlife, water, climate]
+tags: [wildlife, habitat, connectivity, fish, hunting, angling]
+
+banks:
+  values:
+    - "stable elk calving areas"
+    - "recovered trout spawning beds"
+    - "more reliable migrations"
+    - "healthy, connected habitat"
+    - "secure cover for big game"
+
+  risk_lines:
+    - "New roads fragment habitat and push animals away from feeding and breeding areas."
+    - "Traffic and noise reduce nesting success and survival."
+    - "Culverts and fill block fish passage, isolating trout and salmon runs."
+    - "Edge effects from roads increase predation and invasive species."
+
+  problem:
+    - "Road expansion fragments habitat and displaces wildlife from feeding and breeding grounds."
+    - "Noise and traffic reduce nesting success and survival rates."
+
+  mechanisms:
+    - "Culverts and fills block fish passage, isolating trout and salmon runs."
+    - "Edge effects increase predation and spread invasive species."
+
+  budget:
+    - "Restoring damaged habitat costs far more than keeping it intact."
+    - "Barrier removal and replanting strain already-limited budgets."
+
+  local_hooks:
+    region:
+      - "In {region}, migrations depend on large, unbroken landscapes."
+      - "Hunters and anglers in {region} rely on healthy, connected habitat."
+    state:
+      - "In {state}, culvert failures have stranded fish and flooded roads."
+      - "Big game in {state} need secure cover away from road corridors."
+
+  taglines:
+    - "Connected habitat keeps wildlife thriving"
+    - "Roadless lands protect fish and game"
+
+  facts:
+    - "Habitat fragmentation is a leading driver of species decline."
+    - "Fish passage improves when road density stays low."
+
+  examples:
+    - "stable elk calving areas"
+    - "recovered trout spawning beds"
+    - "more reliable migrations"

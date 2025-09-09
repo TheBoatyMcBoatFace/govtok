@@ -1,0 +1,24 @@
+id: tone-overlay-millennial
+about: "Inclusive, climate-savvy overlays for roles needing millennial tone coverage."
+
+banks:
+  openers:
+    - "Healthy rivers power local guides and weekend plans in {state}."
+    - "The {rule_name} is climate-smart and budget-smart."
+    - "Roadless lands in {region} protect the experiences we value."
+    - "Clean water supports side hustles and small shops."
+  bridges:
+    - "Sediment kills habitat and undercuts small businesses."
+    - "Cooler streams mean better fishing and better tourism."
+    - "Intact forests store carbon and steady flows."
+    - "Wild places anchor our community identity."
+  lines:
+    - "We choose policies that pay off for decades."
+    - "Access, equity, and clean water are linked."
+    - "Outdoor culture and stable jobs can coexist."
+    - "Short-term cuts risk long-term losses in {region}."
+  asks:
+    - "Back the {rule_name} and protect local livelihoods."
+    - "Keep headwaters wild so our trips stay affordable."
+    - "Support climate-smart protections in {state}."
+    - "Invest in rivers that invest back in us."

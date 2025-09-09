@@ -1,0 +1,56 @@
+# seeds/issues/access.yml
+id: access
+label: Outdoor Access
+emoji: "🥾"
+order: 210
+about: Roadless areas protect solitude, hunting grounds, and quiet recreation without motorized disturbance.
+
+categories: [economy, wildlife, safety]
+tags: [access, recreation, solitude, hunting, hiking, camping]
+
+banks:
+  values:
+    - "peaceful hunting camps"
+    - "quiet family hikes"
+    - "dust-free backcountry trails"
+    - "solitude for hikers and hunters"
+    - "quiet landscapes for camping and fishing"
+
+  risk_lines:
+    - "New roads bring noise, dust, and off-road vehicles that displace traditional users."
+    - "Clearcuts and heavy traffic reduce opportunities for solitude."
+    - "Roads funnel motorized access deep into backcountry, erasing quiet-use zones."
+    - "Disrupted trails and dust diminish camping, hiking, and hunting experiences."
+
+  problem:
+    - "Motorized access displaces hikers, hunters, and families who seek quiet."
+    - "Expanding roads degrade solitude and diminish traditional recreation."
+
+  mechanisms:
+    - "Noise and dust from traffic overwhelm quiet-use areas."
+    - "Road networks fragment backcountry, leaving few places for solitude."
+
+  budget:
+    - "Maintaining motorized access costs taxpayers while non-motorized use is free."
+    - "Local economies rely on hunters and hikers who value quiet more than roads."
+
+  local_hooks:
+    region:
+      - "In {region}, families come to hike, camp, and fish in peace."
+      - "Outfitters in {region} sell solitude and quiet experiences, not traffic noise."
+    state:
+      - "In {state}, traditional hunting grounds are threatened by expanding roads."
+      - "Communities in {state} benefit when visitors seek quiet, wild landscapes."
+
+  taglines:
+    - "Quiet recreation is priceless"
+    - "Wild places lose value once noise moves in"
+
+  facts:
+    - "Hikers, hunters, and campers overwhelmingly prefer intact, unroaded areas."
+    - "Solitude is a top driver for visitation to national forests."
+
+  examples:
+    - "peaceful hunting camps"
+    - "quiet family hikes"
+    - "dust-free backcountry trails"

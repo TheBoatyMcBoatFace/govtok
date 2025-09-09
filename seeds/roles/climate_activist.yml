@@ -1,0 +1,192 @@
+id: climate-activist
+label: "Climate Activist"
+emoji: "🌎"
+order: 110
+aliases:
+  - environmental activist
+  - climate defender
+  - eco advocate
+tags:
+  - climate
+  - environment
+  - activism
+
+about: "People fighting climate change, pushing for strong environmental protections, and protecting forests as carbon sinks and biodiversity havens."
+
+
+banks:
+  openers:
+    serious:
+      - "Roadless forests in {region} are carbon sinks. Tearing them up worsens climate change."
+      - "The {rule_name} preserves habitat and locks away greenhouse gases in {state}."
+      - "Rescinding the {rule_name} threatens climate stability we urgently need."
+      - "For {role_label}s, intact forests are the front line against rising emissions."
+      - "Strong protections mean a livable climate for future generations."
+    boomer:
+      - "We’ve watched the climate shift in our lifetimes. Cutting forests in {state} makes it worse."
+      - "These woods in {region} keep our air and water clean. You don’t throw that away."
+      - "When we logged without limits before, we paid the price. Don’t repeat history."
+      - "I remember rivers choked with mud. The {rule_name} stopped that kind of damage."
+      - "Forests are our buffer against a warming world, and roads weaken that shield."
+    millennial:
+      - "The {rule_name} is climate policy. We keep forests intact, we keep carbon stored."
+      - "Forests give us clean air, clean water, and climate stability in {region}. Roads take that away."
+      - "Protecting roadless areas means protecting our health and economy."
+      - "Millennials want action, not rollback. We need forests to fight the climate crisis."
+      - "In {state}, intact forests are the infrastructure of a stable climate."
+    genz:
+      - "Roads = more carbon. More carbon = hotter planet."
+      - "Forests are climate armor. Don’t trash them in {region}."
+      - "Cut the roads, cut the future. Keep the {rule_name}."
+      - "Climate collapse isn’t a vibe. roadless forests = survival."
+      - "We need trees in {state} more than we need new roads."
+    trumper:
+      - "Strong forests mean strong America. Don’t waste them for corporate greed."
+      - "Healthy forests protect American families from floods, fires, and storms in {region}."
+      - "Patriots defend God’s creation. The {rule_name} keeps our land strong."
+      - "Energy independence comes from smart policy, not destroying our forests."
+      - "Don’t waste taxpayer dollars on roads that worsen climate disasters."
+    legalese:
+      - "The {rule_name} supports U.S. commitments under international climate agreements."
+      - "NFMA requires sustainability; rescission undermines climate resilience obligations in {region}."
+      - "NEPA analysis shows road construction worsens carbon emissions and climate impacts."
+      - "Roadless lands are essential for ESA compliance by sustaining climate-sensitive species."
+      - "The {rule_name} advances Clean Air Act objectives by maintaining natural carbon sinks."
+    simple:
+      - "Forests trap carbon. Roads release it."
+      - "We need trees to fight climate change in {region}."
+      - "Roadless lands keep our climate stable."
+      - "No roads, less warming."
+      - "Keep the {rule_name}. Protect the climate."
+
+  bridges:
+    serious:
+      - "Roads accelerate deforestation, erosion, and emissions. We can’t afford that."
+      - "Undoing the {rule_name} would undercut decades of climate progress."
+      - "Roadless forests stabilize climate, protect watersheds, and keep air clean in {region}."
+      - "Carbon sinks in {state} collapse when roads fragment forests."
+      - "Protecting intact forests is cheaper than paying for climate disasters later."
+    boomer:
+      - "These woods keep our air and water clean. You don’t throw that away."
+      - "When we logged without limits, rivers and air quality suffered in {region}."
+      - "Forests absorb carbon, and roads break that balance."
+      - "We learned in {state} that destroying forests means destroying health."
+      - "Every road cut worsens the climate our grandkids inherit."
+    millennial:
+      - "We can’t solve climate change if we keep opening forests to logging roads."
+      - "Protecting roadless areas is protecting our future economy and our health."
+      - "Roads in {state} increase emissions and undercut our climate goals."
+      - "We know carbon storage is essential. Forests are the cheapest tech we have."
+      - "Climate resilience in {region} depends on intact ecosystems."
+    genz:
+      - "Roads = more carbon, and that breaks the planet."
+      - "Forests are climate shields in {state}, and roads smash them."
+      - "The crisis gets worse every time we lose trees."
+      - "No trees = no breathable vibes."
+      - "Cut roads = cut futures in {region}."
+    trumper:
+      - "Strong forests mean strong families, and roads weaken them."
+      - "Corporate greed wants quick profit at the cost of climate safety."
+      - "American resilience requires healthy forests to buffer disasters."
+      - "Patriots conserve God’s gifts, not pave them over in {state}."
+      - "Climate security is national security. Forests make that possible."
+    legalese:
+      - "Rescission undermines NEPA compliance on climate resilience impacts."
+      - "NFMA directs management for sustainability; roads compromise this in {region}."
+      - "Carbon accounting under the Clean Air Act depends on intact forests."
+      - "ESA obligations include protecting climate-sensitive habitats."
+      - "The {rule_name} is consistent with binding U.S. climate commitments."
+    simple:
+      - "Roads bring more carbon."
+      - "Forests in {state} fight warming."
+      - "More trees = less heat."
+      - "Cutting roads means more emissions."
+      - "Keep our forests roadless. Keep it cool."
+
+  lines:
+    serious:
+      - "Keeping forests intact is one of the cheapest climate solutions we have."
+      - "Roadless areas in {region} protect biodiversity and carbon storage."
+      - "Forests stabilize weather, water, and climate for all."
+      - "Healthy ecosystems are the backbone of resilience in {state}."
+      - "Protecting forests is climate action at its core."
+    boomer:
+      - "Forests are our buffer against a warming world. Roads weaken that shield."
+      - "We’ve seen what happens when forests fall. Climate chaos follows."
+      - "Good air and good water come from healthy forests."
+      - "Climate stability in {region} comes from keeping forests safe."
+      - "Strong woods mean strong communities."
+    millennial:
+      - "Forests give us clean air, clean water, and climate stability. Roads take that away."
+      - "Climate-smart forests are future-proof economies in {region}."
+      - "Our health depends on healthy ecosystems."
+      - "Roadless forests are public climate infrastructure."
+      - "Every forest kept standing is a climate win in {state}."
+    genz:
+      - "Climate collapse isn’t a vibe. roadless forests = survival."
+      - "We need trees more than we need new roads."
+      - "Forests = future. Roads = ruin."
+      - "Protect forests. Protect tomorrow."
+      - "No {rule_name}, no future in {region}."
+    trumper:
+      - "Healthy forests protect American families from floods, fires, and storms."
+      - "Strong forests mean strong America."
+      - "Patriots defend God’s creation."
+      - "Forests shield {state} families from climate harm."
+      - "Without strong forests, America is weaker."
+    legalese:
+      - "The {rule_name} supports U.S. climate obligations."
+      - "Roadless areas ensure compliance with sustainability statutes."
+      - "NEPA findings confirm forests mitigate climate risk in {region}."
+      - "ESA requires protection of climate-dependent species."
+      - "Forests fulfill Clean Air Act climate goals."
+    simple:
+      - "Roadless lands keep our climate stable."
+      - "No roads, less warming."
+      - "Forests trap carbon."
+      - "Trees = cooler climate in {state}."
+      - "More roads = more heat."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Stand with {role_label}s to defend climate protections in {region}."
+      - "Act now to keep forests intact for carbon storage."
+      - "Protect roadless forests to safeguard our climate future."
+      - "Support strong policies that keep emissions low in {state}."
+    boomer:
+      - "Tell leaders: don’t repeat history. Protect forests."
+      - "Please keep the {rule_name} so our grandkids have a stable climate."
+      - "Stand up for clean air, water, and forests in {region}."
+      - "Urge Congress not to sell out forests for short-term gain."
+      - "Speak up for a safe climate legacy in {state}."
+    millennial:
+      - "Please protect the {rule_name} for our future economy and health."
+      - "Join {role_label}s calling for action, not rollback."
+      - "Raise your voice for climate justice in {region}."
+      - "Back policies that make forests part of the solution."
+      - "Support climate-smart protections in {state}."
+    genz:
+      - "Keep the {rule_name}. No forests, no future."
+      - "Stop roads before they stop our future."
+      - "Tell leaders: protect trees, protect us."
+      - "Defend forests. Defend vibes in {region}."
+      - "Act now or climate collapse becomes the norm."
+    trumper:
+      - "Stand up for America’s forests with the {rule_name}."
+      - "Please protect God’s creation from reckless roads."
+      - "Tell leaders in {state} to back forests, not corporate greed."
+      - "Patriots defend forests that shield American families."
+      - "Make your voice heard. Strong forests mean a strong nation."
+    legalese:
+      - "Please do not rescind the {rule_name}; it fulfills statutory climate obligations."
+      - "Urge agencies to maintain NEPA compliance in {region}."
+      - "Petition for continued ESA and Clean Air Act protections."
+      - "Advocate for NFMA sustainability mandates in {state}."
+      - "Submit comments supporting climate-aligned forest protections."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say no to roads, yes to trees."
+      - "Help save forests in {region}."
+      - "Back the {rule_name} to fight warming."
+      - "Don’t let roads heat the planet."

@@ -1,0 +1,192 @@
+id: lobbyist
+label: "Lobbyist"
+emoji: "💼"
+order: 200
+aliases:
+  - policy advocate
+  - government relations
+  - policy lobbyist
+tags:
+  - politics
+  - policy
+  - advocacy
+
+about: "Professionals who advocate on behalf of organizations, industries, or causes, shaping public policy and regulations through persuasion and strategy."
+
+
+banks:
+  openers:
+    serious:
+      - "As {role_label}s in {region}, we lead with facts: the {rule_name} is fiscally prudent and environmentally sound."
+      - "Policy begins with stability; keeping the {rule_name} provides a reliable framework in {state}."
+      - "Voters want durable conservation, and so do markets; start with the {rule_name}."
+      - "Serious governance means safeguarding ecosystem services before they are lost in {region}."
+      - "Predictable rules create predictable outcomes for communities and industries."
+    boomer:
+      - "We have spent decades building bipartisan support for protecting these forests in {region}."
+      - "Good policy means you do not waste public money on unnecessary roads in {state}."
+      - "Industry booms and busts; stable protections like this keep balance."
+      - "These lands are a national asset, not a giveaway to short-term profit seekers."
+      - "We learned from past mistakes, and the {rule_name} keeps us from repeating them."
+    millennial:
+      - "As {role_label}s, we start with outcomes that matter: climate resilience, recreation, and trust in {region}."
+      - "Smart policy protects forests that provide climate resilience and recreation."
+      - "Our generation wants sustainable regulations, not deregulation chaos in {state}."
+      - "The {rule_name} aligns policy with public values and climate goals."
+      - "Policy wins come from protecting shared resources, not selling them off."
+    genz:
+      - "Policy should protect people, not bulldozers in {region}."
+      - "Roadless equals common sense law; do not scrap it."
+      - "Keep rules that keep forests safe; that keeps us safe in {state}."
+      - "We want receipts and results, not rollbacks."
+      - "Start with the rule that works: the {rule_name}."
+    trumper:
+      - "Taxpayers do not want wasteful roads; we need America First policies in {state}."
+      - "The {rule_name} defends our forests from globalist sell-offs."
+      - "Protecting American land is conservative common sense."
+      - "Strong laws keep corporations from ripping off hardworking citizens in {region}."
+      - "The {rule_name} saves money and keeps America’s heritage strong."
+    legalese:
+      - "The {rule_name} ensures compliance with NEPA, NFMA, and ESA obligations."
+      - "Maintaining the {rule_name} protects Clean Water Act and Clean Air Act objectives in {region}."
+      - "36 CFR 219.10 requires balancing ecological, social, and economic values; this framework sets the stage."
+      - "Controlling case law recognizes the legality and necessity of roadless protections in {state}."
+      - "The rule fulfills the multiple-use mandate while preventing irreparable harm."
+    simple:
+      - "The {rule_name} saves money and protects forests in {region}."
+      - "Good policy means fewer roads and less waste."
+      - "Keep rules that keep water and air clean in {state}."
+      - "Smart government protects what we all share."
+      - "Keep the {rule_name}. It works."
+
+  bridges:
+    serious:
+      - "Because predictable policy attracts investment, rescinding the {rule_name} would destabilize regulatory certainty in {state}."
+      - "Roadless protections safeguard ecosystem services worth billions to the economy in {region}."
+      - "Policy stability ensures communities and industries can plan with confidence, and the {rule_name} delivers that."
+      - "Maintaining the {rule_name} aligns with bipartisan conservation priorities and public demand across {region}."
+      - "By avoiding costly roads, the {rule_name} reduces taxpayer burdens while preserving natural capital."
+    boomer:
+      - "We have seen that wasting public money on roads crowds out real needs in {state}."
+      - "Decades of experience show stable protections keep communities and businesses balanced in {region}."
+      - "Because these lands are a national asset, giveaways to short-term profit seekers are bad policy."
+      - "We learned from past mistakes, and roadless protections prevent repeating them."
+      - "Steady rules keep local economies and landscapes healthy at the same time."
+    millennial:
+      - "Because forests are climate infrastructure, protecting them aligns policy with science in {region}."
+      - "Our generation has seen deregulation chaos; sustainable rules prevent that in {state}."
+      - "The {rule_name} keeps policy aligned with public values and climate goals, building trust."
+      - "Cutting it undermines long-term stewardship and faith in institutions."
+      - "Protecting shared resources ties economic resilience to environmental health."
+    genz:
+      - "If policy protects people, it should not greenlight new roads in {region}."
+      - "Roadless equals common sense; scrapping it equals chaos."
+      - "Laws that keep forests safe keep our futures safer in {state}."
+      - "When leaders ignore public demand for protection, trust drops."
+      - "Good governance connects outcomes to evidence, not bulldozers."
+    trumper:
+      - "Because taxpayers foot the bill, wasteful roads are not America First in {state}."
+      - "The {rule_name} blocks sell-offs of American forests to global interests."
+      - "Strong laws stop corporations from ripping off citizens in {region}."
+      - "Conservative stewardship saves money and protects heritage."
+      - "Keeping the {rule_name} keeps the playing field fair for real hunters, anglers, and families."
+    legalese:
+      - "Case law upholding roadless protections demonstrates the legal durability of the {rule_name} in {region}."
+      - "Because NEPA, NFMA, and ESA apply concurrently, rescission would create conflicts under multiple statutes."
+      - "36 CFR 219.10’s balancing requirement is satisfied by the {rule_name} framework in {state}."
+      - "Clean Water Act and Clean Air Act compliance is reinforced when road building is limited."
+      - "Multiple-use is fulfilled without irreparable harm when roadless areas remain protected."
+    simple:
+      - "No roads means less waste for taxpayers in {region}."
+      - "Rules that protect forests also protect wallets."
+      - "Because clean water matters, the {rule_name} stays in {state}."
+      - "Good rules keep things simple and fair."
+      - "Protect forests and you protect communities."
+
+  lines:
+    serious:
+      - "The {rule_name} reduces taxpayer costs and supports sustainable policy outcomes in {region}."
+      - "Rescinding it would destabilize regulatory certainty and harm long-term investments in {state}."
+      - "Maintaining the {rule_name} aligns with bipartisan conservation priorities and public demand."
+      - "Roadless protections safeguard ecosystem services worth billions to the economy in {region}."
+      - "Policy stability ensures communities and industries can plan with confidence in {state}."
+    boomer:
+      - "We have spent decades building bipartisan support for protecting these forests in {region}."
+      - "Good policy means you do not waste public money on unnecessary roads."
+      - "Industry has boomed and busted; stable protections like this keep balance in {state}."
+      - "These lands are a national asset, not a giveaway to short-term profit seekers."
+      - "We learned from past mistakes, and roadless protections prevent repeating them."
+    millennial:
+      - "Smart policy protects forests that provide climate resilience and recreation in {region}."
+      - "Our generation wants sustainable regulations, not more deregulation chaos."
+      - "The {rule_name} aligns policy with public values and climate goals in {state}."
+      - "Cutting it undermines trust in government and long-term stewardship."
+      - "Policy wins come from protecting shared resources, not selling them off."
+    genz:
+      - "Policy should protect people, not bulldozers."
+      - "Roadless equals common sense law; do not scrap it in {region}."
+      - "Laws that keep forests safe keep us safe in {state}."
+      - "Why deregulate when the public wants protection."
+      - "Good governance means keeping the {rule_name} in place."
+    trumper:
+      - "Taxpayers do not want wasteful roads; we need America First policies in {region}."
+      - "The {rule_name} defends our forests from globalist sell-offs."
+      - "Protecting American land is conservative common sense."
+      - "Strong laws keep corporations from ripping off hardworking citizens in {state}."
+      - "The {rule_name} saves money and keeps America’s heritage strong."
+    legalese:
+      - "The {rule_name} ensures compliance with NEPA, NFMA, and ESA obligations in {region}."
+      - "Rescission would conflict with federal duties under the Clean Water Act and Clean Air Act."
+      - "36 CFR 219.10 requires balancing ecological, social, and economic values; the {rule_name} achieves this in {state}."
+      - "Appellate decisions have upheld the legality and necessity of roadless protections."
+      - "The {rule_name} fulfills the multiple-use mandate while preventing irreparable harm."
+    simple:
+      - "The {rule_name} saves money and protects forests."
+      - "Fewer roads mean less waste in {region}."
+      - "Roadless lands keep laws simple and fair."
+      - "Protecting forests is smart government in {state}."
+      - "Keep the {rule_name}. It works."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Sustain regulatory certainty by keeping the {rule_name} in place in {region}."
+      - "Back bipartisan conservation priorities by upholding the {rule_name}."
+      - "Protect ecosystem services and taxpayer value by maintaining the rule in {state}."
+      - "Support stable, long-horizon investment by preserving roadless protections."
+    boomer:
+      - "Stand with decades of bipartisan work by keeping the {rule_name} in {region}."
+      - "Reject wasteful roads and protect our national asset."
+      - "Tell decision-makers to learn from history, not repeat it in {state}."
+      - "Defend the balance that keeps communities and industries strong."
+      - "Keep protections that our children and grandchildren can count on."
+    millennial:
+      - "Please keep the {rule_name} aligned with public values and climate goals in {region}."
+      - "Support sustainable regulations that build trust, not chaos."
+      - "Invest in shared resources and vote to maintain roadless protections in {state}."
+      - "Back policies that deliver climate resilience and recreation for all."
+      - "Uphold the rule so communities can plan with confidence."
+    genz:
+      - "Keep the {rule_name} and protect people, not bulldozers in {region}."
+      - "Stop rollbacks the public did not ask for."
+      - "Tell leaders to keep laws that keep forests and futures safe in {state}."
+      - "Back common sense rules and drop wasteful roads."
+      - "Stand up for policy that actually works."
+    trumper:
+      - "Back America First stewardship by keeping the {rule_name} in {region}."
+      - "Stop wasteful road spending and protect taxpayer dollars in {state}."
+      - "Tell Congress to keep corporations from looting public lands."
+      - "Defend hunting, fishing, and family heritage by upholding the rule."
+      - "Choose conservative common sense: save money and protect land."
+    legalese:
+      - "Please do not rescind the {rule_name}; it ensures compliance with NEPA, NFMA, ESA, and related statutes."
+      - "Maintain Clean Water Act and Clean Air Act consistency by retaining the rule in {region}."
+      - "Affirm the multiple-use mandate without irreparable harm by upholding protections in {state}."
+      - "Respect controlling case law that validates roadless safeguards."
+      - "Direct agencies to preserve legally durable, cost-effective protections."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say no to waste and no to new roads in {region}."
+      - "Protect forests and save money in {state}."
+      - "Back the rule that works."
+      - "Keep it simple and Keep our forests roadless."

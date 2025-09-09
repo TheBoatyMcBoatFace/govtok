@@ -1,0 +1,27 @@
+# -----------------------------------------------------------------------------
+# CONNECTORS used by patterns via format: "result:{text}" etc.
+# Only lists of cue words/phrases. No templates here.
+# -----------------------------------------------------------------------------
+
+connectors:
+  contrast:
+    - "But"
+    - "Yet"
+    - "However"
+  cause:
+    - "Because"
+    - "Since"
+  add:
+    - "Also"
+    - "In addition"
+    - "Further"
+  result:
+    - "That means "
+    - "So "
+    - "As a result, "
+    - "In turn, "
+  personal:
+    - "Personally,"
+    - "For me,"
+    - "From my service,"
+    - "In my experience,"

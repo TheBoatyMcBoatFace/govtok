@@ -1,0 +1,17 @@
+# -----------------------------------------------------------------------------
+# GLOBAL CONFIG FOR THE GENERATOR
+# -----------------------------------------------------------------------------
+
+# What we are protecting
+rule_name: "2001 Roadless Rule"
+agency: "U.S. Forest Service"
+
+# Defaults the UI and composer rely on
+defaults:
+  # Tone dropdown order
+  tone_order: [serious, boomer, millennial, genz, trumper, legalese, simple]
+
+  # Insert a blank line every N sentences *inside* paragraphs (0 disables)
+  line_break_every: 3
+  # "blank" = extra blank line, "single" = single newline
+  line_break_style: blank

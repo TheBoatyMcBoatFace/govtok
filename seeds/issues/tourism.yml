@@ -1,0 +1,55 @@
+id: tourism
+label: Outdoor Recreation & Tourism
+emoji: "🏕️"
+order: 180
+about: Intact forests and clean waters drive visitation, guiding income, and local small-business revenue.
+
+categories: [economy, wildlife, water]
+tags: [tourism, small business, guides, jobs, outdoor recreation]
+
+banks:
+  values:
+    - "booked guide calendars"
+    - "repeat visitors"
+    - "stable shoulder-season business"
+    - "healthy gateway towns"
+    - "scenic rivers and trails"
+
+  risk_lines:
+    - "Road building and clearcuts reduce the very experiences visitors seek."
+    - "Dust, noise, and closures push guests to other destinations."
+    - "Fragmented landscapes offer fewer wildlife sightings and quiet trails."
+    - "Sediment from roads degrades rivers that outfitters depend on."
+
+  problem:
+    - "Road expansion undermines the outdoor experiences that visitors value most."
+    - "Clearcuts and noise push recreation dollars to other destinations."
+
+  mechanisms:
+    - "Fragmentation reduces wildlife sightings and quiet recreation."
+    - "Sediment from failing roads degrades rivers and fishing grounds."
+
+  budget:
+    - "Tourism dollars beat road maintenance bills over the long term."
+    - "Communities lose revenue when scenic value declines."
+
+  local_hooks:
+    region:
+      - "In {region}, gateway towns rely on healthy public lands."
+      - "Guides and outfitters in {region} depend on reliable flows and intact trails."
+    state:
+      - "In {state}, visitors come for clean rivers and wild forests, not road networks."
+      - "Local breweries, cafes, and lodges in {state} thrive on outdoor traffic."
+
+  taglines:
+    - "Wild places are the product — not roads"
+    - "Visitors don’t travel to see clearcuts"
+
+  facts:
+    - "Outdoor recreation supports local jobs and tax revenue."
+    - "Scenic quality and clean water are top reasons people return."
+
+  examples:
+    - "booked guide calendars"
+    - "repeat visitors"
+    - "stable shoulder-season business"

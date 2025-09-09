@@ -1,0 +1,55 @@
+id: water
+label: Clean Water
+emoji: "💦"
+order: 150
+about: Roads increase sediment and pollution in headwaters and streams.
+
+categories: [water, economy]
+tags: [water, drinking, headwaters, fish]
+
+banks:
+  values:
+    - "clean drinking supplies"
+    - "protected headwaters"
+    - "lower turbidity at municipal intakes"
+    - "healthier trout habitat"
+    - "affordable treatment costs"
+
+  risk_lines:
+    - "New roads muddy drinking water and degrade headwaters."
+    - "Sediment loads spike when slopes are cut and compacted."
+    - "Ditches and roadbeds channel runoff straight into creeks."
+    - "Disturbed soils and culverts increase fine sediment."
+
+  problem:
+    - "Road construction increases sediment in drinking water sources."
+    - "New cuts in headwaters degrade clean water supplies."
+
+  mechanisms:
+    - "Roadbeds and ditches send polluted runoff into streams."
+    - "Culverts and disturbed soils raise fine-sediment loads."
+
+  budget:
+    - "Taxpayers pay for endless road repairs and filtration upgrades."
+    - "Maintenance costs balloon once roads go in; prevention is cheaper."
+
+  local_hooks:
+    region:
+      - "In {region}, small streams supply towns downstream."
+      - "Local wells in {region} depend on clean headwaters."
+    state:
+      - "In {state}, utilities already fight sediment at treatment plants."
+
+  taglines:
+    - "Clean water beats logging-road runoff."
+    - "Healthy headwaters protect communities."
+
+  facts:
+    - "Headwaters supply drinking water for downstream towns."
+    - "Sediment harms fish habitat and raises treatment costs."
+
+  # Make examples full clauses so “result:{text}” reads cleanly.
+  examples:
+    - "turbidity at intakes is lower"
+    - "water treatment is cheaper"
+    - "trout habitat is healthier"

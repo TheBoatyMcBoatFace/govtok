@@ -1,0 +1,192 @@
+id: camper
+label: "Camper"
+emoji: "🏕️"
+order: 160
+aliases:
+  - camping enthusiast
+  - outdoors camper
+  - backpacker
+tags:
+  - outdoors
+  - recreation
+  - camping
+
+about: "People who camp in forests and wildlands, seeking quiet, natural spaces, clean air, and safe outdoor experiences."
+
+
+banks:
+  openers:
+    serious:
+      - "Roadless forests in {region} provide quiet places for {role_label}s without noise and dust from roads."
+      - "Undisturbed areas give {role_label}s clean air and safe water in {state}."
+      - "Rescinding the {rule_name} threatens the wilderness campers depend on."
+      - "Camping starts with silence, and that’s why {rule_name} matters in {region}."
+      - "For {role_label}s, peaceful camps exist only when lands remain roadless."
+    boomer:
+      - "We used to camp in {region} so quiet you could hear the creek at night."
+      - "I’ve watched campsites in {state} get trashed once the roads went in."
+      - "Camping’s about stars and peace, not headlights and trucks."
+      - "Cutting roads means losing the wild camps we grew up with."
+      - "I want my grandkids to camp where I did—still wild and unspoiled."
+    millennial:
+      - "Camping is how {role_label}s unplug in {region}. {rule_name} keeps it quiet."
+      - "We value experiences over things, and roadless camping gives us both."
+      - "Forests without roads are climate-friendly and people-friendly camps in {state}."
+      - "Weekend getaways depend on intact roadless lands."
+      - "Keeping {region} wild keeps camping affordable and accessible."
+    genz:
+      - "Camping hits different when the forest’s still wild in {state}."
+      - "Roads = noise and trash, no thanks."
+      - "Best campsites? Roadless lands in {region}. Protect them."
+      - "No {rule_name} = no peace under the stars."
+      - "We want nature, not parking lots."
+    trumper:
+      - "Camping is about America’s freedom in the wild. Roads ruin it in {region}."
+      - "Our families deserve quiet camps, not logging roads in {state}."
+      - "Patriots protect the land our kids camp on."
+      - "Roadless lands are part of what makes America great—let’s keep them that way."
+      - "Don’t waste taxpayer money on roads that ruin campsites."
+    legalese:
+      - "The {rule_name} retention aligns with NEPA’s mandate to consider recreation in {region}."
+      - "Camping is protected under multiple-use duties in NFMA."
+      - "36 CFR 219.10(b) supports primitive recreation secured by the {rule_name}."
+      - "Allowing roads in {state} conflicts with scenic and recreation safeguards."
+      - "The {rule_name} fulfills statutory obligations to preserve primitive camping."
+    simple:
+      - "Roads ruin camping in {region}."
+      - "Quiet camps need roadless forests in {state}."
+      - "No roads, better camping."
+      - "Keep campsites clean and wild."
+      - "Camping stays safe with the {rule_name}."
+
+  bridges:
+    serious:
+      - "Roads add trash, noise, and light pollution that ruin camping in {region}."
+      - "The {rule_name} protects peaceful camps where families connect with nature."
+      - "Roads disrupt ecosystems, and {role_label}s lose the places they cherish."
+      - "Light pollution from roads erases the stars campers came to see."
+      - "Noise from trucks breaks the solitude campers depend on in {state}."
+    boomer:
+      - "You start cutting roads, you lose the wild camps we knew."
+      - "Back then, a campsite meant quiet—roads brought chaos."
+      - "I saw the woods change overnight when the roads came in {state}."
+      - "Once the cars flood in, the peace we knew is gone."
+      - "Roads trashed the good campsites we had in {region}."
+    millennial:
+      - "Roads mean more traffic, trash, and noise—ruining weekends outdoors."
+      - "Keeping areas roadless in {region} makes camping accessible and fair."
+      - "Climate benefits of roadless lands align with camping values."
+      - "When roads arrive, camping culture declines in {state}."
+      - "Sustainable outdoor lifestyles require intact forests and streams."
+    genz:
+      - "Roads = trash and noise, and that cancels camping vibes."
+      - "No {rule_name} means fewer wild camps in {region}."
+      - "Camps with roads turn into parking lots."
+      - "Protecting forests means protecting starlight camping."
+      - "Camping without peace is just sleeping by traffic."
+    trumper:
+      - "Roads bring waste, and taxpayers shouldn’t foot that bill in {region}."
+      - "Patriots know strong families come from quiet camps."
+      - "Destroying campsites with roads undermines American values."
+      - "The {rule_name} stops wasteful spending in {state}."
+      - "Our families deserve camps that roads can’t ruin."
+    legalese:
+      - "Roads conflict with scenic and recreation protections."
+      - "The {rule_name} aligns with NFMA mandates for multiple-use, including camping."
+      - "NEPA requires preservation of recreation resources in {region}."
+      - "Unnecessary roads diminish recreation, violating statutory duties."
+      - "36 CFR 219.10(b) explicitly protects primitive camping."
+    simple:
+      - "Roads mean trashy camps."
+      - "Quiet camping needs no roads in {region}."
+      - "More roads = worse camping."
+      - "Roadless forests keep camping fun in {state}."
+      - "Without {rule_name}, camping suffers."
+
+  lines:
+    serious:
+      - "Undisturbed areas give {role_label}s clean water and fresh air in {state}."
+      - "Our families need quiet camps, and {rule_name} ensures them in {region}."
+      - "Camping thrives when forests are protected from roads."
+      - "Peaceful camping depends on silence and intact forests."
+      - "Roadless protections preserve safe, natural campsites."
+    boomer:
+      - "Camping’s about peace and stars, not headlights and trucks."
+      - "We camped in {region} so quiet you could hear the creek at night."
+      - "I want my grandkids to camp where I did—still wild and unspoiled."
+      - "The best camping memories come from roadless places."
+      - "Camps stay sacred when nature stays intact in {state}."
+    millennial:
+      - "Camping is how we unplug, and {rule_name} makes it possible."
+      - "Forests without roads are climate-smart camping spots."
+      - "Camping should stay affordable and wild in {region}."
+      - "Our generation finds meaning in forests, not crowded camps."
+      - "Healthy forests mean healthier outdoor culture."
+    genz:
+      - "Camping hits different when the forest’s still wild."
+      - "Best campsites? Roadless lands. Protect them."
+      - "We want nature, not parking lots."
+      - "Camping with quiet = real camping."
+      - "Stars over traffic—that’s camping in {state}."
+    trumper:
+      - "Camping is about America’s freedom in the wild."
+      - "Roadless lands are what make America great."
+      - "True patriots protect the land our kids camp on."
+      - "Camps thrive when we don’t waste money on roads."
+      - "Families deserve real wilderness camping in {region}."
+    legalese:
+      - "Camping is protected as part of multiple-use under NFMA."
+      - "36 CFR 219.10(b) supports primitive recreation."
+      - "The {rule_name} fulfills duties to preserve camping."
+      - "Camping benefits count in NEPA’s justice analysis."
+      - "Quiet use preservation aligns with recreation law in {state}."
+    simple:
+      - "Quiet camps need roadless forests."
+      - "No roads, better camping."
+      - "Camping stays safe with the {rule_name}."
+      - "Clean forests mean good camping in {region}."
+      - "Good camping needs no roads."
+
+  asks:
+    serious:
+      - "Support the {rule_name} so {role_label}s can camp peacefully in {state}."
+      - "Stand with {role_label}s who need clean water and quiet in {region}."
+      - "Please do not rescind the {rule_name}."
+      - "Protect camps by keeping roadless lands intact."
+      - "Join us to preserve camping for future families."
+    boomer:
+      - "Let’s keep the wild camps we grew up with in {region}."
+      - "Protect the {rule_name} so my grandkids can camp where I did."
+      - "Tell leaders not to pave over camping traditions."
+      - "Speak up to keep camping peaceful in {state}."
+      - "Do your part to save camps from roads."
+    millennial:
+      - "Support affordable, accessible camping by backing the {rule_name}."
+      - "Add your voice to keep roadless areas intact in {region}."
+      - "Protect the {rule_name} for future camping trips."
+      - "Act now to save forests and camping culture."
+      - "Keep camping alive by supporting roadless protections."
+    genz:
+      - "Protect the stars and vibes—back the {rule_name}."
+      - "No {rule_name} = no camping peace. Please keep it."
+      - "Tell leaders to keep camping wild in {region}."
+      - "Save the campsites, save the vibes."
+      - "Please don’t trash camping by cutting roads in {state}."
+    trumper:
+      - "Stand up for American camping traditions with the {rule_name}."
+      - "Keep the {rule_name} strong for families in {state}."
+      - "Tell Congress to protect our camping heritage in {region}."
+      - "Stop wasting money on roads that ruin camps."
+      - "Patriots protect wild campsites for our kids."
+    legalese:
+      - "Submit comments supporting retention of the {rule_name}."
+      - "Please urge agencies not to rescind the {rule_name} in {state}."
+      - "Call for continued NEPA compliance protecting camping."
+      - "Advocate for statutory preservation of recreation in {region}."
+      - "Petition leaders to uphold primitive camping protections."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say no to roads, yes to camping in {state}."
+      - "Help save camps in {region}."
+      - "Back the {rule_name} to keep camping good."
+      - "Don’t let roads ruin camping."

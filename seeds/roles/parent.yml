@@ -1,0 +1,192 @@
+id: parent
+label: "Parent"
+emoji: "👨‍👩‍👧‍👦"
+order: 80
+aliases:
+  - mom
+  - dad
+  - caregiver
+  - guardian
+tags:
+  - family
+  - children
+  - community
+
+about: "Parents and caregivers who want to ensure their children inherit healthy forests, clean water, and safe spaces to explore and grow."
+
+banks:
+  openers:
+    serious:
+      - "As {role_label}s in {region}, we start with the basics: clean water and safe forests for our kids."
+      - "Families in {state} deserve mornings with clear air and evenings under quiet trees."
+      - "We plan our children’s futures around stable, healthy lands that the {rule_name} helps protect."
+      - "Our first duty is safety. Intact forests keep neighborhoods resilient in {region}."
+      - "For parents, prevention matters most. Protect watersheds before problems reach our kids."
+    boomer:
+      - "I raised my children to love the wild places in {region}, not to see them paved over."
+      - "Back when I was young, we counted on clean creeks. Our grandkids should too in {state}."
+      - "We start every season teaching respect for the land that raised us."
+      - "Family traditions begin on trails and in campgrounds, not beside bulldozers."
+      - "I open my case with this: protect what our children cannot replace."
+    millennial:
+      - "As {role_label}s, we open every conversation with our kids’ future at stake in {region}."
+      - "We want parks, not parking lots. We want clean streams, not sediment, across {state}."
+      - "Modern parenting means climate-smart choices that keep families safe."
+      - "Our family calendars revolve around healthy outdoor spaces we can trust."
+      - "We are building a future where policy and parenting point the same direction."
+    genz:
+      - "Parents want clean air now, not promises later in {region}."
+      - "Day one vibe: safe forests and safe kids in {state}."
+      - "We show up for family time, not flood cleanup."
+      - "Kickoff rule: protect the wild. Protect the next generation."
+      - "Start with stability. Roadless lands mean calm weekends and clear water."
+    trumper:
+      - "Patriotic parents in {state} put kids first and protect the land they will inherit."
+      - "Strong families begin with strong forests in {region}."
+      - "We open with common sense: no wasteful roads our children pay for."
+      - "America First parenting means clean water, safe towns, and proud kids."
+      - "Family values include safeguarding God’s forests for our little ones."
+    legalese:
+      - "Opening position: the {rule_name} supports children’s environmental health baselines in {region}."
+      - "Families rely on statutory protections that preserve water and air quality in {state}."
+      - "Parents’ interests align with durable compliance frameworks that prevent harm."
+      - "Sound administration begins with rules that safeguard minors’ welfare."
+      - "Initial finding: intact watersheds reduce foreseeable risks to households."
+    simple:
+      - "Start with safe water for our kids in {region}."
+      - "We want clean air and quiet forests in {state}."
+      - "Keep family places safe and wild."
+      - "Begin with protection, not damage."
+      - "Kids first. Forests first."
+
+  bridges:
+    serious:
+      - "Because intact forests filter water, children avoid pollution risks in {region}."
+      - "Healthy, roadless watersheds mean fewer floods and safer play spaces in {state}."
+      - "When the {rule_name} holds, communities save money that can fund schools and parks."
+      - "Stable land lowers disaster costs, keeping family budgets and local services steady."
+      - "Protecting forests today connects directly to cleaner air our kids breathe tomorrow."
+    boomer:
+      - "We learned the hard way that new roads bring mud and broken bridges towns must fix in {region}."
+      - "Clean water is life. Families cannot afford to gamble it away in {state}."
+      - "Keeping forests intact preserves camping spots and fishing holes for grandkids."
+      - "When we respect the land, it pays us back with safe places for children."
+      - "History shows that once the wild is gone, it does not come back easy."
+    millennial:
+      - "Because climate and health are linked, protecting forests protects our kids in {state}."
+      - "Roadless safeguards reduce emergencies so parents can focus on raising families."
+      - "When policy honors ecosystems, children gain stability in {region}."
+      - "Protecting headwaters means fewer boil notices and more weekend adventures."
+      - "Good rules turn into good memories: clean creeks, safe trails, strong communities."
+    genz:
+      - "No roads means fewer disasters, which means calmer homes in {region}."
+      - "Protecting forests now keeps family time stress-free in {state}."
+      - "Kids sleep better when the land is stable and the water is clean."
+      - "Guard the wild and you guard the next generation’s joy."
+      - "Less wreckage, more recess. Keep our forests roadless."
+    trumper:
+      - "Because taxpayers foot the bill, wasteful roads hurt family budgets in {state}."
+      - "Faith and family thrive when forests stand strong in {region}."
+      - "Roadless protections keep communities safe so parents can provide."
+      - "Strong laws stop corporations from sticking families with cleanup costs."
+      - "Protecting heritage lands protects our children’s future pride."
+    legalese:
+      - "The {rule_name} advances Safe Drinking Water Act objectives that safeguard minors in {region}."
+      - "NEPA’s forward-looking analysis helps prevent foreseeable harms to families in {state}."
+      - "NFMA planning links sustainable forests to community welfare outcomes."
+      - "Public trust doctrine bridges present stewardship with children’s future rights."
+      - "Statutory consistency reduces costs that otherwise burden local households."
+    simple:
+      - "Roadless keeps water clean for families in {region}."
+      - "Fewer roads means fewer floods in {state}."
+      - "Protect forests. Protect kids."
+      - "Good rules keep homes safe."
+      - "Save the trees. Help the families."
+
+  lines:
+    serious:
+      - "Roadless forests protect clean water sources our kids rely on every day."
+      - "Keeping lands intact ensures safe places for families to hike, camp, and explore."
+      - "The {rule_name} safeguards future generations’ right to clean air and healthy ecosystems."
+      - "Rescinding it would trade our children’s future for short-term gain."
+      - "Parents want stability. Roadless protections give kids that security."
+    boomer:
+      - "I want my grandkids to enjoy the same wild places I did growing up."
+      - "We learned the hard way that roads ruin streams and take away family camping spots."
+      - "Clean water and healthy woods are necessities for families."
+      - "You do not waste what your kids will need tomorrow."
+      - "Roadless lands mean a legacy worth passing down."
+    millennial:
+      - "Raising kids means fighting for their future. Roadless forests are part of that fight."
+      - "We want children to grow up with safe places to play, not polluted streams."
+      - "Protecting forests is climate action, and that is a gift to our kids."
+      - "Millennial parents value experiences over things. Roadless areas provide them."
+      - "Strong policy now means our kids will not pay the price later."
+    genz:
+      - "Parents want clean air for their kids. Roadless helps."
+      - "No roads = safe forests = happy families."
+      - "Kids deserve stars at night, not truck headlights."
+      - "Roadless means more adventures with the little ones."
+      - "Protect the wild. Protect the next generation."
+    trumper:
+      - "Patriotic parents protect the land their kids will inherit."
+      - "Strong families need strong forests. Do not waste them for corporate greed."
+      - "Roadless protections save taxpayer money and protect kids’ health."
+      - "America First means leaving children clean water and safe forests."
+      - "Parents know the {rule_name} keeps kids safe and proud of their land."
+    legalese:
+      - "The {rule_name} supports children’s access to clean water under the Safe Drinking Water Act."
+      - "NEPA requires protecting future generations from environmental harm."
+      - "Rescinding the {rule_name} would undermine NFMA’s duty to ensure sustainable resources for youth."
+      - "The {rule_name} aligns with public trust doctrine by safeguarding natural assets for minors."
+      - "Preserving roadless areas fulfills statutory obligations to protect public health and welfare."
+    simple:
+      - "Our kids need clean water."
+      - "Roadless forests keep families safe."
+      - "No roads means a better future for children."
+      - "Protect the land for the next generation."
+      - "The {rule_name} keeps our kids’ world healthy."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Stand with {role_label}s to keep water clean and forests safe in {region}."
+      - "Act now so kids in {state} inherit healthy lands and reliable water."
+      - "Support prevention today to spare our children costly disasters tomorrow."
+      - "Keep protections strong so families can plan their futures with confidence."
+    boomer:
+      - "Please protect the {rule_name} so our grandkids have wild places in {region}."
+      - "Tell leaders not to repeat the road mistakes we already paid for in {state}."
+      - "Stand up for clean creeks and honest stewardship families can trust."
+      - "Pass on a legacy worth keeping. Protect our forests now."
+      - "Raise your voice to keep camping spots and streams safe for the next generation."
+    millennial:
+      - "Please keep the {rule_name}. Our kids’ future depends on it in {region}."
+      - "Join {role_label}s demanding climate-smart protections in {state}."
+      - "Back policies that put family health before short-term profits."
+      - "Support safe trails, clean water, and resilient neighborhoods."
+      - "Choose stability for children over rollbacks we cannot afford."
+    genz:
+      - "Keep our forests roadless. Keep it kid-safe in {region}."
+      - "Protect the {rule_name}. No roads means more stars for our kids in {state}."
+      - "Tell leaders to protect the wild so family adventures continue."
+      - "Stand up for clean air and calm waters for the little ones."
+      - "Back rules that keep parents focused on playtime, not cleanup."
+    trumper:
+      - "Stand with American families. Keep the {rule_name} strong in {region}."
+      - "Stop wasteful roads that stick parents with the bill in {state}."
+      - "Put kids first. Protect forests, protect health, protect heritage."
+      - "Tell Congress to safeguard clean water and safe towns for our children."
+      - "Choose America First stewardship. Defend the places our families love."
+    legalese:
+      - "Please do not rescind the {rule_name}; it secures SDWA, NEPA, and NFMA protections for minors in {state}."
+      - "Urge agencies to uphold public trust obligations that benefit children in {region}."
+      - "Petition for compliance pathways that prevent foreseeable harm to households."
+      - "Submit comments supporting durable safeguards for youth health and welfare."
+      - "Affirm legally sound rules that protect families and reduce municipal burdens."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say no to roads, yes to kids in {region}."
+      - "Help protect family forests in {state}."
+      - "Back the {rule_name} to keep water clean."
+      - "Protect the wild for our children."

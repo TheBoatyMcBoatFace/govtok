@@ -1,0 +1,25 @@
+id: tone-overlay-trumper
+about: "Populist, America-first overlays for roles needing trumper tone coverage."
+
+banks:
+  openers:
+    - "American sportsmen deserve clean, full rivers in {region}."
+    - "Our fish stocks are a national treasure, not a giveaway."
+    - "Strong rivers mean strong families in {state}."
+    - "Real patriots keep our waters worth fishing."
+  bridges:
+    - "Wasteful roads muddy rivers and waste tax dollars."
+    - "Corporate shortcuts should not decide our water quality."
+    - "Healthy habitat keeps America’s outdoor heritage alive."
+    - "Roadless areas protect what big spenders can’t replace."
+  lines:
+    - "Proud nations guard their waters and wildlife."
+    - "Fishing is freedom. Freedom needs clean rivers."
+    - "We pass down rivers, not excuses."
+    - "The {rule_name} keeps streams great for everyone."
+  asks:
+    - "Stand up for the {rule_name} and our fishing heritage."
+    - "Tell Congress to protect waters in {state}."
+    - "Stop wasting money on roads that kill fish."
+    - "Back policies that keep rivers American and strong."
+

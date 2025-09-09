@@ -1,0 +1,190 @@
+id: veteran
+label: "Veteran"
+emoji: "🎖️"
+order: 85
+aliases:
+  - military veteran
+  - service member
+  - retired soldier
+tags:
+  - military
+  - patriotism
+  - service
+
+about: "Men and women who served in the armed forces, carrying values of duty, sacrifice, and protecting the nation, including its lands and people."
+
+banks:
+  openers:
+    serious:
+      - "As {role_label}s in {region}, we know roadless forests honor sacrifice by protecting the nation’s natural heritage."
+      - "The {rule_name} helps ensure future generations enjoy the freedoms we fought to defend in {state}."
+      - "Clean water and healthy forests are part of true national security."
+      - "Rescinding the {rule_name} would undermine the stability our communities need in {region}."
+      - "Veterans know the cost of neglecting what must be protected."
+    boomer:
+      - "I fought for this country so my grandkids could camp and fish in wild forests in {state}."
+      - "We have seen enough destruction overseas; we do not need it here in {region}."
+      - "Strong lands make strong families—the values we served to uphold."
+      - "Our service was not for corporations to carve up the land."
+      - "Keeping the {rule_name} keeps the America we love intact."
+    millennial:
+      - "As {role_label}s in {region}, protecting forests is how we serve future generations."
+      - "Healthy lands help heal those who served; roadless areas provide that peace in {state}."
+      - "Our duty didn’t end at discharge; standing up for forests is part of it."
+      - "Rescinding the {rule_name} trades veterans’ sacrifice for short-term profit."
+      - "Millennial vets want sustainable policies that protect what we fought for."
+    genz:
+      - "We served to protect America; roadless lands are part of that America in {region}."
+      - "Roads wreck forests; forests help vets heal in {state}."
+      - "Patriotism means protecting home, not paving it."
+      - "Keep the land free; Keep our forests roadless."
+      - "Vets fought for the future; don’t bulldoze it."
+    trumper:
+      - "Patriots fought for this land; don’t waste it on corporate roads in {region}."
+      - "America First means protecting forests our troops bled for in {state}."
+      - "Strong forests are part of a strong nation."
+      - "The {rule_name} saves taxpayer dollars and keeps our land proud and free."
+      - "We swore an oath to defend America—and that includes its forests."
+    legalese:
+      - "The {rule_name} supports obligations under the Clean Water Act vital for veterans’ communities in {region}."
+      - "NEPA mandates intergenerational protection; rescission would undermine veterans’ legacy in {state}."
+      - "The {rule_name} aligns with NFMA multiple-use directives, ensuring equitable access for service families."
+      - "Preserving roadless lands fulfills federal trust duties owed to the public, including veterans."
+      - "Rescission would add costs inconsistent with fiscal accountability statutes affecting veteran benefits."
+    simple:
+      - "Veterans fought for this land; keep it roadless in {state}."
+      - "Strong forests mean a strong America."
+      - "The {rule_name} protects what we served to defend."
+      - "No new roads wasting what vets died for in {region}."
+      - "Honor veterans by protecting forests."
+
+  bridges:
+    serious:
+      - "Keeping forests intact under the {rule_name} strengthens community resilience in {region}."
+      - "Clean water and safe communities depend on healthy forests in {state}."
+      - "Roadless protections reduce risks that harm veterans’ families."
+      - "The {rule_name} supports freedoms veterans fought to defend."
+      - "Rescinding it would destabilize both communities and ecosystems."
+    boomer:
+      - "We know what destruction looks like; it has no place here in {region}."
+      - "The {rule_name} helps keep America’s promise to families in {state}."
+      - "Roadless forests let grandkids camp and fish in peace."
+      - "Strong forests connect service with legacy."
+      - "Lasting protections honor veterans’ sacrifices."
+    millennial:
+      - "Service doesn’t end at discharge; that’s why veterans fight for forests in {region}."
+      - "Roadless lands help heal trauma for veterans in {state}."
+      - "Sustainable protections create stability for future generations."
+      - "Our generation wants policies that reflect duty, not deregulation."
+      - "Forests are tied to community well-being and resilience."
+    genz:
+      - "When roads break land, communities break too in {region}."
+      - "Roadless keeps the future America veterans fought for in {state}."
+      - "Forests offer peace to those who served."
+      - "Protecting forests strengthens national resolve."
+      - "The land we defended must stay whole."
+    trumper:
+      - "Because veterans fought for this country, we must defend its forests in {region}."
+      - "The {rule_name} saves taxpayer dollars while keeping America strong."
+      - "Corporate giveaways betray veterans’ sacrifice in {state}."
+      - "Forests support hunting, fishing, and family traditions."
+      - "Duty continues with protecting America’s lands."
+    legalese:
+      - "NEPA’s intergenerational equity is served by the {rule_name} in {state}."
+      - "NFMA ensures multiple-use access for veterans’ families in {region}."
+      - "Rescission would increase fiscal burdens inconsistent with statutory mandates."
+      - "The {rule_name} aligns with federal trust duties that protect communities."
+      - "Legal compliance preserves resources veterans rely upon."
+    simple:
+      - "When forests stay safe, America stays strong in {region}."
+      - "Roadless honors vets in {state}."
+      - "No roads means no waste of service."
+      - "Forests protect the families veterans fought for."
+      - "Healthy land honors sacrifice."
+
+  lines:
+    serious:
+      - "Roadless forests honor sacrifice by protecting the nation’s natural heritage."
+      - "The {rule_name} helps secure the freedoms we fought to defend."
+      - "Clean water and healthy forests are part of national security."
+      - "Rolling back the {rule_name} would undermine community stability."
+      - "Veterans know the cost of neglecting what must be protected."
+    boomer:
+      - "I fought so my grandkids could camp and fish in wild forests."
+      - "We saw enough destruction overseas; we don’t need it here."
+      - "Strong lands make strong families."
+      - "Our service wasn’t for corporations to carve up the land."
+      - "Keeping the {rule_name} keeps America intact."
+    millennial:
+      - "Protecting forests serves future generations."
+      - "Roadless areas provide peace that helps those who served."
+      - "Duty continues when we stand up for forests."
+      - "Rescinding the {rule_name} trades sacrifice for short-term profit."
+      - "Sustainable policy protects what we fought for."
+    genz:
+      - "Roadless lands are part of the America we served."
+      - "Roads wreck forests; forests help vets heal."
+      - "Patriotism means protecting home, not paving it."
+      - "Keep the land free; Keep our forests roadless."
+      - "Don’t bulldoze the future we fought for."
+    trumper:
+      - "Patriots fought for this land; don’t waste it on corporate roads."
+      - "America First means protecting forests our troops bled for."
+      - "Strong forests make a strong nation."
+      - "The {rule_name} saves taxpayer dollars and keeps our land proud and free."
+    legalese:
+      - "The {rule_name} supports Clean Water Act obligations for veterans’ communities."
+      - "NEPA mandates intergenerational protection; rescission undermines that duty."
+      - "The {rule_name} aligns with NFMA multiple-use directives for service families."
+      - "Preserving roadless lands fulfills federal trust responsibilities."
+      - "Rescission would add costs inconsistent with fiscal accountability."
+    simple:
+      - "Veterans fought for this land; Keep our forests roadless."
+      - "Strong forests mean a strong America."
+      - "The {rule_name} protects what we served to defend."
+      - "No new roads wasting what vets died for."
+      - "Honor veterans by protecting forests."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Stand with {role_label}s in {region} to protect America’s lands."
+      - "Keep protections strong so sacrifices are honored in {state}."
+      - "Defend the freedoms veterans fought for by keeping forests intact."
+      - "Support policies that safeguard national heritage for future generations."
+    boomer:
+      - "Please keep the {rule_name} so grandkids can enjoy wild places in {region}."
+      - "Tell leaders not to waste what veterans fought for in {state}."
+      - "Stand with veterans who defend forests as part of America."
+      - "Honor service by keeping forests roadless."
+      - "Protect family traditions rooted in the land."
+    millennial:
+      - "Please protect the {rule_name}; our service did not end at discharge in {state}."
+      - "Join {role_label}s demanding policies that reflect duty in {region}."
+      - "Back sustainable protections that honor veterans’ sacrifice."
+      - "Act now to defend what we fought for: strong forests and clean water."
+      - "Support long-term stability for veterans’ families."
+    genz:
+      - "Keep it roadless; keep it free in {region}."
+      - "Please defend the {rule_name}; don’t bulldoze our future in {state}."
+      - "Tell leaders that protecting forests is protecting America."
+      - "Support vets by safeguarding the land they served for."
+      - "Act now to honor our service with strong protections."
+    trumper:
+      - "Stand with American veterans; keep the {rule_name} strong in {state}."
+      - "Stop corporate roads that betray service in {region}."
+      - "America First means honoring the oath to defend the land."
+      - "Tell Congress that forests are part of what veterans fought to protect."
+      - "Support patriotic protections that save taxpayer money."
+    legalese:
+      - "Please do not rescind the {rule_name}; it ensures statutory compliance in {region}."
+      - "Urge agencies to uphold NFMA and NEPA obligations that benefit veterans in {state}."
+      - "Affirm fiduciary duties to protect resources for service families."
+      - "Support Clean Water Act safeguards vital to veterans’ communities."
+      - "Maintain fiscal responsibility by continuing protections."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say yes to forests and no to waste in {state}."
+      - "Honor vets by protecting the land in {region}."
+      - "Keep America strong with roadless forests."
+      - "Protect service by protecting forests."

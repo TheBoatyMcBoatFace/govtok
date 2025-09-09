@@ -1,0 +1,193 @@
+id: student
+label: "Student"
+emoji: "🎓"
+order: 60
+aliases:
+  - pupil
+  - learner
+  - scholar
+  - youth
+tags:
+  - education
+  - youth
+  - future
+
+about: "Young people pursuing education, thinking about their future, and caring about the world they will inherit—clean air, safe water, and stable climate."
+
+
+banks:
+  openers:
+    serious:
+      - "As {role_label}s in {region}, we begin by noting that roadless forests protect the water students drink and the air they breathe."
+      - "The {rule_name} preserves ecosystems that future scientists and {role_label}s study and learn from in {state}."
+      - "Rescinding the {rule_name} risks environmental stability that young people depend on."
+      - "Students need a future with intact forests, not degraded lands in {region}."
+      - "Protecting forests today ensures tomorrow’s classrooms have a healthy planet to live on."
+    boomer:
+      - "Kids cannot study if they are sick from dirty water and polluted air in {region}."
+      - "We built schools on the promise of a better future. Do not undercut it by wrecking forests in {state}."
+      - "I have seen what happens when we fail to plan ahead. {role_label}s pay the price."
+      - "Roadless protections are a legacy we should pass down."
+      - "Healthy land means healthier kids in classrooms."
+    millennial:
+      - "Students will inherit the climate crisis. We need the {rule_name} for them in {region}."
+      - "Education is about the future. Forest protections are too in {state}."
+      - "Campuses and communities depend on clean water from roadless lands."
+      - "Rescinding the {rule_name} takes opportunities from students to live and learn well."
+      - "Millennials want policy that protects classrooms and futures in {region}."
+    genz:
+      - "We are the {role_label}s. We will live with the mess if the {rule_name} goes in {state}."
+      - "roadless forests = future. No {rule_name} = no future."
+      - "Protect forests so we can focus on school, not survival."
+      - "We are studying for tomorrow. Do not destroy it today in {region}."
+      - "Students want books, not bulldozers."
+    trumper:
+      - "America’s {role_label}s deserve clean water and safe forests, not wasteful logging roads in {state}."
+      - "Patriots protect the land our kids study and grow up on in {region}."
+      - "The {rule_name} saves taxpayer money while keeping students healthy."
+      - "Strong forests mean strong families and strong schools."
+      - "Putting America First means protecting the next generation’s land and future."
+    legalese:
+      - "The {rule_name} fulfills NEPA obligations to protect future generations from harm in {region}."
+      - "NFMA requires sustaining resources for youth as part of intergenerational equity in {state}."
+      - "Safe Drinking Water Act protections help ensure student health is not compromised."
+      - "ESA compliance supports biodiversity education for {role_label}s."
+      - "Preserving roadless areas aligns with public trust doctrine safeguarding youth interests."
+    simple:
+      - "Students need clean water to grow in {state}."
+      - "Roadless forests protect kids’ future."
+      - "No roads means safer schools in {region}."
+      - "Keep the {rule_name} to protect children."
+      - "Healthy forests mean healthy {role_label}s."
+
+  bridges:
+    serious:
+      - "Because forests filter water, {role_label}s in {region} can focus on learning instead of illness."
+      - "Roadless areas provide ecosystems that make outdoor education possible in {state}."
+      - "Stable rules like the {rule_name} connect directly to student health and opportunity."
+      - "Environmental protections lower disaster costs, freeing resources for schools."
+      - "Science shows intact forests improve air quality for classrooms across {region}."
+    boomer:
+      - "We saw that pollution made schools unsafe, and students suffered in {state}."
+      - "Because forests stayed healthy, kids thrived in classrooms and communities."
+      - "Neglecting protections burdens young learners."
+      - "Roadless areas bridge the promise of yesterday with the needs of today’s {role_label}s in {region}."
+      - "The choices we make now shape whether students have clean air."
+    millennial:
+      - "Because climate resilience supports education, the {rule_name} is critical in {state}."
+      - "Millennial {role_label}s know sustainable policy reduces long-term burdens on students."
+      - "Roadless protections keep water and air safe for schools in {region}."
+      - "Healthy forests reduce crises that disrupt campuses."
+      - "Strong safeguards support learning and local communities."
+    genz:
+      - "roadless forests = fewer disasters = fewer lost school days in {region}."
+      - "Forests protected by the {rule_name} mean safer classrooms in {state}."
+      - "We cannot learn if we are fighting fires and floods."
+      - "Nature’s stability connects directly to student success."
+      - "Roads destroy stability. Forests preserve it."
+    trumper:
+      - "When forests are strong, schools and families stay strong in {state}."
+      - "The {rule_name} saves taxpayer money that can go to education."
+      - "America First means kids learn in safe, clean environments across {region}."
+      - "Stable land keeps communities resilient and schools open."
+      - "Healthy forests protect both homes and classrooms."
+    legalese:
+      - "The {rule_name} aligns NEPA duties with intergenerational equity in {region}."
+      - "NFMA mandates sustained use to support future youth learning opportunities in {state}."
+      - "Safe Drinking Water Act compliance ties directly to student welfare."
+      - "ESA protections maintain biodiversity for environmental education."
+      - "Public trust doctrine requires safeguarding ecosystems for {role_label}s."
+    simple:
+      - "Roadless forests help keep schools safe."
+      - "Clean water helps kids learn in {region}."
+      - "No roads = fewer floods = more study time in {state}."
+      - "Healthy land supports healthy classrooms."
+      - "Protect forests to protect schools."
+
+  lines:
+    serious:
+      - "Roadless forests protect the water students drink and the air they breathe."
+      - "The {rule_name} preserves ecosystems that future scientists and {role_label}s study."
+      - "Rescinding it risks environmental stability that young people need."
+      - "Students need a future with intact forests, not degraded lands."
+      - "Protecting forests today ensures tomorrow’s classrooms have a healthy planet."
+    boomer:
+      - "Kids cannot study if they are sick from dirty water and polluted air."
+      - "We built schools on a promise of better futures. Do not wreck that by cutting forests."
+      - "When we fail to plan, {role_label}s pay the price."
+      - "Roadless protections are a legacy worth passing down."
+      - "Healthy land means healthier kids in classrooms."
+    millennial:
+      - "Students will inherit the climate crisis. We need the {rule_name} for them."
+      - "Education is about tomorrow. Forest protections are too."
+      - "Campuses depend on clean water from roadless lands."
+      - "Rolling back the {rule_name} cuts student opportunities to live and learn well."
+      - "Policy should protect classrooms and futures."
+    genz:
+      - "We are the students. We live with the outcome if the {rule_name} goes."
+      - "roadless forests = future. No {rule_name} = no future."
+      - "Protect forests so we can focus on school, not survival."
+      - "We study for tomorrow. Do not destroy it today."
+      - "Students want books, not bulldozers."
+    trumper:
+      - "America’s students deserve clean water and safe forests, not wasteful logging roads."
+      - "Patriots protect the land kids study and grow up on."
+      - "The {rule_name} saves taxpayer money and keeps students healthy."
+      - "Strong forests mean strong families and strong schools."
+      - "America First means protecting the next generation’s land and future."
+    legalese:
+      - "The {rule_name} fulfills NEPA duties to protect future generations from harm."
+      - "NFMA requires sustaining resources for youth as part of equity."
+      - "Safe Drinking Water Act protections support student health."
+      - "ESA compliance enables biodiversity education for {role_label}s."
+      - "Roadless preservation aligns with public trust duties to youth."
+    simple:
+      - "Students need clean water to grow."
+      - "Roadless forests protect kids’ future."
+      - "No roads means safer schools and families."
+      - "Keep the {rule_name} to protect children."
+      - "Healthy forests mean healthy {role_label}s."
+
+  asks:
+    serious:
+      - "Please do not rescind the {rule_name}."
+      - "Stand with {role_label}s in {region} for clean air and safe classrooms."
+      - "Back protections so students in {state} inherit safe water and forests."
+      - "Support science-driven policy that safeguards youth opportunity."
+      - "Protect schools and families by keeping the {rule_name} strong."
+    boomer:
+      - "Defend the {rule_name} so grandkids can thrive in safe schools across {region}."
+      - "Tell leaders not to repeat mistakes that put children at risk in {state}."
+      - "Stand with parents and teachers calling for safe, healthy land."
+      - "Keep protections strong so classrooms stay safe."
+      - "Do not weaken safeguards that secure our children’s legacy."
+    millennial:
+      - "Protect the {rule_name}. Students’ futures depend on it in {state}."
+      - "Join {role_label}s demanding sustainable policies for safe classrooms in {region}."
+      - "Support roadless protections as climate-smart education policy."
+      - "Act now to keep students safe and their futures intact."
+      - "Call for strong rules that safeguard our children’s schools."
+    genz:
+      - "Keep it roadless and future-proof for students in {region}."
+      - "Defend the {rule_name}. We cannot study on a ruined planet in {state}."
+      - "Tell leaders that students want learning, not logging."
+      - "Protect the forests and protect the facts."
+      - "Act now so school feels like school, not survival training."
+    trumper:
+      - "Stand with American students. Keep the {rule_name} strong in {region}."
+      - "Stop wasteful roads that burden schools and taxpayers in {state}."
+      - "Put America First by protecting kids’ land, health, and schools."
+      - "Tell Congress that safe forests mean safe families and strong schools."
+      - "Support policies that protect the next generation’s classrooms."
+    legalese:
+      - "Do not rescind the {rule_name}; it upholds NEPA, NFMA, and SDWA obligations in {region}."
+      - "Urge agencies to maintain statutory protections that benefit youth in {state}."
+      - "Submit comments emphasizing intergenerational equity under federal law."
+      - "Affirm compliance pathways that secure student welfare."
+      - "Protect ecosystems as a legal duty owed to future learners."
+    simple:
+      - "Please keep the {rule_name}."
+      - "Say yes to safe schools and no to new roads in {state}."
+      - "Help protect students’ future in {region}."
+      - "Back the rule that protects classrooms."
+      - "Protect forests to protect learning."
