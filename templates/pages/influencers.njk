@@ -1,0 +1,184 @@
+{% set page = {
+  url: "/influencers",
+  title: "Influencers",
+  description: "GovTok resources for experienced creators: what it is, angles, receipts, assets, and link options.",
+  image: CFG.SITE_URL + CFG.DEFAULT_OG_IMAGE,
+  image_alt: "GovTok — creator resources."
+} %}
+{% extends "layout/base.njk" %}
+{% from "components/share_cards.njk" import share_cards %}
+
+{% block extra_styles %}
+  <link rel="stylesheet" href="/assets/css/share.css">
+  <link rel="stylesheet" href="/assets/css/influencers.css">
+{% endblock %}
+
+{% block content %}
+<header class="inf-header" aria-labelledby="page-title">
+  <h1 id="page-title">Influencers</h1>
+  <p class="text-secondary measure-6">
+    GovTok helps your audience submit meaningful public comments quickly. It generates unique scripts/captions and
+    forwards each submission to the official record. Use GovTok if it’s useful; linking straight to the portal works too.
+  </p>
+</header>
+
+<section class="inf-grid">
+  <!-- Main column -->
+  <div class="inf-main">
+
+    <section class="usa-section" aria-labelledby="what-title">
+      <h2 id="what-title">What GovTok is</h2>
+      <ul class="usa-list inf-tight">
+        <li><strong>Content generator:</strong> role/region inputs produce varied scripts, captions, and hashtags.</li>
+        <li><strong>Submission router:</strong> completed comments are forwarded to the official portal.</li>
+        <li><strong>Scale without clones:</strong> large combination space to avoid duplicate-looking comments.</li>
+      </ul>
+    </section>
+
+    <section class="usa-section" aria-labelledby="angles-title">
+      <h2 id="angles-title">Frames the campaign highlights</h2>
+      <ul class="usa-list inf-tight">
+        <li><strong>Water & fire:</strong> roads concentrate ignitions and push sediment into headwaters.</li>
+        <li><strong>Budget:</strong> large existing road backlog; fix before adding new liabilities.</li>
+        <li><strong>Wildlife:</strong> connected habitat improves resilience and access for people stays sensible.</li>
+      </ul>
+    </section>
+
+    <section class="usa-section" aria-labelledby="receipts-title">
+      <h2 id="receipts-title">Receipts</h2>
+      <ul class="usa-list inf-tight">
+        <li>Federal Register docket FS-2025-0001 — opening rescission (<a href="/roadless#sources">sources</a>)</li>
+        <li>Ignitions cluster along roads — peer-review + synthesis (<a href="/roadless#sources">sources</a>)</li>
+        <li>USFS road backlog ≈ $8B+ across ~370k miles (<a href="/roadless#sources">sources</a>)</li>
+      </ul>
+    </section>
+
+    <section class="usa-section" aria-labelledby="assets-title">
+      <h2 id="assets-title">Share cards</h2>
+      {{ share_cards("inf", false, "/assets/img/shares/vertical/manifest.json") }}
+    </section>
+
+    {# MOVE Link options below, not in the aside #}
+    <section class="usa-section" aria-labelledby="links-title">
+      <h2 id="links-title" class="inf-rail__heading">Link options</h2>
+
+      <div class="inf-copyline">
+        <label for="gtLink" class="inf-copyline__label">GovTok</label>
+        <input id="gtLink" class="inf-copyline__input" value="https://govtok.us/" readonly>
+        <button class="usa-button btn-strong inf-copyline__btn" data-copy="#gtLink">Copy</button>
+      </div>
+
+      <div class="inf-copyline">
+        <label for="govLink" class="inf-copyline__label">Official portal</label>
+        <input id="govLink" class="inf-copyline__input" value="{{ COMMENT_URL }}" readonly>
+        <button class="usa-button usa-button--outline inf-copyline__btn" data-copy="#govLink">Copy</button>
+      </div>
+
+      <h3 class="margin-top-3">GovTok Logos</h3>
+      <ul class="download-list">
+        <li><a class="usa-link" href="assets/img/govtok.png" download>GovTok Wordmark</a></li>
+        <li><a class="usa-link" href="assets/img/govtok_eagle.png" download>Eagle</a></li>
+        <li><a class="usa-link" href="assets/img/govtok_full.png" download>Full Logo</a></li>
+        <li><a class="usa-link" href="assets/img/govtok_social_1.png" download>Social banner #1</a></li>
+        <li><a class="usa-link" href="assets/img/govtok_social_2.png" download>Social banner #2</a></li>
+      </ul>
+    </section>
+
+
+    <section class="usa-section" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions creators ask</h2>
+      <dl class="inf-faq">
+        <div>
+          <dt>Who’s behind this?</dt>
+          <dd>
+            GovTok isn’t a PAC, campaign, or dark-money project. It’s one guy —
+            a halfway decent engineer who really hates Trump. Reach out on the
+            <a href="/contact">contact page</a> or DM
+            <a href="https://www.tiktok.com/@bentleyhensel"><strong>@BentleyHensel</strong></a>.
+          </dd>
+        </div>
+
+        <div>
+          <dt>Do I have to use GovTok?</dt>
+          <dd>
+            No. GovTok is optional. It’s a faster front-end that forwards to the
+            official portal. Linking directly to the portal is fine too. The goal
+            is simple: get more comments into the record.
+          </dd>
+        </div>
+
+        <div>
+          <dt>Will comments look copy-pasted?</dt>
+          <dd>
+            No. Role/region inputs generate varied language so submissions don’t
+            look like clones. Adding a personal line always helps. Perfect? Not at
+            all. Better than a flood of identical copy-pastes? Absolutely.
+          </dd>
+        </div>
+
+        <div>
+          <dt>Is this AI?</dt>
+          <dd>
+            No. AI does not generate your comments. Did AI help Bentley build this
+            site faster? Yep. Is AI writing the text people submit? No. He doesn’t
+            have that kind of money.
+          </dd>
+        </div>
+
+        <div>
+          <dt>Privacy?</dt>
+          <dd>
+            GovTok doesn’t collect personal details. The official form itself lets
+            you submit anonymously. See
+            <a href="/lawyer-shit">policies &amp; terms</a>.
+          </dd>
+        </div>
+
+        <div>
+          <dt>Can I show the flow?</dt>
+          <dd>
+            Yes. Many creators screen-record the GovTok process to show how fast
+            and easy it is.
+          </dd>
+        </div>
+
+        <div>
+          <dt>How can I get involved?</dt>
+          <dd>
+            The project is <strong>open source</strong> — the code is public on
+            <a href="https://github.com/theboatymcboatface/govtok" target="_blank" rel="noopener">GitHub</a>
+            for anyone to review. Developers are welcome to contribute or open issues.
+            Not technical? Reach out if you want to collaborate on strategy, assets,
+            or new ideas.
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+
+
+    <section class="usa-section" aria-labelledby="collab-title">
+      <h2 id="collab-title">Questions or collaboration</h2>
+      <p class="measure-6">If you want custom angles, duet scripts, or co-branded cards—or you have concerns—reach out.</p>
+      <p><a class="usa-button btn-strong" href="/contact">Get in touch</a></p>
+    </section>
+  </div>
+
+
+
+    <h3 class="margin-top-3">GovTok Logos</h3>
+    <ul class="download-list">
+      <li><a class="usa-link" href="assets/img/govtok.png" download>GovTok Wordmark</a></li>
+      <li><a class="usa-link" href="assets/img/govtok_eagle.png" download>Eagle</a></li>
+      <li><a class="usa-link" href="assets/img/govtok_full.png" download>Full Logo</a></li>
+      <li><a class="usa-link" href="assets/img/govtok_social_1.png" download>Social banner #1</a></li>
+      <li><a class="usa-link" href="assets/img/govtok_social_2.png" download>Social banner #2</a></li>
+    </ul>
+  </aside>
+</section>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script type="module" src="/assets/js/share.js"></script>
+  <script type="module" src="/assets/js/share-gallery-init.js"></script>
+{% endblock %}

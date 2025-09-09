@@ -1,0 +1,43 @@
+{# layout/banner.njk #}
+
+<!-- Unofficial banner -->
+<section class="usa-banner" aria-label="Site status">
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="usa-banner__header-flag">
+          <img src="{{ SITE_URL }}/assets/img/us_flag_small.png" alt="U.S. flag">
+        </div>
+        <p class="usa-banner__header-text">
+          <strong>NOT</strong> an official website of the United States government, <em>obviously...</em>
+        </p>
+        <button class="usa-accordion__button usa-banner__button"
+                aria-expanded="false" aria-controls="gov-banner">
+          <span class="usa-banner__button-text">Here’s how you know</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="usa-banner__content usa-accordion__content" id="gov-banner">
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img"
+               src="{{ SITE_URL }}/assets/img/icon-dot-gov.svg" alt="Dot gov">
+          <div class="usa-media-block__body">
+            <p><strong>This isn’t .gov.</strong><br>
+              Real federal websites use .gov or .mil. This one doesn’t — it’s built by <a href="/about">Bentley</a>, while awesome, he is not the government.</p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img"
+               src="{{ SITE_URL }}/assets/img/icon-https.svg" alt="SSL">
+          <div class="usa-media-block__body">
+            <p><strong>The site is secure.</strong><br>
+              The <strong>https://</strong> shows your connection here is encrypted, but remember —
+              <strong>this project is not associated with the U.S. Government.</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

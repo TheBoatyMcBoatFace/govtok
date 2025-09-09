@@ -1,0 +1,58 @@
+{% set page = {
+  url: "/contact",
+  title: "Contact",
+  description: "Get in touch about bugs, ideas, access or press. We’ll reply as soon as we can."
+} %}
+{% extends "layout/base.njk" %}
+
+{% block content %}
+  <h1>Contact</h1>
+  <p class="text-secondary">Say hi, report a bug, or share an idea.</p>
+
+  <form id="contactForm" class="usa-form maxw-tablet" novalidate>
+    <fieldset class="usa-fieldset">
+      <!--<legend class="usa-legend">Send a message</legend>-->
+
+      <label class="usa-label" for="c-name">Name (optional)</label>
+      <input id="c-name" name="name" class="usa-input" type="text" autocomplete="name">
+
+      <label class="usa-label" for="c-email">Email <span class="text-secondary">(required)</span></label>
+      <input id="c-email" name="email" class="usa-input" type="email" autocomplete="email" required>
+
+      <label class="usa-label" for="c-topic">Topic <span class="text-secondary">(required)</span></label>
+      <select id="c-topic" name="topic" class="usa-select" required>
+        <option value="">Choose one…</option>
+        <option>Bug report</option>
+        <option>Feature idea</option>
+        <option>Access / a11y</option>
+        <option>Press / media</option>
+        <option>Other</option>
+      </select>
+
+      <label class="usa-label" for="c-message">Message <span class="text-secondary">(required)</span></label>
+      <textarea id="c-message" name="message" class="usa-textarea" rows="6" required></textarea>
+
+      <!-- Turnstile widget (uses your exact var name) -->
+      <div id="cf-turnstile"
+           class="cf-turnstile"
+           data-sitekey="{{ CFG.CF_TURNSTILE_SITE_KEY }}"
+           data-theme="auto"></div>
+
+      <div class="margin-top-2">
+        <button class="usa-button" type="submit">Send</button>
+      </div>
+
+      <p id="contactStatus" class="text-secondary margin-top-2" role="status" aria-live="polite"></p>
+    </fieldset>
+  </form>
+
+  <h2 class="margin-top-4">Other ways</h2>
+  <ul class="usa-list">
+    <li>Email: <a href="mailto:hello@govtok.us">hello@govtok.us</a></li>
+    <li>GitHub issues: <a href="{{ CFG.GITHUB_REPO }}" target="_blank" rel="noopener">open an issue</a></li>
+  </ul>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script type="module" src="/assets/js/contact.js"></script>
+{% endblock %}

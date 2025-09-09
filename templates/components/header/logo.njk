@@ -1,0 +1,9 @@
+{% macro render_logo(logo) %}
+<div class="usa-logo" id="logo">
+  <a href="{{ logo.url | default('/') }}" title="{{ logo.title | default('GovTok') }}">
+    <img src="{{ logo.img_src | default('/assets/img/header.svg') }}"
+         alt="{{ logo.img_alt | default('GovTok logo') }}">
+    <span class="usa-sr-only">{{ logo.sr_text | default('GovTok') }}</span>
+  </a>
+</div>
+{% endmacro %}

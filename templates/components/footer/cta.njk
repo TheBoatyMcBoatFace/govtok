@@ -1,0 +1,50 @@
+{% macro render_footer_cta(cta) %}
+<section class="site-footer__cta bg-base-lighter">
+  <div class="grid-container">
+    <div class="grid-row grid-gap">
+      <div class="tablet:grid-col-12">
+        <h2 class="site-cta__title">{{ cta.title }}</h2>
+        <p class="site-cta__disclaimer">{{ cta.disclaimer | safe }}</p>
+
+        <form id="footer-subscribe" method="post" class="usa-form site-cta__form" novalidate>
+          <div class="site-cta__row">
+            <div class="site-cta__field">
+              <label class="usa-label usa-label--sm" for="footer-email">
+                {{ cta.form.email_label }} <span class="text-secondary">(required)</span>
+              </label>
+              <input id="footer-email"
+                     class="usa-input usa-input--sm"
+                     name="email"
+                     type="email"
+                     placeholder="{{ cta.form.email_placeholder }}"
+                     required>
+            </div>
+
+            <div class="site-cta__field site-cta__field--zip">
+              <label class="usa-label usa-label--sm" for="footer-zip">{{ cta.form.zip_label }}</label>
+              <input id="footer-zip"
+                     class="usa-input usa-input--sm"
+                     name="zip"
+                     inputmode="numeric"
+                     pattern="[0-9]*"
+                     minlength="5"
+                     maxlength="10"
+                     placeholder="{{ cta.form.zip_placeholder }}">
+            </div>
+
+            <div class="site-cta__actions">
+              <button type="submit" class="usa-button usa-button--small wider-btn">
+                {{ cta.form.button }}
+              </button>
+            </div>
+          </div>
+          <p id="footer-subscribe-msg" class="site-cta__msg text-secondary" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  {# 🔧 Turnstile placeholder only — no inline scripts, no data-sitekey here #}
+  <div id="footer-turnstile"></div>
+</section>
+{% endmacro %}

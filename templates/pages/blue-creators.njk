@@ -1,0 +1,173 @@
+{% set page_url = "/blue-creators" %}
+{% extends "layout/base.njk" %}
+{% from "macros/creator_card.njk" import creator_card %}
+
+{% block title %}Blue Creators — Curated TikTok voices{% endblock %}
+{% block meta_description %}A curated directory of pro-democracy, pro-environment TikTok creators. Browse, search, and discover featured profiles.{% endblock %}
+
+{% block extra_styles %}
+  <link rel="stylesheet" href="/assets/css/creators.css">
+{% endblock %}
+
+{% block content %}
+<section class="page-header">
+  <div class="grid-container">
+    <h1>Blue Creators</h1>
+    <p class="text-muted">Curated TikTok voices worth following. Featured profiles are interactive embeds; the full directory is below.</p>
+  </div>
+</section>
+
+<section class="grid-container">
+  <div class="usa-alert usa-alert--info margin-top-2" role="region" aria-labelledby="help-needed-title">
+    <div class="usa-alert__body">
+      <h3 id="help-needed-title" class="usa-alert__heading">We could use your help</h3>
+      <p class="usa-alert__text">
+        This page is a work in progress. If you can help improve the functionality
+        or want to assist adding Blue Creators, please
+        <a href="/contact/">contact us</a>.
+      <br><br>
+        Everyone else, feel free to follow me and the other creators here -- Bentley
+      </p>
+    </div>
+  </div>
+</section>
+
+
+{% set creators = (DATA.creators and DATA.creators.creators) or [] %}
+{% set cats = (DATA.creator_categories and DATA.creator_categories.categories) or [] %}
+
+{% if DATA.creators and DATA.creators.warnings and (DATA.creators.warnings | length) %}
+<section class="grid-container" role="status" aria-live="polite">
+  <div class="usa-alert usa-alert--info margin-top-2">
+    <div class="usa-alert__body">
+      <h3 class="usa-alert__heading">Build warnings</h3>
+      <ul class="usa-list">
+        {% for w in DATA.creators.warnings %}
+        <li>{{ w }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{# ---------- Featured embeds ---------- #}
+{% set featured = (creators | selectattr("featured") | list) | slice(0, 6) %}
+{% if featured | length %}
+<section class="grid-container margin-top-2">
+  <h2 id="featured">Featured</h2>
+  <div class="grid-row grid-gap">
+    {% for c in featured %}
+      <div class="grid-col-12 tablet:grid-col-6 desktop:grid-col-4">
+        {% if c._embed_html %}
+          <div class="creator-embed" aria-label="TikTok profile embed: @{{ c.handle | e }}">
+            {{ c._embed_html | safe }}
+          </div>
+        {% else %}
+          <div class="creator-embed tt-embed" data-handle="{{ c.handle | e }}" aria-label="TikTok profile embed placeholder: @{{ c.handle | e }}">
+            <div class="text-muted">Loading @{{ c.handle }}…</div>
+            <noscript><a href="https://www.tiktok.com/@{{ c.handle | e }}">Open @{{ c.handle }}</a></noscript>
+          </div>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+  {% if featured | selectattr("_embed_html") | list | length %}
+    <script async src="https://www.tiktok.com/embed.js"></script>
+  {% endif %}
+</section>
+{% endif %}
+
+{# ---------- Filters ---------- #}
+<section class="grid-container margin-top-4">
+  <div class="filters" id="creator-filters">
+    <label class="usa-label" for="creator-search">Search creators</label>
+    <input class="usa-input" id="creator-search" name="q" type="search" placeholder="Name, handle, bio…">
+    {% if DATA.creator_tags and DATA.creator_tags.tags %}
+      <div class="tag-chips-wrap" role="region" aria-label="Filter by tag">
+      <div class="tag-chips" role="group" aria-label="Filter by tag">
+
+        {% for t in DATA.creator_tags.tags %}
+          <button class="usa-button usa-button--unstyled chip" data-tag="{{ (t.slug or t.id) | e }}" type="button">{{ t.name or t.slug }}</button>
+        {% endfor %}
+      </div></div>
+    {% endif %}
+  </div>
+</section>
+
+{# ---------- Category quick nav ---------- #}
+{% if cats | length %}
+<div class="grid-container margin-top-2">
+  <label class="usa-sr-only" for="cat-jump">Jump to category</label>
+  <select id="cat-jump" class="cat-jump">
+    <option value="">Jump to...</option>
+    {% for cat in cats %}
+      <option value="#cat-{{ cat.id | e }}">{{ cat.name or cat.id }}</option>
+    {% endfor %}
+  </select>
+</div>
+
+<nav class="grid-container margin-top-2" aria-label="Creator categories">
+  <ul class="usa-list usa-list--inline no-bullets inline-list">
+    {% for cat in cats %}
+      <li><a href="#cat-{{ cat.id | e }}">{{ cat.name or cat.id }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
+{% endif %}
+
+{# ---------- Directory by category (carousels on mobile) ---------- #}
+<section class="grid-container margin-top-2" id="creator-directory" data-js-scope>
+  {% for cat in cats %}
+    {% set list = (DATA.creators.byCategory and DATA.creators.byCategory[cat.id]) or [] %}
+    <div class="category-block margin-top-5" id="cat-{{ cat.id | e }}" data-carousel>
+      <div class="cat-header">
+        <h2 class="cat-title">{{ cat.name or cat.id }}</h2>
+
+        {# carousel controls (visible on mobile when overflow) #}
+        <div class="cat-controls" aria-hidden="true">
+          <button class="carousel-btn prev" type="button" title="Scroll left" aria-label="Scroll left">‹</button>
+          <button class="carousel-btn next" type="button" title="Scroll right" aria-label="Scroll right">›</button>
+        </div>
+      </div>
+
+      {% if (list | length) == 0 %}
+        <p class="text-muted">Nothing here yet.</p>
+      {% else %}
+        <div class="cards-viewport" tabindex="0" aria-label="{{ cat.name or cat.id }} creators">
+          <div class="cards-track">
+            {% for c in list %}
+              <article class="card-item creator-card-wrapper"
+                       data-handle="{{ c.handle | e }}"
+                       data-name="{{ (c.display_name or c.handle) | e }}"
+                       data-tags="{{ (c.tags or []) | join(' ') | e }}">
+                {{ creator_card(c) }}
+              </article>
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
+    </div>
+  {% endfor %}
+</section>
+
+
+
+{# Only show build warnings in dev #}
+{% if CFG.ENV == "dev" and DATA.creators and DATA.creators.warnings and (DATA.creators.warnings | length) %}
+<section class="grid-container" role="status" aria-live="polite">
+  <div class="usa-alert usa-alert--info margin-top-2">
+    <div class="usa-alert__body">
+      <h3 class="usa-alert__heading">Build warnings</h3>
+      <ul class="usa-list">
+        {% for w in DATA.creators.warnings %}
+        <li>{{ w }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<script type="module" src="/assets/js/blue-creators.js"></script>
+{% endblock %}

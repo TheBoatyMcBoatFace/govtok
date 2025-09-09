@@ -1,0 +1,33 @@
+{% macro render_footer_links(links, support) %}
+<section class="site-footer__links bg-primary-darker text-white">
+  <div class="grid-container padding-y-4">
+    <div class="grid-row grid-gap-lg">
+      {% for group in links %}
+      <nav class="tablet:grid-col-3" aria-label="{{ group.aria }}">
+        <h3 class="font-sans-lg margin-bottom-1">{{ group.section }}</h3>
+        <ul class="usa-list usa-list--unstyled">
+          {% for item in group.items %}
+          <li>
+            <a class="text-white"
+               href="{{ item.url }}"
+               {% if item.external %}target="_blank" rel="noopener"{% endif %}>
+              {{ item.text }}
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </nav>
+      {% endfor %}
+    </div>
+
+    <hr class="border-base-lighter margin-y-3">
+
+    <p class="font-sans-sm">
+      {{ support.text }}
+      {% for link in support.links %}
+        <a class="text-white text-underline" href="{{ link.url }}" target="_blank">{{ link.text }}</a>{% if not loop.last %} ·{% endif %}
+      {% endfor %}
+    </p>
+  </div>
+</section>
+{% endmacro %}

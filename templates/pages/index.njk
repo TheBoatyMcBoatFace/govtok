@@ -1,0 +1,195 @@
+{# pages/index.njk #}
+{% set page = {
+  url: "/",
+  title: "GovTok — Roadless Comment Generator",
+  description: "Save Our Forests. Stop Trump.",
+  image: CFG.SITE_URL + CFG.DEFAULT_OG_IMAGE,
+  image_alt: "GovTok: generate and submit a unique Roadless Rule comment in under a minute."
+} %}
+
+{% extends "layout/base.njk" %}
+
+{% block extra_styles %}
+<link rel="stylesheet" href="/assets/css/home.css">
+{% endblock %}
+
+{% block pre_content %}
+  <link rel="stylesheet" href="/assets/css/home.css">
+  {% include "components/deadline_banner.njk" %}
+{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero__overlay"></div>
+  <div class="grid-container hero__content">
+    <h1>Keep Trump Out of Our Forests</h1>
+    <p>
+      Trump wants roads cut through 59 million acres of wild forest.<br>
+      A forest destroyed is gone for good.
+    </p>
+    <a href="#generator" class="usa-button" data-analytics="cta_hero_start">
+      Write my comment
+    </a>
+    <p class="hero__subtext">
+      No logins. No donations. No subscriptions.
+    </p>
+  </div>
+</section>
+
+<section class="usa-prose">
+  <div class="grid-container margin-top-3">
+    <h2 class="margin-y-0">Why this matters</h2>
+    <ul class="why-matters" role="list">
+      <li>
+        <span aria-hidden="true">🌲</span>
+        <strong>Wild forests:</strong> more roads = more logging.
+      </li>
+      <li>
+        <span aria-hidden="true">💧</span>
+        <strong>Clean water:</strong> roads clog streams, kill fish.
+      </li>
+      <li>
+        <span aria-hidden="true">💸</span>
+        <strong>Taxpayers:</strong> 370k miles already in backlog—you pay more.
+      </li>
+    </ul>
+    <p class="margin-y-0">
+      Need receipts? Read the <a href="/roadless">60-second Roadless explainer</a>.
+      <span class="margin-left-1"><a href="#generator" class="usa-link usa-link--alt">Skip to generator ↓</a></span>
+    </p>
+  </div>
+</section>
+
+<section class="home-helper">
+  <div class="grid-container">
+    <div class="usa-summary-box margin-top-3" role="region" aria-labelledby="how-fast-heading">
+      <div class="usa-summary-box__body">
+        <h3 class="usa-summary-box__heading margin-top-0" id="how-fast-heading">How this works</h3>
+        <p class="margin-top-0">
+          This isn’t a petition. It builds a unique, docket-ready comment in under a minute. You paste it on the official site. Done.
+        </p>
+        <ol class="usa-list">
+          <li><strong>Pick</strong> a role, tone, and concern.</li>
+          <li><strong>Add</strong> one personal sentence (that’s what makes it count).</li>
+          <li><strong>Copy → paste</strong> on the official form → <strong>submit</strong>.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="grid-container margin-top-3">
+  <div class="grid-row grid-gap">
+    <div class="tablet:grid-col-7">
+      <h2 id="generator" class="margin-bottom-1">Generate &amp; submit your comment</h2>
+      <p class="text-secondary">Select a few options and GovTok will generate the BEST comment</p>
+
+      <form id="generator-form" class="usa-form stack">
+        <label class="usa-label" for="role">Role</label>
+        <select id="role" class="usa-select" required>
+          <option value="">Select a role...</option>
+          <!-- JS populates -->
+        </select>
+
+        <label class="usa-label" for="tone">Tone</label>
+        <select id="tone" class="usa-select" required>
+          <option value="">Select a tone...</option>
+          <!-- JS populates -->
+        </select>
+
+        <label class="usa-label" for="issue">Top concern</label>
+        <select id="issue" class="usa-select" required>
+          <option value="">Select a top concern...</option>
+          <!-- JS populates -->
+        </select>
+
+        <!-- Location (optional) -->
+        <label class="usa-label" for="location">Location (optional)</label>
+        <select id="location" class="usa-select">
+          <option>No location</option>
+        </select>
+        <p class="text-secondary">Pick a region or a state. If you choose a state, we’ll also infer its broader region.</p>
+
+        <label class="usa-label" for="user_line">Complete this sentence</label>
+        <textarea id="user_line" class="usa-textarea" rows="3" placeholder="In my own experience..." aria-describedby="user_line_hint"></textarea>
+        <span id="user_line_hint" class="text-secondary text-italic">A short personal note helps ensure your comment is unique.</span>
+
+        <div class="margin-top-2">
+          <button id="generate" class="usa-button" type="submit" aria-controls="output" data-analytics="cta_generate">Generate comment</button><p></p>
+        </div>
+      </form>
+
+      <!-- Output block -->
+      <section id="output" class="usa-alert usa-alert--info display-none margin-top-3" aria-live="polite">
+        <div class="usa-alert__body">
+          <h3 class="usa-alert__heading">Your draft comment</h3>
+          <label class="usa-label" for="commentText">Editable draft</label>
+          <textarea id="commentText" class="usa-textarea" rows="8"></textarea>
+          <div class="margin-top-2">
+            <button id="copy" class="usa-button" type="button" data-analytics="cta_copy">Copy to clipboard</button>
+          </div>
+          <p class="text-secondary margin-top-1">
+            Reminder: Your submission may be public. Avoid sharing sensitive personal information.
+            Use <strong>Anonymous</strong> on the official form if you prefer.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <div class="tablet:grid-col-5">
+      <aside class="usa-alert usa-alert--success" role="complementary" aria-labelledby="submitted-heading">
+        <div class="usa-alert__body">
+          <h3 class="usa-alert__heading" id="submitted-heading">Already submitted?</h3>
+          <p class="usa-alert__text">Post it. Tag friends. Let’s flood the record.</p>
+          <a class="usa-button" href="/share" data-analytics="cta_share_image">Get a share image</a>
+          <div id="stats" class="margin-top-2 text-base"></div>
+        </div>
+      </aside>
+
+      <div class="usa-summary-box margin-top-3" role="region" aria-labelledby="what-next-heading">
+        <div class="usa-summary-box__body">
+          <h3 class="usa-summary-box__heading" id="what-next-heading">What happens next</h3>
+          <ul class="usa-list">
+            <li>Copy & submit your comment.</li>
+            <li>Save your <em>Comment Tracking Number</em> from the confirmation screen.</li>
+            <li>Comments appear publicly after agency processing (days–weeks).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Native Copy Dialog -->
+<dialog id="copyDialog" aria-labelledby="copyDialogTitle" aria-describedby="copyDialogDesc">
+  <h2 id="copyDialogTitle" class="usa-modal__heading">Copied. Next steps:</h2>
+  <div id="copyDialogDesc" class="usa-prose">
+    <ol>
+      <li>Click <strong>Submit your comment</strong> to open the official government page in a new tab.</li>
+      <li>Paste your comment into the box. Choosing <strong>Anonymous</strong> is totally fine.</li>
+      <li>Submit there. Then come back here to grab a social share image.</li>
+    </ol>
+  </div>
+
+  <form method="dialog" style="margin-top:.75rem; display:flex; flex-wrap:wrap; gap:.5rem; justify-content:flex-end">
+    <!-- Opens the official form in a new tab -->
+    <button id="copyDialogSubmit" class="usa-button" type="button" data-analytics="dialog_open_form">
+      Submit your comment
+    </button>
+
+    <!-- Quick link to share image page -->
+    <a class="usa-button usa-button--secondary" href="/share" data-analytics="dialog_share_image">
+      Get a share image
+    </a>
+
+    <!-- Closes dialog -->
+    <button class="usa-button usa-button--outline" value="close">
+      Close
+    </button>
+  </form>
+</dialog>
+{% endblock %}
+
+{% block extra_scripts %}
+<script type="module" src="/assets/js/generator.js"></script>
+{% endblock %}

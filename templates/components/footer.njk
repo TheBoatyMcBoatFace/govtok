@@ -1,0 +1,10 @@
+{# components/footer.njk #}
+{% from "components/footer/cta.njk"       import render_footer_cta %}
+{% from "components/footer/links.njk"     import render_footer_links %}
+{% from "components/footer/fineprint.njk" import render_footer_fineprint %}
+
+<footer class="usa-footer site-footer">
+  {% if DATA.footer.cta %}{{ render_footer_cta(DATA.footer.cta) }}{% endif %}
+  {% if DATA.footer.links %}{{ render_footer_links(DATA.footer.links, DATA.footer.support) }}{% endif %}
+  {% if DATA.footer.fineprint %}{{ render_footer_fineprint(DATA.footer.fineprint, CFG.YEAR) }}{% endif %}
+</footer>

@@ -1,0 +1,88 @@
+{% set page = {
+  url: "/about",
+  title: "About",
+  description: "What GovTok is, how it works, and why it exists. Independent, open-source public-comment helper.",
+  image: CFG.SITE_URL + CFG.DEFAULT_OG_IMAGE,
+  image_alt: "GovTok — comment in 60 seconds. Roadless Rule action."
+} %}
+{% extends "layout/base.njk" %}
+
+{% block content %}
+  <header class="stack-16">
+    <h1>About GovTok</h1>
+    <p class="text-secondary measure-6">
+      GovTok is an independent, open-source tool that helps people submit unique public comments to the official record.
+      It isn’t a campaign, PAC, or dark-money project — just a civic hack built by one engineer who really hates Trump
+      and wanted to make participation faster, funnier, and harder to ignore.
+    </p>
+  </header>
+
+  <section class="usa-section" aria-labelledby="what-title">
+    <h2 id="what-title">What it does</h2>
+    <ul class="usa-list">
+      <li><strong>Generates content:</strong> 95M+ possible scripts, captions, and hashtags.</li>
+      <li><strong>Routes to the record:</strong> everything ends up in the official Regulations.gov docket.</li>
+      <li><strong>Protects variety:</strong> no mass copy-paste spam, no cloned talking points.</li>
+    </ul>
+  </section>
+
+  <section class="usa-section" aria-labelledby="how-title">
+    <h2 id="how-title">How it works</h2>
+    <ol class="usa-list">
+      <li>Pick a role, tone, and issue angle.</li>
+      <li>Add a personal line (what makes it yours).</li>
+      <li>Copy → paste → submit via GovTok or directly on Regulations.gov.</li>
+    </ol>
+    <p class="usa-hint">Anonymous submission is supported on the official site.</p>
+  </section>
+
+  <section class="usa-section" aria-labelledby="why-title">
+    <h2 id="why-title">Why it exists</h2>
+    <p class="measure-6">
+      Roadless protections matter. More roads mean higher fire risk, polluted headwaters, expensive maintenance,
+      and fragmented wildlife habitat. Intact forests keep water clean, support resilient ecosystems, and save taxpayers money.
+      GovTok makes it easy for anyone to weigh in without spending an hour drafting from scratch.
+    </p>
+  </section>
+
+  <section class="usa-section" aria-labelledby="open-title">
+    <h2 id="open-title">Open source</h2>
+    <p>
+      GovTok is fully open source. Anyone can audit the code, suggest fixes, or contribute features.
+      Transparency is the point — you don’t have to take our word for it.
+    </p>
+    <ul class="usa-list">
+      <li>
+        <a href="https://github.com/theboatymcboatface/govtok" target="_blank" rel="noopener noreferrer">
+          GitHub repository <span class="usa-sr-only">(opens in a new tab)</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="usa-section" aria-labelledby="faq-title">
+    <h2 id="faq-title">FAQ</h2>
+    <dl class="inf-faq">
+      <div>
+        <dt>Are comments public?</dt>
+        <dd>Yes. Once processed by the agency, they appear in the public docket. Don’t include personal info you don’t want public.</dd>
+      </div>
+      <div>
+        <dt>Is this a petition?</dt>
+        <dd>No. Each submission is an individual comment on the official portal. GovTok just speeds up drafting.</dd>
+      </div>
+      <div>
+        <dt>Who’s behind this?</dt>
+        <dd>
+          One person. No PAC, no campaign, no funding stream. Just someone who wanted to use code for civic trolling and
+          to make public comment easier. Questions? DM
+          <a href="https://www.tiktok.com/@bentleyhensel"><strong>@BentleyHensel</strong></a> or use the <a href="/contact">contact page</a>.
+        </dd>
+      </div>
+      <div>
+        <dt>Do I have to use GovTok?</dt>
+        <dd>No. GovTok is optional. Link directly to Regulations.gov if you prefer. The only thing that matters is more people commenting.</dd>
+      </div>
+    </dl>
+  </section>
+{% endblock %}

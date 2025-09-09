@@ -1,0 +1,17 @@
+{% macro render_footer_fineprint(fineprint, year) %}
+<section class="site-footer__fineprint bg-base-darkest text-white">
+  <div class="grid-container padding-y-2">
+    <div class="grid-row grid-gap">
+      <div class="tablet:grid-col-8">
+        <p class="margin-y-0">{{ fineprint.text | safe }}</p>
+      </div>
+      <div class="tablet:grid-col-4 text-right">
+        {% for link in fineprint.links %}
+        <a class="text-white" href="{{ link.url }}">{{ link.text }}</a>
+        {% if not loop.last %}<span class="margin-x-1">|</span>{% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endmacro %}

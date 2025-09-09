@@ -1,0 +1,95 @@
+{% macro creator_card(c, tags_all) %}
+  {# Helpers: TikTok deep link + web fallback #}
+  {% set handle = c.handle %}
+  {% set tiktok_deeplink = "tiktok://user?uniqueId=" + handle %}
+  {% set tiktok_web = "https://www.tiktok.com/@" + handle %}
+
+  <article class="usa-card margin-bottom-2">
+    <div class="usa-card__container">
+      <header class="usa-card__header">
+        <h3 class="usa-card__heading">
+          <a href="{{ tiktok_deeplink }}" target="_self" rel="noopener" onclick="if(!window.navigator || /Safari|iPhone|Android/i.test(navigator.userAgent)===false){ this.href='{{ tiktok_web }}'; }">
+            {% if c.display_name %}{{ c.display_name }}{% else %}@{{ handle }}{% endif %}
+          </a>
+        </h3>
+        {% if c.organization %}
+          <span class="usa-tag">Organization</span>
+        {% endif %}
+        {% if c.status and c.status != "active" %}
+          <span class="usa-tag usa-tag--warning">{{ c.status }}</span>
+        {% endif %}
+      </header>
+
+      <div class="usa-card__media">
+        {% if c.profile_image %}
+          <img src="{{ c.profile_image }}"
+               alt="{{ c.profile_image_alt or (c.display_name ~ ' profile image') }}"
+               loading="lazy" decoding="async" width="640" height="640"
+               style="max-width:100%; height:auto;">
+        {% endif %}
+      </div>
+
+      <div class="usa-card__body">
+        {% if c.bio %}
+          <p class="margin-top-0">{{ c.bio }}</p>
+        {% endif %}
+
+        {% if c.tags and c.tags|length %}
+          <div class="margin-top-1">
+            {% for t in c.tags | slice(0, 8) %}
+              {# Find tag metadata for label #}
+              {% set meta = (tags_all | selectattr("slug","equalto",t) | first) %}
+              <span class="usa-tag margin-right-05 margin-bottom-05">
+                {{ meta and meta.label or t }}
+              </span>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+
+      <div class="usa-card__footer">
+        <ul class="usa-list usa-list--unstyled">
+          {# Primary: TikTok #}
+          <li>
+            <a class="usa-link" href="{{ tiktok_deeplink }}" onclick="if(!window.navigator || /Safari|iPhone|Android/i.test(navigator.userAgent)===false){ this.href='{{ tiktok_web }}'; }">
+              TikTok
+            </a>
+          </li>
+
+          {# Secondary platforms if present #}
+          {% if c.links %}
+            {% for link in c.links %}
+              {% if link.platform != "tiktok" %}
+                <li>
+                  <a class="usa-link" href="{{ link.url }}" target="_blank" rel="noopener">
+                    {{ link.platform | capitalize }}
+                  </a>
+                </li>
+              {% endif %}
+            {% endfor %}
+          {% endif %}
+
+          {# Related/backup accounts #}
+          {% if c.related_accounts and c.related_accounts|length %}
+            {% for ra in c.related_accounts %}
+              {% if ra.platform == "tiktok" and ra.handle %}
+                <li>
+                  <a class="usa-link" href="{{ 'https://www.tiktok.com/@' ~ ra.handle }}" target="_blank" rel="noopener">
+                    TikTok ({{ ra.note or 'backup' }})
+                  </a>
+                </li>
+              {% endif %}
+            {% endfor %}
+          {% endif %}
+        </ul>
+
+        {# Curator breadcrumbs (quietly help humans) #}
+        <p class="text-secondary font-sans-2xs margin-top-1">
+          {% if c.last_reviewed %}Last reviewed: <strong>{{ c.last_reviewed }}</strong>{% endif %}
+          {% if c.date_added %} · Added: <strong>{{ c.date_added }}</strong>{% endif %}
+          {% if c.review_status and c.review_status != 'approved' %} · Status: <strong>{{ c.review_status }}</strong>{% endif %}
+        </p>
+      </div>
+    </div>
+  </article>
+{% endmacro %}

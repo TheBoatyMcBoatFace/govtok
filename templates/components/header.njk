@@ -1,0 +1,24 @@
+{# Header pulls from DATA.nav.primary if present; falls back to hardcoded minimal menu #}
+{# components/header.njk #}
+{% from "components/header/logo.njk" import render_logo %}
+{% from "components/header/nav.njk"  import render_primary_nav %}
+
+<header class="usa-header usa-header--basic">
+  <div class="usa-nav-container">
+    <div class="usa-navbar">
+      {{ render_logo(DATA.nav.logo) }}
+      <button class="usa-menu-btn">
+        {{ DATA.nav.menu_button_label or "Menu" }}
+      </button>
+    </div>
+
+    <nav aria-label="Primary navigation" class="usa-nav">
+      <button class="usa-nav__close">
+        <img src="https://cdn.jsdelivr.net/npm/uswds/dist/img/usa-icons/close.svg"
+             alt="{{ DATA.nav.close_button_alt or 'Close' }}">
+      </button>
+      {{ render_primary_nav(DATA.nav.primary, page.url) }}
+    </nav>
+  </div>
+</header>
+

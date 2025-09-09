@@ -1,0 +1,17 @@
+{% set page = {
+  url: "/thanks",
+  title: "Thanks & Credits",
+  description: "Credits and acknowledgements for GovTok.",
+  image: CFG.SITE_URL + CFG.DEFAULT_OG_IMAGE,
+  image_alt: "GovTok — comment in 60 seconds. Roadless Rule action."
+} %}
+{% extends "layout/base.njk" %}
+
+{% block content %}
+  <h1>Thanks & Credits</h1>
+  <ul class="usa-list">
+    <li>Open source contributors</li>
+    <li>Researchers and advocates protecting public lands</li>
+    <li>Everyone leaving a public comment — you’re the point</li>
+  </ul>
+{% endblock %}

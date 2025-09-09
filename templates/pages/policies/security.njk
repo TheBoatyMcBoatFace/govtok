@@ -1,0 +1,85 @@
+{# templates/pages/policies/security.njk #}
+{% set page = {
+  url: "/policies/security",
+  title: "Security at GovTok",
+  description: "How we protect GovTok: encryption, access control, logging, incident response, and how to report vulnerabilities.",
+  image: CFG.SITE_URL + "/assets/img/govtok_social_1.png",
+  image_alt: "GovTok — comment in 60 seconds. Roadless Rule action."
+} %}
+{% extends "layout/base.njk" %}
+
+{% block content %}
+<h1>Security</h1>
+<p class="font-sans-2xs text-base">
+  <strong>Reviewed:</strong> September&nbsp;6,&nbsp;2025 •
+  <strong>Focus:</strong> Protect user content, keep services available, minimize data
+</p>
+
+<p>
+We keep data collection minimal and protect what we do handle. No system is perfect, but we use industry-standard controls,
+monitor continuously, and respond quickly if something goes wrong.
+</p>
+
+<h2>Core practices</h2>
+<ul class="usa-list">
+  <li><strong>Encryption</strong>: TLS for data in transit; secrets and keys stored encrypted; HSTS enabled.</li>
+  <li><strong>Access control</strong>: least-privilege roles, MFA for admin access, audited admin actions.</li>
+  <li><strong>Hardened hosting</strong>: WAF/DDoS protections, rate-limiting, and automated abuse detection.</li>
+  <li><strong>Change management</strong>: all changes via code review and CI/CD; tracked releases and rollbacks.</li>
+  <li><strong>Dependencies</strong>: pinned versions, automated vulnerability alerts, and regular updates.</li>
+  <li><strong>Backups</strong>: periodic backups for critical config; restore tests before major releases.</li>
+  <li><strong>Logging</strong>: security/event logs with retention limits; no sensitive payloads in logs.</li>
+  <li><strong>Minimal data</strong>: we store as little as possible, for as short a time as possible.</li>
+</ul>
+
+<h2>Third-party services</h2>
+<p>
+We use reputable providers under contract to deliver hosting, security, email, and analytics. They may only process data
+to provide services to GovTok.
+</p>
+<ul class="usa-list">
+  <li>Hosting/CDN/edge security (e.g., WAF, DDoS)</li>
+  <li>Email delivery &amp; support</li>
+  <li>Analytics: Google Analytics (GA4) in a basic configuration (no ads/remarketing)</li>
+</ul>
+
+<h2>Incident response</h2>
+<ul class="usa-list">
+  <li>Detect and triage events via alerts and logs.</li>
+  <li>Contain, eradicate, and recover using documented runbooks.</li>
+  <li>Notify affected users as required by law and good practice.</li>
+  <li>Post-incident review and hardening to prevent repeats.</li>
+</ul>
+
+<h2>Vulnerability disclosure</h2>
+<p>
+If you believe you’ve found a security issue, please report it responsibly. Don’t access data that isn’t yours, don’t disrupt services,
+and give us reasonable time to fix it. See our <a href="/.well-known/security.txt">security.txt</a> for contacts (and PGP if available).
+</p>
+<ul class="usa-list">
+  <li>Email: <a href="mailto:security@govtok.us">security@govtok.us</a></li>
+  <li>Web: <a href="/contact">/contact</a></li>
+</ul>
+<p class="font-sans-2xs text-base">
+  We don’t offer a bug bounty at this time. Thanks in advance for responsible disclosure.
+</p>
+
+<h2>Data retention</h2>
+<ul class="usa-list">
+  <li>Ephemeral security logs kept briefly for threat detection, then minimized/aggregated.</li>
+  <li>Saved drafts (if you opt in) are retained until you delete them or after reasonable inactivity, then purged.</li>
+  <li>Legal holds only when required, as narrowly as possible.</li>
+</ul>
+
+<h2>Privacy &amp; analytics</h2>
+<p>
+See our <a href="/privacy">Privacy Policy</a> for details about Google Analytics and your opt-out options.
+We do not use analytics for advertising or remarketing.
+</p>
+
+<h2>Contact</h2>
+<p>
+Security questions or requests? Email <a href="mailto:security@govtok.us">security@govtok.us</a>.
+For general questions, use our <a href="/contact">contact page</a>.
+</p>
+{% endblock %}

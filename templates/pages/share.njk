@@ -1,0 +1,114 @@
+{% set page_url = "/share" %}
+{% extends "layout/base.njk" %}
+{% from "components/share_cards.njk" import share_cards %}
+
+{% block title %}Share to TikTok{% endblock %}
+{% block meta_description %}Copy your script, caption, and receipts — then post.{% endblock %}
+{% block og_title %}Make it pop. Make it yours. Make it TikTok.{% endblock %}
+{% block og_description %}Copy → post → tag a friend. Share cards included.{% endblock %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="/assets/css/share.css">
+{% endblock %}
+
+{% block content %}
+<!-- HERO -->
+<section class="usa-section">
+  <div class="grid-container">
+    <div class="share-hero">
+      <img class="share-hero__img" src="assets/img/share_page.png" alt="Alpine valley landscape">
+      <div class="share-hero__overlay"></div>
+      <div class="share-hero__content">
+        <h1 class="hero-title">Creator Kit</h1>
+        <p class="usa-intro hero-sub">
+          Copy → paste → post. That’s literally it.
+        </p>
+        <div class="btn-row margin-top-2">
+          <div class="btn-row margin-top-2">
+            <a class="usa-button btn-strong"
+               id="openTikTokBtn"
+               href="https://www.tiktok.com/upload?lang=en"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Open TikTok upload (opens in a new tab)">
+              Open TikTok
+            </a>
+
+            <a class="usa-button btn-ghost"
+               href="/influencers"
+               aria-label="Tips and resources for creators">
+              Influencer & Creator Info
+            </a>
+
+            <a class="hero-text-link"
+               href="/blue-creators"
+               aria-label="See examples from Blue creators">
+              Follow Blue Creators →
+            </a>
+          </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SCRIPT -->
+<section class="usa-section">
+  <div class="grid-container">
+    <div class="neon-card padding-2">
+      <div class="grid-row grid-gap">
+        <div class="grid-col-12">
+          <h2 class="margin-top-0">Script</h2>
+          <div class="subtle-hint">Paste into your TikTok description or read it as VO.</div>  {# NEW #}
+        </div>
+        <div class="grid-col-12">
+          <pre id="scriptBox" class="code-box font-mono text-pre-wrap">Loading…</pre>        {# NEW class #}
+        </div>
+        <div class="grid-col-12 copy-actions margin-top-2">
+          <button class="usa-button btn-strong" data-copy-target="#scriptBox">Copy script</button>
+          <a class="usa-button usa-button--outline btn-strong-outline" id="openTikTokBtn2" href="https://www.tiktok.com/upload?lang=en" target="_blank" rel="noopener">Open TikTok</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAPTION -->
+<section class="usa-section">
+  <div class="grid-container">
+    <div class="neon-card padding-2">
+      <h2 class="margin-top-0">Caption</h2>
+      <p class="text-secondary margin-top-0">Short, sticky, and searchable. Hashtags included.</p>
+      <pre id="captionBox" class="code-box font-mono text-pre-wrap">Loading...</pre>
+      <div class="margin-top-2">
+        <button class="usa-button btn-strong" data-copy-target="#captionBox">Copy caption</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHARE CARDS -->
+<section class="usa-section">
+  {{ share_cards("share", true, "/assets/img/shares/vertical/manifest.json") }}
+
+</section>
+
+<!-- FOOT LINKS -->
+<section class="usa-section">
+  <div class="grid-container">
+    <h2 class="margin-top-0">Need more?</h2>
+    <ul class="usa-list">
+      <li><a class="mini-link mini-emoji" data-emoji="✨" href="/influencers">Influencer &amp; creator resources</a></li>
+      <li><a class="mini-link mini-emoji" data-emoji="🎵" href="/blue-creators">Follow Blue creators on TikTok</a></li>
+      <li><a class="mini-link mini-emoji" data-emoji="📰" href="/contact">Collaborations &amp; press</a></li>
+    </ul>
+  </div>
+</section>
+
+{% endblock %}
+
+{% block extra_scripts %}
+  <script type="module" src="/assets/js/share.js"></script>
+  <script type="module" src="/assets/js/share-gallery-init.js"></script>
+{% endblock %}
+

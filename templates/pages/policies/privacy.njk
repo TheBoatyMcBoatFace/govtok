@@ -1,0 +1,149 @@
+{% set page = {
+  url: "/policies/privacy",
+  title: "Privacy at GovTok",
+  description: "Plain-English privacy policy for GovTok: what we collect, how we use it, your choices, and how to contact us.",
+  image: CFG.SITE_URL + "/assets/img/govtok_social_1.png",
+  image_alt: "GovTok — comment in 60 seconds. Roadless Rule action."
+} %}
+{% extends "layout/base.njk" %}
+
+{% block content %}
+<h1>Privacy Policy</h1>
+<p class="font-sans-2xs text-base">
+  <strong>Reviewed:</strong> September&nbsp;6,&nbsp;2025 •
+  <strong>Scope:</strong> govtok.us and subpages •
+  <strong>Status:</strong> Plain-language summary; not legal advice
+</p>
+
+<p>
+We build GovTok so people can generate thoughtful comments and submit them on a separate government website.
+We collect as little data as possible to make that work, tell you what we do with it, and give you control.
+If anything here isn’t clear, ask us—we’d rather explain it than pretend it’s some secret industry spell.
+</p>
+
+<h2>What we collect</h2>
+<ul class="usa-list">
+  <li><strong>Information you provide</strong> — email, name (if you choose), ZIP/postal code (optional), and the text you draft using our tools.</li>
+  <li><strong>Technical data</strong> — IP address, device/browser info, pages viewed, and basic diagnostics (error logs, performance metrics).
+    This helps us keep the site running (and not in “Bad Blood” mode).</li>
+  <li><strong>Analytics</strong> — We use Google Analytics (GA4) to understand site traffic and improve features. GA4 sets cookies to collect pseudonymous info (page views, device/browser, approximate geography). We do not use GA for advertising or remarketing.</li>
+</ul>
+
+<h2>What we don’t collect</h2>
+<ul class="usa-list">
+  <li>No sensitive categories unless you put them in your comment (please don’t include private health/financial info).</li>
+  <li>No government IDs, social security numbers, or payment data (we don’t take payments here).</li>
+  <li>No sale of personal information. Ever.</li>
+</ul>
+
+<h2>How we use your information</h2>
+<ul class="usa-list">
+  <li><strong>Provide the service</strong> — generate drafts, save your in-progress work (if you opt in), and route you to the right place to submit.</li>
+  <li><strong>Improve the site</strong> — understand feature usage and fix bugs (we prefer fewer bugs than a rally speech has tangents).</li>
+  <li><strong>Communicate</strong> — if you ask us to (support replies, opt-in updates). You can unsubscribe anytime.</li>
+  <li><strong>Safety &amp; compliance</strong> — detect abuse, prevent fraud, and comply with law when required.</li>
+</ul>
+
+<h2>Analytics details</h2>
+<p>
+We run Google Analytics (GA4) in a basic configuration: no ads, no remarketing, shortest practical retention period.
+GA helps us know which features work and which ones fall flat. Data collected is pseudonymous and aggregated.
+</p>
+<p>
+If you’d rather not be measured at all, you can block GA in your browser or install Google’s official
+<a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">
+  opt-out browser add-on <span class="usa-sr-only">(opens in a new tab)</span></a>.
+</p>
+
+<h2>Legal bases (if you’re in the EU/UK)</h2>
+<ul class="usa-list">
+  <li><strong>Performance of a contract</strong> — to provide the site you requested.</li>
+  <li><strong>Legitimate interests</strong> — to secure and improve the site (balanced against your rights).</li>
+  <li><strong>Consent</strong> — for optional analytics or marketing email. You can withdraw consent anytime.</li>
+</ul>
+
+<h2>Sharing &amp; processors</h2>
+<p>
+We use trusted service providers (“processors”) to host the site, deliver email, defend against abuse, and measure performance.
+They can only process your data to provide those services to us, under contract. We don’t sell personal information or allow
+providers to use it for their own ads. Typical categories:
+</p>
+<ul class="usa-list">
+  <li>Hosting and content delivery</li>
+  <li>Security &amp; DDoS protection</li>
+  <li>Email delivery and support</li>
+  <li>Analytics: Google Analytics (GA4)</li>
+</ul>
+
+<h2>regulations.gov and other third parties</h2>
+<p>
+Drafts happen here; <strong>submission happens on</strong>
+<a href="https://www.regulations.gov" target="_blank" rel="noopener noreferrer">regulations.gov
+<span class="usa-sr-only">(opens in a new tab)</span></a>. Their terms and privacy rules apply there, not ours.
+We may also embed or link to platforms like YouTube or TikTok; their policies apply to those interactions.
+</p>
+
+<h2>Your choices</h2>
+<ul class="usa-list">
+  <li><strong>Access/Correct/Delete</strong> — email <a href="mailto:privacy@govtok.us">privacy@govtok.us</a> with your request.</li>
+  <li><strong>Opt out of emails</strong> — use the unsubscribe link or contact us.</li>
+  <li><strong>Analytics consent</strong> — manage on our <a href="/cookies">Cookie Settings</a> page; we respect your choice.</li>
+  <li><strong>Do Not Track</strong> — browsers vary; we prioritize your explicit cookie/consent settings.</li>
+  <li><strong>Analytics opt-out</strong> — block GA via your browser settings or Google’s opt-out add-on.</li>
+</ul>
+
+<h2>Data retention</h2>
+<ul class="usa-list">
+  <li><strong>Accountless use</strong> — ephemeral logs are kept briefly for security and troubleshooting, then minimized/aggregated.</li>
+  <li><strong>If you opt to save drafts</strong> — we retain until you delete them or for a reasonable inactivity period, then purge.</li>
+  <li><strong>Legal holds</strong> — if we’re required by law to retain specific records, we’ll do so narrowly and for as short a time as possible.</li>
+</ul>
+
+<h2>Security</h2>
+<p>
+We use industry-standard protections: TLS in transit, hardened hosting, least-privilege access, audit logging,
+and periodic reviews. No system is perfect, but we take security seriously (we save the chaos for Congress, not our infra).
+If we discover a breach affecting you, we’ll notify you as required by law.
+</p>
+
+<h2>Children’s privacy</h2>
+<p>
+GovTok is for people <strong>13 and older</strong>. We don’t knowingly collect data from children under 13.
+If you believe a child provided data, email <a href="mailto:privacy@govtok.us">privacy@govtok.us</a> and we’ll delete it.
+</p>
+
+<h2>State privacy disclosures (USA)</h2>
+<p>
+Depending on where you live, you may have extra rights — like access, correction, deletion, portability,
+or opting out of targeted advertising/sharing. GovTok doesn’t sell data, but if you want to exercise state-level rights,
+email <a href="mailto:privacy@govtok.us">privacy@govtok.us</a>.
+</p>
+<p>
+If your state gives you a right to appeal our decision and you’re unhappy with our response,
+reply with “Appeal” in the subject and we’ll review it. If that still fails, you may have the right
+to raise it with your state’s Attorney General.
+</p>
+
+<h2>International transfers</h2>
+<p>
+If you use GovTok outside the U.S., your data may be processed in the U.S. or where our service providers operate.
+We use appropriate safeguards (like standard contractual clauses) when required by law.
+</p>
+
+<h2>Changes to this policy</h2>
+<p>
+We’ll update this page when our practices change. Consider it like a surprise Taylor Swift album drop —
+worth checking back for. The “Reviewed” date at the top always shows the latest version.
+If we ever make significant changes, we’ll highlight them more prominently.
+</p>
+
+<h2>Contact us</h2>
+<ul class="usa-list">
+  <li>Email: <a href="mailto:privacy@govtok.us">privacy@govtok.us</a></li>
+  <li>Contact form: <a href="/contact">/contact</a></li>
+</ul>
+
+<p class="font-sans-2xs text-base">
+  <strong>Controller:</strong> GovTok • <strong>Jurisdiction:</strong> Commonwealth of Virginia • <strong>Venue:</strong> Arlington, VA
+</p>
+{% endblock %}

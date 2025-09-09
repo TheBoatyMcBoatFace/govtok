@@ -1,0 +1,59 @@
+{% set page = {
+  url: "/lawyer-shit",
+  title: "Lawyer Shit",
+  description: "Plain-English links to our Accessibility, Privacy, Security, Sustainability, and Terms pages — what each policy is and where to read it.",
+  image: CFG.SITE_URL + CFG.DEFAULT_OG_IMAGE,
+  image_alt: "GovTok — comment in 60 seconds. Roadless Rule action."
+} %}
+{% extends "layout/base.njk" %}
+
+{% block content %}
+  <h1>Stuff to shut up the lawyers</h1>
+  <p class="font-sans-2xs text-base">
+    <strong>Reviewed:</strong> September&nbsp;6,&nbsp;2025
+  </p>
+
+  <p>
+    Lawyers are... a lot. So here’s the no-nonsense hub for all the policy bits.
+    Each item has the one-liner of <em>what the policy is</em> plus a link to the full page.
+  </p>
+
+  <section class="usa-section">
+    <h2 id="a11y">Accessibility (a11y)</h2>
+    <p><strong>What the policy is:</strong> Build and run the site to be usable by people of all abilities, targeting WCAG&nbsp;2.2&nbsp;AA and Section&nbsp;508, with clear reporting + fixes.</p>
+    <p><a class="usa-link" href="/policies/a11y">Read the Accessibility statement →</a></p>
+  </section>
+
+  <section class="usa-section">
+    <h2 id="privacy">Privacy</h2>
+    <p><strong>What the policy is:</strong> Collect the minimum necessary, explain how it’s used, give you choices (opt-out, delete, etc.), and never sell your data.</p>
+    <p><a class="usa-link" href="policies/privacy">Read the Privacy Policy →</a></p>
+  </section>
+
+  <section class="usa-section">
+    <h2 id="security">Security</h2>
+    <p><strong>What the policy is:</strong> Encrypt in transit, least-privilege access, logging and monitoring, incident response, and responsible disclosure.</p>
+    <p><a class="usa-link" href="policies/security">Read the Security page →</a></p>
+  </section>
+
+  <section class="usa-section">
+    <h2 id="sustainability">Sustainability</h2>
+    <p><strong>What the policy is:</strong> Keep our footprint small by design, disclose upstream impacts, and publish <code>carbon.txt</code> with references.</p>
+    <p><a class="usa-link" href="policies/sustainability">Read the Sustainability policy →</a></p>
+  </section>
+
+  <section class="usa-section">
+    <h2 id="terms">Terms of Service</h2>
+    <p><strong>What the policy is:</strong> Plain-English rules for using the site (acceptable use, third-party links, liability, and how we handle disputes).</p>
+    <p><a class="usa-link" href="policies/terms">Read the Terms →</a></p>
+  </section>
+
+  <section class="usa-section">
+    <h2 id="contact">Have problems or questions?</h2>
+    <p>
+      Tell us what’s broken and we’ll fix it. Reach out via the
+      <a href="/contact">contact form</a> or email
+      <a href="mailto:LawyersAreTheWorst@govtok.us">LawyersAreTheWorst@govtok.us</a>.
+    </p>
+  </section>
+{% endblock %}

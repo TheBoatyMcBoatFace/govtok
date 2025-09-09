@@ -1,0 +1,63 @@
+{# templates/pages/policies/sustainability.njk #}
+{% set page = {
+  url: "/policies/sustainability",
+  title: "Sustainability at GovTok",
+  description: "Our sustainability policy: how GovTok keeps its carbon footprint low, discloses upstream impacts, and commits to transparency.",
+  image: CFG.SITE_URL + "/assets/img/govtok_social_1.png",
+  image_alt: "GovTok — comment in 60 seconds. Roadless Rule action."
+} %}
+{% extends "layout/base.njk" %}
+
+{% block content %}
+<h1>Sustainability Policy</h1>
+<p class="font-sans-2xs text-base">
+  <strong>Reviewed:</strong> September&nbsp;6,&nbsp;2025 •
+  <strong>Scope:</strong> govtok.us •
+  <strong>Reference:</strong> <a href="/carbon.txt">carbon.txt</a>
+</p>
+
+<p>
+GovTok is a small site with a big mission: helping people speak up in government processes.
+We keep our carbon footprint small by design, but we also believe in transparency about the upstream impacts of the services we use.
+</p>
+
+<h2>What we disclose</h2>
+<p>
+We publish a <a href="/carbon.txt">carbon.txt</a> file that points to sustainability disclosures for our site and the upstream services we rely on.
+This includes Cloudflare’s annual emissions inventory and our open-source sustainability references.
+</p>
+
+<h2>Our infrastructure choices</h2>
+<ul class="usa-list">
+  <li><strong>Hosting &amp; edge:</strong> We run on Cloudflare, which publishes its
+    <a href="https://cf-assets.www.cloudflare.com/slt3lc6tev37/2lg914L21Lyfpcya6weavX/1f239ca65b697e5b3b1ce89bb7141c41/Cloudflare_2024_Emissions_Inventory.pdf"
+       target="_blank" rel="noopener noreferrer">
+      emissions inventory <span class="usa-sr-only">(opens in a new tab)</span>
+    </a>
+    and commits to efficiency at scale.
+  </li>
+  <li><strong>Code &amp; collaboration:</strong> Our repositories live on GitHub. We follow their sustainability updates and factor them into our disclosures.</li>
+  <li><strong>Design:</strong> We keep pages lightweight, limit images/videos, and avoid unnecessary scripts to reduce transfer size and energy use.</li>
+</ul>
+
+<h2>Our commitments</h2>
+<ul class="usa-list">
+  <li>Keep our site’s carbon.txt up to date with disclosures and upstream references</li>
+  <li>Review our upstream providers’ climate reports annually</li>
+  <li>Build pages that are fast, efficient, and not overloaded with cruft</li>
+  <li>Balance transparency with realism: we can’t offset the entire U.S. government, but we can keep our own house in order</li>
+</ul>
+
+<h2>Future goals</h2>
+<ul class="usa-list">
+  <li>Measure estimated carbon intensity per page view and publish it</li>
+  <li>Explore open-source tooling for continuous emissions reporting</li>
+  <li>Invite feedback from the sustainability and civic tech communities</li>
+</ul>
+
+<h2>Get in touch</h2>
+<p>
+Have questions or ideas about how GovTok can reduce its footprint further?
+Email us at <a href="mailto:sustainability@govtok.us">sustainability@govtok.us</a> or use our <a href="/contact">contact form</a>.
+</p>
+{% endblock %}

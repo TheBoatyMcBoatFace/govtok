@@ -1,0 +1,82 @@
+{# templates/layout/base.njk }
+{# Site-wide shell: head, landmarks, analytics, and blocks. #}
+{% from "macros/seo_head.njk" import seo_head %}
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  {{ seo_head(page, CFG) }}
+
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="manifest" href="/assets/favicons/site.webmanifest">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/uswds/3.13.0/css/uswds.min.css" integrity="sha512-v1kwC+KwpXL/gsey/tTmtQq1+5u025DhN84XsS8t7Ie+pqpXUW+Li+7be5JUDeK/mpyWuEB2sYjAIpIyl4iN6g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/assets/css/base.css">
+  {% block extra_styles %}{% endblock %}
+  {% block extra_head %}{% endblock %}
+</head>
+
+  <body class="usa-prose">
+    {% include "components/skip-link.njk" %}
+    {% include "layout/banner.njk" %}
+    {% include "components/header.njk" %}
+
+    {% block pre_content %}{% endblock %}
+    <main id="main" class="grid-container margin-y-4" tabindex="-1">
+      {% block content %}{% endblock %}
+    </main>
+
+    {% include "components/footer.njk" %}
+
+  <!-- JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/uswds/3.13.0/js/uswds-init.min.js" integrity="sha512-bXbQXDDedg6Yq2zDO+94e2vhkI3yDQd3Qj3VyGMa958ZudBTkluWOBuB+QXTGxzuaGY3Yd88zZ7IbG5iccGNeA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/uswds/3.13.0/js/uswds.min.js" integrity="sha512-lo6QrkSQmTOoztik/ep25xFQMh4OXNPv8F2EdZ4HWWAEfkgjM1sBRxUo/61fAd5GXRBR0SIobaJm/I5X8SnSgA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NY9G3YJLFZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date()); gtag('config', 'G-NY9G3YJLFZ');
+  </script>
+
+ {# 🔑 Expose Turnstile sitekey to JS. Coerce to empty string if undefined. #}
+ <script>
+   window.__TS_SITEKEY = "{{ CF_TURNSTILE_SITE_KEY or '' }}".trim();
+   if (!window.__TS_SITEKEY) {
+     console.error("[turnstile] CF_TURNSTILE_SITE_KEY is empty on this page");
+     // Optional: show a visible banner in non-prod
+     if (!/govtok\.us$/.test(location.hostname)) {
+       const w = document.createElement('div');
+       w.style.cssText='position:fixed;z-index:99999;left:0;right:0;top:0;padding:.5rem;background:#b50909;color:#fff;text-align:center;font:600 14px system-ui';
+       w.textContent='Turnstile misconfigured: missing sitekey';
+       document.body.appendChild(w);
+     }
+   }
+ </script>
+
+    <script type="module" src="/assets/js/analytics.js"></script>
+    <script type="module" src="/assets/js/global.js"></script>
+
+    {# Footer subscribe: safe to include sitewide; it exits if the form isn't present #}
+    <script type="module" src="/assets/js/subscribe.js" defer></script>
+
+    {# Contact page JS can also be sitewide, or include only on that page; either way is fine #}
+    <script type="module" src="/assets/js/contact.js" defer></script>
+
+    <script>
+      window.SITE_URL      = "{{ SITE_URL }}";
+      window.COMMENT_URL   = "{{ COMMENT_URL }}";
+      window.DEADLINE      = "{{ DEADLINE }}";
+      window.PROJECT_START = "{{ PROJECT_START }}";
+      window.SEEDS_BASE    = "/assets/seeds";
+    </script>
+
+    {% block extra_scripts %}{% endblock %}
+  </body>
+  </html>

@@ -1,0 +1,26 @@
+{# Robust <picture> with lazy/async & required dimensions.
+   params = {
+     src: "/assets/img/dr_swift_pointing.jpg",
+     alt: "Taylor Swift pointing toward helpful navigation links",
+     width: 1024, height: 640,
+     webp: true,   # optional
+     sizes: "(min-width: 640px) 50vw, 100vw" # optional
+   }
+#}
+{% macro picture(params) %}
+  {% set src   = params.src %}
+  {% set alt   = params.alt %}
+  {% set w     = params.width %}
+  {% set h     = params.height %}
+  {% set webp  = params.webp %}
+  {% set sizes = params.sizes %}
+
+  <picture>
+    {% if webp %}
+      <source srcset="{{ src }}" type="image/webp">
+    {% endif %}
+    <img src="{{ src }}" alt="{{ alt }}" width="{{ w }}" height="{{ h }}"
+         {% if sizes %}sizes="{{ sizes }}"{% endif %}
+         loading="lazy" decoding="async">
+  </picture>
+{% endmacro %}

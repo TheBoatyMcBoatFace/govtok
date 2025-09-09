@@ -1,0 +1,362 @@
+{# templates/pages/roadless.njk #}
+{% set page = {
+  url: "/roadless",
+  title: "Keep Trump Out of Our Forests",
+  description: "A 60-second explainer: what the Roadless Rule is, why it matters, receipts, and ready-to-go scripts.",
+  image: CFG.SITE_URL + "/assets/img/govtok_social_2.png",
+  image_alt: "What is the Roadless Rule?"
+} %}
+{% extends "layout/base.njk" %}
+{% from "macros/cta_group.njk" import cta_group %}
+
+{% block content %}
+
+{# Hero #}
+<section class="usa-section rl-section">
+  <div class="grid-container">
+    <div class="grid-row grid-gap">
+      <div class="tablet:grid-col-9">
+        <h1 class="margin-0">Protect the Last Wild Forests</h1>
+        <p class="usa-intro margin-top-1">
+          The Trump administration wants to repeal the 2001 Roadless Rule — opening
+          <strong>58 million acres</strong> of national forests to new roads and logging.
+        </p>
+        <p class="margin-top-1"><span class="text-semibold">Calling more roads a <em>safety plan</em> is backwards.</span></p>
+
+        {{ cta_group([
+          { label: "Add Your Comment", href: "/", variant: "primary", attrs: { "data-analytics":"cta_hero_comment" } },
+          { label: "Share This", href: "/share", variant: "outline", attrs: { "data-analytics":"cta_hero_share" } }
+        ]) }}
+      </div>
+    </div>
+  </div>
+</section>
+
+{# Why this matters #}
+<section id="why" class="usa-section rl-section">
+  <div class="grid-container">
+    <div class="rl-panel" role="region" aria-labelledby="why-title">
+      <h2 id="why-title" class="rl-h2">Why this matters</h2>
+      <ul class="usa-list">
+        <li><strong>58 million acres at risk.</strong> The Roadless Rule keeps most remaining wild forests free of new road-building <a class="fn" href="#src-1">[1]</a>.</li>
+        <li><strong>Roads = damage.</strong> They fragment habitat, muddy streams, and raise human-caused wildfire ignitions <a class="fn" href="#src-2">[2]</a>.</li>
+        <li><strong>We already have roads to fix.</strong> The Forest Service is $8.4B+ behind on 370,000 miles of existing roads <a class="fn" href="#src-3">[3]</a>.</li>
+        <li><strong>Communities pay.</strong> New roads shift costs to taxpayers and undercut clean water &amp; climate resilience <a class="fn" href="#src-4">[4]</a>.</li>
+      </ul>
+      <p class="margin-top-1"><a href="#sources">See sources</a></p>
+    </div>
+  </div>
+</section>
+
+{# Learn #}
+<section id="learn" class="usa-section rl-section">
+  <div class="grid-container rl-stack">
+    <h2 class="rl-h2">Roadless Rule 101</h2>
+
+    {# What it is (standard card) #}
+    <div class="rl-card" aria-labelledby="rr-what">
+      <h3 id="rr-what" class="rl-card__title">What it is</h3>
+      <p class="rl-card__body">
+        The Roadless Rule (2001) protects the largest remaining undeveloped parts of our national forests by
+        allowing <strong>no new roads and no industrial logging</strong>. It applies to about
+        <strong>58.2–59 million acres</strong> — roughly 30% of U.S. Forest Service lands
+        <a class="fn" href="#src-1">[1]</a>.
+      </p>
+    </div>
+
+    {# What’s the new proposal? (accordion) #}
+    <details class="usa-details rl-block" open>
+      <summary class="usa-details__summary">What’s the new proposal?</summary>
+      <div class="usa-details__content">
+        <p>
+          USDA, under Trump and Burgum, has proposed to <strong>rescind the Roadless Rule nationwide</strong>
+          ({{ CFG.DOC_ID }}), opening tens of millions of acres to new roads, logging, and mining
+          <a class="fn" href="#src-5">[5]</a><a class="fn" href="#src-6">[6]</a>.
+          The agency frames this as “fire prevention,” but <strong>most human-caused ignitions occur near roads</strong>
+          <a class="fn" href="#src-2">[2]</a>.
+        </p>
+      </div>
+    </details>
+
+    {# “Too restrictive?” (accordion) #}
+    <details class="usa-details rl-block">
+      <summary class="usa-details__summary">Is the rule “too restrictive”?</summary>
+      <div class="usa-details__content">
+        <ul class="usa-list">
+          <li>
+            <strong>Emergency access is allowed.</strong> Temporary lines/roads can be used for
+            <em>imminent public-safety</em> needs (e.g., fires)
+            <a class="fn" href="#src-11">[11]</a>.
+          </li>
+          <li>
+            <strong>Effective fuel work happens near people.</strong> Focus mitigation in the WUI and around communities,
+            not remote backcountry
+            <a class="fn" href="#src-9">[9]</a>.
+          </li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+{# Wildfire #}
+<section id="wildfire" class="usa-section rl-section">
+  <div class="grid-container rl-stack">
+    <h2 class="rl-h2">Wildfire reality: roads <em>cause</em> ignitions</h2>
+    <p>
+      Most wildfires in the U.S. are <strong>human-caused</strong> — and they cluster near roads and the
+      wildland–urban interface (WUI). Adding new roads into undeveloped backcountry
+      <strong>increases ignition risk</strong>. Protected national forest areas without roads
+      already have some of the <em>lowest ignition densities</em> outside of designated wilderness
+      <a class="fn" href="#src-2">[2]</a>. Logging roads also leave behind flammable slash and dense
+      plantations that worsen fire conditions <a class="fn" href="#src-4">[4]</a>.
+    </p>
+
+    <div class="rl-panel margin-top-2" role="region" aria-labelledby="wf-receipts">
+      <h3 id="wf-receipts" class="rl-h3">Receipts</h3>
+      <ul class="usa-list">
+        <li>
+          Ignition density is highest within ~50m of roads; undeveloped areas are among the lowest
+          <a class="fn" href="#src-2">[2]</a>.
+        </li>
+        <li>
+          Peer-reviewed studies confirm that human ignitions track closely with road density and WUI
+          <a class="fn" href="#src-2">[2]</a>.
+        </li>
+        <li>
+          The rule already allows <strong>emergency fire actions</strong>. We don’t need more roads to fight fires —
+          we need fewer sparks <a class="fn" href="#src-11">[11]</a>.
+        </li>
+      </ul>
+    </div>
+
+    <div class="rl-card rl-tip margin-top-2" role="note" aria-label="TikTok idea">
+      <p class="rl-card__body">
+        <strong>TikTok idea:</strong> Fire map with the caption “fires hug roads”. Overlay: Myth vs. Data. CTA: “Comment link in bio.”
+      </p>
+    </div>
+  </div>
+</section>
+
+{# Water + Wildlife #}
+<section id="water-wildlife" class="usa-section rl-section">
+  <div class="grid-container rl-stack">
+    <h2 class="rl-h2">Water &amp; wildlife: roads cut habitat and pollute streams</h2>
+
+    <div class="grid-row grid-gap">
+      <div class="tablet:grid-col-6">
+        <div class="usa-card rl-card-elev">
+          <div class="usa-card__container">
+            <header class="usa-card__header">
+              <h3 class="usa-card__heading">Habitat fragmentation</h3>
+            </header>
+            <div class="usa-card__body">
+              New roads break large forest areas into smaller pieces. This creates “edge effects,”
+              increases wildlife–vehicle collisions, spreads invasive species, and opens predator corridors.
+              Many species — from bears to martens to amphibians — depend on wide, unbroken habitat
+              to survive <a class="fn" href="#src-4">[4]</a>.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tablet:grid-col-6">
+        <div class="usa-card rl-card-elev">
+          <div class="usa-card__container">
+            <header class="usa-card__header">
+              <h3 class="usa-card__heading">Clean water &amp; fish</h3>
+            </header>
+            <div class="usa-card__body">
+              Logging roads wash sediment into rivers and streams, smothering spawning beds. Poorly
+              built culverts block salmon and trout from reaching miles of habitat.
+              Protecting undeveloped headwaters safeguards drinking water for communities and
+              keeps fisheries healthy <a class="fn" href="#src-8">[8]</a>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rl-card rl-tip margin-top-2" role="note">
+      <p class="rl-card__body">
+        <strong>Bottom line:</strong> Fewer roads mean cleaner water, healthier fish, and intact
+        wildlife habitat. It’s that simple.
+      </p>
+    </div>
+  </div>
+</section>
+
+{# Money #}
+<section id="money" class="usa-section rl-section bg-primary-lighter">
+  <div class="grid-container rl-stack">
+    <h2 class="rl-h2">Follow the money: taxpayers already fund 370,000 miles of Forest Service roads</h2>
+    <p>
+      The Forest Service road system is enormous — and crumbling. Maintenance backlog:
+      <strong>$8–$8.5 billion</strong>. Repeal would add even more miles of roads that
+      taxpayers, not timber companies, would have to maintain. That’s a subsidy, not
+      “common-sense management” <a class="fn" href="#src-10">[10]</a>.
+    </p>
+
+    <ul class="usa-process-list">
+      <li class="usa-process-list__item">
+        <h3 class="usa-process-list__heading">We already can’t afford it</h3>
+        <p class="usa-process-list__desc">
+          More roads mean more floods, landslides, failed culverts, and costly repairs.
+          Taxpayers pick up the tab every time <a class="fn" href="#src-3">[3]</a>.
+        </p>
+      </li>
+      <li class="usa-process-list__item">
+        <h3 class="usa-process-list__heading">Tourism &amp; fishing beat short-term logging</h3>
+        <p class="usa-process-list__desc">
+          In places like Alaska’s Tongass, jobs in tourism and fishing far outweigh timber.
+          Protecting intact forests sustains long-term local economies
+          <a class="fn" href="#src-6">[6]</a>.
+        </p>
+      </li>
+    </ul>
+
+    <div class="rl-panel margin-top-2" role="note">
+      <p><strong>TikTok idea:</strong> Use the caption <em>“We have roads at home.”</em>
+      Show 370,000 miles → $8.5B backlog → “and they want more?”</p>
+    </div>
+  </div>
+</section>
+
+{# Talking points #}
+<section id="talking-points" class="usa-section rl-section">
+  <div class="grid-container rl-stack">
+    <h2 class="rl-h2">Quick talk tracks: posts, calls, testimony</h2>
+
+    <div class="usa-summary-box" role="region" aria-labelledby="talk-1">
+      <div class="usa-summary-box__body">
+        <h3 id="talk-1" class="usa-summary-box__heading">🔥 Keep it simple</h3>
+        <ul class="usa-checklist">
+          <li>Protecting forests saves money, water, wildlife, and carbon. Repeal sacrifices all four.</li>
+          <li>Most wildfires start near roads. Opening new ones only adds risk <a class="fn" href="#src-2">[2]</a>.</li><br>
+          <li>Taxpayers shouldn’t subsidize corporate clear-cuts with public roads.</li>
+          <li>Science and public opinion backed protections in 2001 — and still do today <a class="fn" href="#src-7">[7]</a>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <details class="usa-details margin-top-2">
+      <summary class="usa-details__summary">For our friends running the AltPark Service accounts</summary>
+      <div class="usa-details__content">
+        <p class="text-semibold">
+          Thor(ish) Person: shirt clinging, skin glistening after a dip in a glacier stream 🫦❄️<br>
+          You: zooming in, double-tapping like your life depends on it 👀🔥<br>
+          Us: realizing Trump’s repeal means bulldozers carving roads through 58M acres of untouched wildlands 🌲🪓<br>
+          And then what? Salmon runs collapse. Streams choke with mud. Fire risk skyrockets. Taxpayers stuck with the bill 💸.<br>
+          Wild forests are the real thirst trap — once you lose them, they don’t come back. Keep them wild, keep them sexy.
+          <a class="fn" href="#src-11">[11]</a><br>
+        </p>
+        <p class="usa-hint">I don't know how to do thirst traps, 🤷🏻 -- Bentley </p>
+      </div>
+    </details>
+  </div>
+</section>
+
+{# TikTok #}
+<section id="tiktok" class="usa-section rl-section bg-base-lightest">
+  <div class="grid-container rl-stack">
+    <h2 class="rl-h2">Need Video Ideas?</h2>
+    <div class="grid-row grid-gap">
+      <div class="tablet:grid-col-6">
+        <div class="rl-card">
+          <h3 class="rl-card__title">Hook templates</h3>
+          <ul class="rl-card__body usa-list">
+            <li>They want YOU to pay to bulldoze wildlife habitat. Here’s how.</li>
+            <li>Wildfires hug roads. So why add roads?</li>
+            <li>370,000 miles of broken roads... and they want more?</li>
+            <li>Roadless forests already lets firefighters in. The repeal is about logging trucks.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tablet:grid-col-6">
+        <div class="rl-card">
+          <h3 class="rl-card__title">Overlay captions (keep on screen)</h3>
+          <ul class="rl-card__body usa-list">
+            <li>59M acres at risk — {{ CFG.DOC_ID }}</li>
+            <li>Highest fire ignitions: near roads</li>
+            <li>$8.4–8.5B road backlog”</li>
+            <li>Headwaters protected by the Roadless Rule</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# Comment CTA #}
+<section id="comment" class="usa-section rl-section">
+  <div class="grid-container rl-stack">
+    <h2 class="rl-h2">Tell the Forest Service: keep roads out of our roadless forests</h2>
+    <p class="measure-6">
+      Your comment doesn’t have to be long. Say who you are, why you care (water, fish, hunting, hiking, climate, tribal rights),
+      and cite one or two facts below. Then hit submit.
+    </p>
+    {{ cta_group([
+      { label: "Comment on " ~ CFG.DOC_ID ~ " now", href: "/", variant: "accent-cool", new_tab: true }
+    ]) }}
+    <p class="usa-hint">Pro tip: paste a couple citations in your comment for extra credibility.</p>
+  </div>
+</section>
+
+{# Sources #}
+<section id="sources" class="usa-section rl-section bg-base-lightest">
+  <div class="grid-container rl-stack">
+    <h2 class="rl-h2">Primary sources &amp; reporting</h2>
+    <ol class="usa-list">
+      <li id="src-1">
+        Federal Register notice opening the rescission —
+        <a href="https://www.federalregister.gov/documents/2025/08/29/2025-16581/special-areas-roadless-area-conservation-national-forest-system-lands">Federal Register</a>
+      </li>
+      <li id="src-2">
+        Road–fire data: ignition density highest near roads; roadless lowest —
+        <a href="https://earthjustice.org/wp-content/uploads/2025/06/updated-summary-roads-and-fire-.pdf">Earthjustice (PDF)</a> ·
+        <a href="https://www.sciencedirect.com/science/article/abs/pii/S0143622811001731">Narayanaraj &amp; Wimberly 2012</a>
+      </li>
+      <li id="src-3">
+        USFS road system scale &amp; backlog context —
+        <a href="https://e360.yale.edu/features/tongass-road-rules">Yale E360</a>
+      </li>
+      <li id="src-4">
+        Habitat &amp; wildlife impacts of roads —
+        <a href="https://www.fhwa.dot.gov/clas/ctip/wildlife_crossing_structures/ch_2.aspx">FHWA</a> ·
+        <a href="https://www.sciencedirect.com/science/article/pii/S2530064421000699">Barrientos et&nbsp;al. 2021</a>
+      </li>
+      <li id="src-5">
+        USDA press releases on rescission (June 23, 2025; Aug 27, 2025) —
+        <a href="https://www.usda.gov/about-usda/news/press-releases/2025/06/23/secretary-rollins-rescinds-roadless-rule-eliminating-impediment-responsible-forest-management">USDA (6/23)</a> ·
+        <a href="https://www.usda.gov/about-usda/news/press-releases/2025/08/27/secretary-rollins-opens-next-step-roadless-rule-rescission">USDA (8/27)</a>
+      </li>
+      <li id="src-6">
+        Washington Post coverage (June 23, 2025) —
+        <a href="https://wapo.st/41Kfm1k">Washington Post</a>
+      </li>
+      <li id="src-7">
+        USFS Tongass protections reinstated (Jan 25, 2023) —
+        <a href="https://www.usda.gov/about-usda/news/press-releases/2023/01/25/biden-harris-administration-finalizes-protections-tongass-national-forest">USDA</a>
+      </li>
+      <li id="src-8">
+        Streams &amp; culverts: fish passage impacts &amp; restoration —
+        <a href="https://alaskapublic.org/news/2023-08-16/alaska-to-receive-federal-funds-for-fish-friendly-culverts">Alaska Public Media</a> ·
+        <a href="https://www.kenaiwatershed.org/science-in-action/restoration/fish-passage/culvert-assessment/">Kenai Watershed Forum</a>
+      </li>
+      <li id="src-9">
+        Utah context explainer: ignitions near roads, timber upside small —
+        <a href="https://www.axios.com/local/salt-lake-city/2025/09/05/trump-roadless-rule-utah-wildfires-logging-national-forests">Axios SLC</a>
+      </li>
+      <li id="src-10">
+        Quick action brief: maintenance backlog (~$8.5B; 370k miles) —
+        <a href="https://www.glaciertwomedicine.org/protect-roadless-lands-badger-two-medicine/">Glacier–Two Medicine Alliance</a>
+      </li>
+      <li id="src-11">
+        Reuters summary of rescission &amp; reactions —
+        <a href="https://www.reuters.com/legal/litigation/trump-administration-rescind-policy-protecting-undeveloped-forests-2025-06-23/">Reuters</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+{% endblock %}

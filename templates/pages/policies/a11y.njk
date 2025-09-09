@@ -1,0 +1,72 @@
+{% set page_url = "/policies/a11y" %}
+{% extends "layout/base.njk" %}
+{% block title %}Accessibility at GovTok{% endblock %}
+{% block meta_description %}How we approach accessibility on our website: what works today, known gaps, and how to give feedback.{% endblock %}
+
+{% block content %}
+<h1>Accessibility statement</h1>
+<p class="font-sans-2xs text-base">
+  <strong>Reviewed:</strong> September&nbsp;6,&nbsp;2025 • <strong>Target:</strong> WCAG&nbsp;2.2&nbsp;AA &amp; Section&nbsp;508
+</p>
+
+<p>
+  Accessibility is never “done.” Our goal is a website that serves people of all backgrounds, situations, and abilities.
+  This page explains what we’ve done so far, where we know we can do better, and how to get help.
+</p>
+
+<h2>Serving people of all abilities</h2>
+<p>
+  GovTok exists to help people participate in rulemaking. That includes users with disabilities using screen readers,
+  keyboards, zoom, voice control, and assistive tech. If something here blocks you, tell us and we’ll fix it.
+</p>
+
+<h2>User experience on our site</h2>
+<p>People using our website should be able to:</p>
+<ul class="usa-list">
+  <li>Zoom up to 200% without content spilling off screen</li>
+  <li>Navigate the site using only a keyboard</li>
+  <li>Use a screen reader to read content and follow links</li>
+</ul>
+
+<h2>What we’ve done</h2>
+<ul class="usa-list">
+  <li><strong>Plain-language content</strong> to keep reading level reasonable</li>
+  <li><strong>Semantic HTML &amp; headings</strong> with USWDS landmarks</li>
+  <li><strong>Manual keyboard testing</strong> for focus order and visible focus</li>
+  <li><strong>Screen reader checks</strong>: VoiceOver (macOS/iOS), NVDA, JAWS</li>
+  <li><strong>Automated checks</strong>: axe, Lighthouse</li>
+  <li><strong>Color tokens</strong> from USWDS to maintain AA contrast</li>
+  <li><strong>New-tab cues</strong> for external links via screen-reader text</li>
+</ul>
+
+<h2>Known limitations</h2>
+<ul class="usa-list">
+  <li>Some third-party embeds (e.g., video/social) may lack perfect captions or keyboard support</li>
+  <li>Reader Mode can be inconsistent on a few pages</li>
+  <li>Historic PDFs from agencies may not be fully tagged; we’ll provide an HTML alternative on request</li>
+  <li>No user-level personalization of fonts/line height yet</li>
+  <li>No site-wide light/dark mode toggle yet</li>
+</ul>
+
+<h2>Roadmap</h2>
+<ul class="usa-list">
+  <li>Quarterly a11y audits and regression testing</li>
+  <li>Testing with speech recognition software</li>
+  <li>Invite users with disabilities to evaluate key flows</li>
+  <li>Expand captions/transcripts for older videos and embeds</li>
+</ul>
+
+<h2>Get in touch</h2>
+<p>
+  If you encounter a barrier, please include the page URL, what you were trying to do, and your browser/assistive tech.
+  We aim to respond within <strong>2 business days</strong> and resolve or provide a plan within <strong>10 business days</strong>.
+</p>
+<ul class="usa-list">
+  <li>Email: <a href="mailto:accessibility@govtok.us">accessibility@govtok.us</a></li>
+  <li>Contact form: <a href="/contact">/contact</a></li>
+</ul>
+
+<p class="font-sans-2xs text-base">
+  This statement will be reviewed periodically as our site evolves.
+</p>
+{% endblock %}

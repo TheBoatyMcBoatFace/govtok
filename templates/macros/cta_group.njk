@@ -1,0 +1,16 @@
+{# Accessible grouped CTA buttons.
+   items: [
+     { label: "Take me home", href: "/", variant: "primary" },
+     { label: "Open Creator Kit", href: "/share", variant: "outline" }
+   ]
+   aria_label: string
+#}
+{% macro cta_group(items=[], aria_label="Primary actions") %}
+  <div class="page-404__cta-group" role="group" aria-label="{{ aria_label }}">
+    {% for it in items %}
+      {% set cls = "usa-button" ~ (" usa-button--outline" if it.variant == "outline") %}
+      <a class="{{ cls }}" href="{{ it.href }}"
+         {% if it.external %} target="_blank" rel="noopener"{% endif %}>{{ it.label }}</a>
+    {% endfor %}
+  </div>
+{% endmacro %}

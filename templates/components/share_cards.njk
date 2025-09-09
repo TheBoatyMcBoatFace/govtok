@@ -1,0 +1,25 @@
+{# templates/components/share_cards.njk #}
+{% macro share_cards(id_prefix="share", show_header=true, source="") %}
+<section class="usa-section">
+  {% if show_header %}
+    <h2 class="margin-top-0">Share cards</h2>
+    <p class="text-secondary">
+      Swipe the strip. Tap to preview. Long-press / right-click to download.
+    </p>
+  {% endif %}
+
+  <div class="share-gallery-mask">
+    <div id="{{ id_prefix }}Gallery"
+         class="share-gallery"
+         data-source="{{ source }}"
+         aria-label="Share-card gallery"></div>
+  </div>
+
+  <dialog id="{{ id_prefix }}Modal" class="preview-modal">
+    <button class="usa-button usa-button--unstyled preview-close" aria-label="Close preview">✕</button>
+    <img id="{{ id_prefix }}Img" alt="Selected share card">
+    <video id="{{ id_prefix }}Vid" controls preload="metadata" playsinline></video>
+    <a id="{{ id_prefix }}Download" class="usa-button margin-top-2" download>Download</a>
+  </dialog>
+</section>
+{% endmacro %}

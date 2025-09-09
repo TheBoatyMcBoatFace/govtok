@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8">
+<title>TS Debug</title>
+<div id="box" style="margin:40px"></div>
+<pre id="log" style="white-space:pre-wrap;background:#111;color:#0f0;padding:12px"></pre>
+<script>
+const SITEKEY = window.__TS_SITEKEY || "{{ CF_TURNSTILE_SITE_KEY or '' }}";
+const log = (...a)=>{document.getElementById('log').textContent += a.join(' ')+'\n'; console.log(...a);};
+log('host=', location.host, ' sitekey=', SITEKEY);
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+<script>
+window.addEventListener('load', async () => {
+  if (!window.turnstile) return log('turnstile not loaded');
+  let token = '';
+  const id = turnstile.render('#box', {
+    sitekey: SITEKEY,
+    appearance: 'execute',
+    execution: 'render',               // don’t auto-run
+    callback: (t)=>{ token=t; log('callback token=', t?.slice(0,16)+'…'); },
+    'error-callback': (e)=>log('error-callback', e),
+    'expired-callback': ()=>log('expired')
+  });
+  try {
+    log('execute()…');
+    await turnstile.execute(id);
+    log('execute() done, token.len=', token?.length||0);
+  } catch (e) {
+    log('execute() threw', e);
+  }
+  window.__TS_TOKEN = token; // so you can copy it from console
+});
+</script>
