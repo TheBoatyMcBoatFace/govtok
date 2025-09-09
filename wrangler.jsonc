@@ -1,0 +1,61 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "govtok",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-02",
+
+  // Where the static assets come from
+  //"pages_build_output_dir": "./site",
+
+  // Serve static assets (your built site)
+  "assets": {
+	"directory": "./site",
+	"html_handling": "auto-trailing-slash"
+  },
+
+  // Custom domain
+  "routes": [
+	{
+	  "pattern": "govtok.us",
+	  "custom_domain": true
+	}
+  ],
+
+  // Turn on preview URLs for testing
+  "preview_urls": true,
+
+  // Observability (logs/metrics)
+  "observability": {
+	"enabled": true
+  },
+
+  // Bind your D1 database
+  "d1_databases": [
+	{
+	  "binding": "DB",   // what you reference inside functions as env.DB
+	  "database_name": "govtok_d1",
+	  "database_id": "8e159c40-418d-4328-9666-fe4f7e0bee8c"
+	}
+  ],
+
+  // Smart placement (runs Workers close to data/clients)
+  "placement": {
+	"mode": "smart"
+  },
+
+
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "destination_address": "contact@govtok.us"
+    }
+  ],
+
+
+  // Env vars (non-secret)
+  "vars": {
+	"SITE_URL": "https://govtok.us",
+    "FROM_EMAIL": "contact@govtok.us",
+    "CF_TURNSTILE_SITE_KEY": "0x4AAAAAABzIwofWXj6s0Jxy"
+  }
+}
