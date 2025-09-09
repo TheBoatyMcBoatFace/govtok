@@ -1,0 +1,32 @@
+[
+  {
+    "type": "video",
+    "src": "/assets/img/shares/vertical/1.mp4",
+    "alt": "1"
+  },
+  {
+    "type": "video",
+    "src": "/assets/img/shares/vertical/2.mp4",
+    "alt": "2"
+  },
+  {
+    "type": "image",
+    "src": "/assets/img/shares/vertical/govtok-1.png",
+    "alt": "Govtok 1"
+  },
+  {
+    "type": "image",
+    "src": "/assets/img/shares/vertical/govtok-2.png",
+    "alt": "Govtok 2"
+  },
+  {
+    "type": "image",
+    "src": "/assets/img/shares/vertical/govtok-3.png",
+    "alt": "Govtok 3"
+  },
+  {
+    "type": "image",
+    "src": "/assets/img/shares/vertical/govtok-4.png",
+    "alt": "Govtok 4"
+  }
+]

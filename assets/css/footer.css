@@ -1,0 +1,208 @@
+/* Footer CSS
+/* ------------------------------------------------------------
+Controls the CTA/newsletter band, link-columns band, and fine print.
+Assumes your CTA right column has class="cta-copy" for alignment.
+------------------------------------------------------------- */
+
+/* ========== CTA (newsletter) band ========== */
+
+.site-footer__cta {
+  padding: 1.25rem 0 1.75rem;
+  background: var(--color-bg-tint);
+}
+
+/* Title */
+.site-cta__title {
+  margin: .25rem 0 .75rem;
+  font-size: 1.35rem;
+}
+
+/* Form grid */
+.site-cta__form { margin: 0; }
+
+.site-cta__row {
+  display: grid;
+  gap: .75rem;
+  align-items: end;
+  grid-template-columns: 1fr minmax(7rem, 10rem) auto; /* email / zip / button */
+  max-width: 44rem;
+}
+
+/* Fields fill their grid cells */
+.site-cta__field { min-width: 0; }
+.site-cta__field .usa-input { width: 100%; max-width: none; }
+.site-cta__field--zip { width: 100%; }
+
+/* Compact control sizing (mobile-first) */
+.usa-label--sm   { font-size: .85rem;  margin-bottom: .25rem; }
+.usa-input--sm   { padding: .5rem .6rem; font-size: .95rem; }
+.usa-button--small { padding: .5rem .9rem; font-size: .95rem; }
+
+/* Feedback line */
+.site-cta__msg { min-height: 1.25rem; margin-top: .35rem; }
+.site-cta__msg.ok  { color: var(--brand-accent); }
+.site-cta__msg.err { color: var(--color-danger); }
+
+/* Right column copy aligns to button baseline on desktop */
+.cta-copy { display: flex; align-items: flex-end; }
+@media (min-width: 880px) {
+  .cta-copy { justify-content: flex-end; margin-bottom: .35rem; padding-left: 1rem; }
+}
+
+/* Desktop sizing & email width */
+@media (min-width: 880px) {
+  .site-cta__row {
+    grid-template-columns:
+      minmax(28rem, 42rem)  /* email gets real room */
+      minmax(8rem, 10.5rem) /* zip stays compact */
+      auto;                 /* button */
+    max-width: 62rem;
+  }
+  .usa-label--sm     { font-size: .95rem; }
+  .usa-input--sm     { padding: .70rem .80rem; font-size: 1.05rem; line-height: 1.3; }
+  .usa-button--small { padding: .70rem 1.15rem; font-size: 1.05rem; line-height: 1.2; }
+}
+
+/* Stack nicely on narrow screens */
+@media (max-width: 640px) {
+  .site-cta__row { grid-template-columns: 1fr; gap: .5rem; max-width: none; }
+}
+
+/* ========== Link columns band ========== */
+
+.site-footer__links {
+  background: var(--footer-links-bg);
+  color: #fff;
+}
+
+.site-footer__links .grid-container { padding-top: 2rem; padding-bottom: 2rem; }
+
+.site-footer__links h3 {
+  color: #fff;
+  font-weight: 700;
+  margin-top: 0;
+}
+
+.site-footer__links a { color: #fff; }
+.site-footer__links a:hover { text-decoration-thickness: 2px; }
+
+.site-footer__links .usa-list li { margin-bottom: .35rem; }
+
+/* Divider inside links band */
+.site-footer__links hr {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, .25);
+}
+
+/* Soft language tint row text (if present) */
+.site-footer__links p { color: #e6edf6; }
+
+/* ========== Fine print band ========== */
+
+.site-footer__fineprint {
+  background: var(--footer-fineprint-bg);
+  color: #e8e8e8;
+  font-size: .9rem;
+}
+
+.site-footer__fineprint a { color: #e8e8e8; text-decoration: underline; text-underline-offset: 2px; }
+.site-footer__fineprint .grid-container { padding-top: .75rem; padding-bottom: .75rem; }
+
+/* Right aligned links become stacked on narrow screens */
+@media (max-width: 640px) {
+  .site-footer__fineprint .text-right { text-align: left; margin-top: .5rem; }
+}
+
+
+/* Wider + aligned signup button */
+.wider-btn {
+  min-width: 8rem;             /* keeps it wide */
+  padding: .65rem 1.25rem;      /* balance horizontal vs vertical */
+  font-size: 1rem;
+  line-height: 1.4;             /* centers text better */
+  height: 100%;                 /* match input height in grid */
+  box-sizing: border-box;       /* ensure consistent height calc */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*
+Footer Links
+ */
+/* Make sure our grid wins over USWDS flex */
+.site-footer__links .grid-row.grid-gap-lg {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 2rem;
+  row-gap: 1rem;
+}
+
+/* Don’t shred words */
+.site-footer__links {
+  overflow-wrap: normal;   /* undo the 'anywhere' */
+  word-break: normal;
+}
+.site-footer__links h3,
+.site-footer__links a {
+  overflow-wrap: break-word; /* only break if truly needed */
+}
+
+/* Give each column a sensible floor so text doesn't get squished */
+.site-footer__links nav { min-width: 12rem; }
+@media (max-width: 900px) {
+  .site-footer__links .grid-row.grid-gap-lg {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+  }
+  .site-footer__links nav { min-width: 0; }
+}
+/* ----- Footer links: mobile polish ----- */
+@media (max-width: 640px) {
+  /* tighter padding on phones */
+  .site-footer__links .grid-container { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+
+  /* single column with comfortable gaps (you already set 1fr; keep it explicit) */
+  .site-footer__links .grid-row.grid-gap-lg {
+    display: grid !important;
+    grid-template-columns: 1fr;
+    row-gap: 1rem;
+  }
+
+  /* subtle separators between groups for scannability */
+  .site-footer__links nav {
+    width: 100%;
+    padding-block: .5rem;
+    border-top: 1px solid rgba(255,255,255,.12);
+  }
+  .site-footer__links nav:first-child { border-top: 0; }
+
+  /* slightly smaller headings, less wrap */
+  .site-footer__links h3 { font-size: 1.05rem; margin-bottom: .25rem; }
+
+  /* bigger tap targets for links */
+  .site-footer__links .usa-list li { margin: 0; }
+  .site-footer__links .usa-list a {
+    display: inline-block;
+    line-height: 1.6;
+    padding-block: .15rem;
+  }
+
+  /* support line centered + comfortable wrapping */
+  .site-footer__links .grid-container > hr { margin: 1rem 0; }
+  .site-footer__links p.font-sans-sm {
+    text-align: center;
+    margin: .5rem 0 0;
+  }
+}
+
+/* ----- Fine print: center links on phones ----- */
+@media (max-width: 640px) {
+  .site-footer__fineprint .grid-container { padding-top: .6rem; padding-bottom: .6rem; }
+  .site-footer__fineprint .grid-row { row-gap: .35rem; }
+  .site-footer__fineprint .text-right {
+    text-align: center;     /* was left; center reads nicer here */
+    margin-top: .25rem;
+  }
+  .site-footer__fineprint a { display: inline-block; margin: 0 .3rem; }
+}
