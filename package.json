@@ -1,0 +1,29 @@
+{
+  "name": "govtok",
+  "version": "1.0.0",
+  "description": "repos/TheBoatyMcBoatFace/govtok",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "start": "wrangler dev",
+    "sitemap": "node scripts/sitemap.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "wrangler": "^4.34.0"
+  },
+  "volta": {
+    "node": "22.19.0",
+    "npm": "11.5.2"
+  },
+  "dependencies": {
+    "@uswds/uswds": "^3.13.0",
+    "js-yaml": "^4.1.0",
+    "nunjucks": "^3.2.4"
+  }
+}
