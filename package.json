@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@uswds/uswds": "^3.13.0",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.1.1",
     "nunjucks": "^3.2.4"
   }
 }
