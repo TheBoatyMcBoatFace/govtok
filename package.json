@@ -15,7 +15,7 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "wrangler": "^4.34.0"
+    "wrangler": "^4.59.1"
   },
   "volta": {
     "node": "22.19.0",
